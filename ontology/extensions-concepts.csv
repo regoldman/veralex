@@ -1,0 +1,70 @@
+VERAID,Internal ID,Concept,Parent (VERAID),Region,Granularity basis,Sources
+VERAID0012,SEG_RHA_ANT,RHA anterior sector,Right hepatic a. (VERAID0009),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0013,SEG_RHA_POST,RHA posterior sector,Right hepatic a. (VERAID0009),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0014,SEG_S5,Segment V a.,RHA anterior sector (VERAID0012),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0015,SEG_S8,Segment VIII a.,RHA anterior sector (VERAID0012),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0016,SEG_S6,Segment VI a.,RHA posterior sector (VERAID0013),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0017,SEG_S7,Segment VII a.,RHA posterior sector (VERAID0013),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0018,SEG_LHA_MED,Middle hepatic a. (= Segment IV a.),Left hepatic a. (VERAID0010),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0019,SEG_S4A,Segment 4A a.,Middle hepatic a. (= Segment IV a.) (VERAID0018),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0020,SEG_S4B,Segment 4B a.,Middle hepatic a. (= Segment IV a.) (VERAID0018),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0021,SEG_LHA_LAT,LHA lateral branch,Left hepatic a. (VERAID0010),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0022,SEG_S2,Segment II a.,LHA lateral branch (VERAID0021),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0023,SEG_S3,Segment III a.,LHA lateral branch (VERAID0021),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0024,SEG_S1,Segment I a. (caudate),Left hepatic a. (VERAID0010),Hepatic,Hepatic segmental (Couinaud),Favelier et al. 2015
+VERAID0027,PAN_SPDA_ANT,Ant. sup. pancreaticoduodenal,Sup. pancreaticoduodenal a. (VERAID0025),Pancreas,Pancreatic branch,—
+VERAID0028,PAN_SPDA_POST,Post. sup. pancreaticoduodenal,Sup. pancreaticoduodenal a. (VERAID0025),Pancreas,Pancreatic branch,—
+VERAID0030,SPL_GREAT_PAN,Great pancreatic a. (a. pancreatica magna),Splenic a. (VERAID0005),Pancreas,Splenic branch,—
+VERAID0031,SPL_CAUD_PAN,Caudal pancreatic a.,Splenic a. (VERAID0005),Pancreas,Splenic branch,—
+VERAID0032,PAN_TRANSVERSE,Transverse pancreatic a.,Dorsal pancreatic a. (VERAID0029),Pancreas,Pancreatic branch,Uflacker's Atlas (3rd ed.)
+VERAID0035,SPL_POLAR,Splenic polar aa.,Splenic a. (VERAID0005),Splenic,Splenic branch,Bilek et al. 2024
+VERAID0038,GI_IPDA_ANT,Ant. inf. pancreaticoduodenal,Inf. pancreaticoduodenal a. (VERAID0037),Pancreas,GI sub-branch / arcade,—
+VERAID0039,GI_IPDA_POST,Post. inf. pancreaticoduodenal,Inf. pancreaticoduodenal a. (VERAID0037),Pancreas,GI sub-branch / arcade,—
+VERAID0045,GI_APPENDICULAR,Appendicular a.,Ileocolic a. (VERAID0042),SMA,GI sub-branch / arcade,—
+VERAID0046,GI_MARGINAL_R,Marginal artery of colon,Middle colic a. (VERAID0040),SMA,GI sub-branch / arcade,—
+VERAID0047,GI_VASA_RECTA_SB,Vasa recta (small bowel),Jejunal aa. (VERAID0043),SMA,GI sub-branch / arcade,Barnacle et al. 2006
+VERAID0050,ADR_SUP_R,R. superior suprarenal aa.,Right inferior phrenic a. (VERAID0048),Adrenal,Adrenal branch,—
+VERAID0051,ADR_SUP_L,L. superior suprarenal aa.,Left inferior phrenic a. (VERAID0049),Adrenal,Adrenal branch,—
+VERAID0054,ADR_INF_R,R. inferior suprarenal a.,Right renal a. (VERAID0056),Adrenal,Adrenal branch,—
+VERAID0055,ADR_INF_L,L. inferior suprarenal a.,Left renal a. (VERAID0057),Adrenal,Adrenal branch,—
+VERAID0058,REN_ANT_DIV,R. anterior division,Right renal a. (VERAID0056),Renal,Renal segmental (Graves),Urban et al. 2001; White et al. 2021
+VERAID0059,REN_POST_DIV,R. posterior division,Right renal a. (VERAID0056),Renal,Renal segmental (Graves),Kafarov et al. 2023; Mishra et al. 2015
+VERAID0060,REN_APICAL,R. apical segmental a.,R. anterior division (VERAID0058),Renal,Renal segmental (Graves),Mishra et al. 2015; Urban et al. 2001
+VERAID0061,REN_UPPER,R. upper (ant. superior) segmental a.,R. anterior division (VERAID0058),Renal,Renal segmental (Graves),Mishra et al. 2015; Urban et al. 2001
+VERAID0062,REN_MIDDLE,R. middle (ant. inferior) segmental a.,R. anterior division (VERAID0058),Renal,Renal segmental (Graves),Urban et al. 2001
+VERAID0063,REN_LOWER,R. lower segmental a.,Right renal a. (VERAID0056),Renal,Renal segmental (Graves),Urban et al. 2001; White et al. 2021; Kafarov et al. 2023
+VERAID0064,REN_L_ANT_DIV,L. anterior division,Left renal a. (VERAID0057),Renal,Renal segmental (Graves),Urban et al. 2001; White et al. 2021
+VERAID0065,REN_L_POST_DIV,L. posterior division,Left renal a. (VERAID0057),Renal,Renal segmental (Graves),Kafarov et al. 2023; Mishra et al. 2015
+VERAID0066,REN_L_APICAL,L. apical segmental a.,L. anterior division (VERAID0064),Renal,Renal segmental (Graves),Mishra et al. 2015
+VERAID0067,REN_L_UPPER,L. upper (ant. superior) segmental a.,L. anterior division (VERAID0064),Renal,Renal segmental (Graves),Mishra et al. 2015; Urban et al. 2001
+VERAID0068,REN_L_MIDDLE,L. middle (ant. inferior) segmental a.,L. anterior division (VERAID0064),Renal,Renal segmental (Graves),Urban et al. 2001
+VERAID0069,REN_L_LOWER,L. lower segmental a.,L. anterior division (VERAID0064),Renal,Renal segmental (Graves),Urban et al. 2001; Kafarov et al. 2023
+VERAID0070,PEL_OVARIAN_R,R. ovarian a.,Abdominal aorta (VERAID0001),Pelvic ♀,Pelvic sub-branch,—
+VERAID0071,PEL_OVARIAN_L,L. ovarian a.,Abdominal aorta (VERAID0001),Pelvic ♀,Pelvic sub-branch,—
+VERAID0072,PEL_TESTICULAR_R,R. testicular a.,Abdominal aorta (VERAID0001),Pelvic ♂,Pelvic sub-branch,—
+VERAID0073,PEL_TESTICULAR_L,L. testicular a.,Abdominal aorta (VERAID0001),Pelvic ♂,Pelvic sub-branch,—
+VERAID0080,GI_ARC_RIOLAN,Arc of Riolan,—,IMA,GI sub-branch / arcade,Shi & Tang 2021; Wang et al. 2021
+VERAID0084,PEL_ANT_DIV,R. anterior division (IIA),R. internal iliac a. (VERAID0083),Pelvic,Pelvic sub-branch,—
+VERAID0085,PEL_POST_DIV,R. posterior division (IIA),R. internal iliac a. (VERAID0083),Pelvic,Pelvic sub-branch,—
+VERAID0091,PEL_UMBILICAL,R. umbilical a. (patent part),R. anterior division (IIA) (VERAID0084),Pelvic,Pelvic sub-branch,Hampel et al. 2023
+VERAID0092,PEL_UMBILICAL_L,L. umbilical a. (patent part),L. anterior division (IIA) (VERAID0109),Pelvic,Pelvic sub-branch,Hampel et al. 2023
+VERAID0098,PEL_UT_ASC,R. uterine a. ascending branch,R. uterine a. (VERAID0090),Pelvic ♀,Pelvic sub-branch,Konarska-Włosińska et al. 2024; Bayraktar et al. 2026
+VERAID0099,PEL_UT_CERVICOVAG,R. cervicovaginal branch,R. uterine a. (VERAID0090),Pelvic ♀,Pelvic sub-branch,Konarska-Włosińska et al. 2024; Bayraktar et al. 2026
+VERAID0100,PEL_TUBAL,R. tubal branch,R. uterine a. ascending branch (VERAID0098),Pelvic ♀,Pelvic sub-branch,—
+VERAID0101,PEL_PROSTATE,R. prostatic aa.,R. inferior vesical a. (VERAID0094),Pelvic ♂,Pelvic sub-branch,Dias et al. 2021
+VERAID0102,PEL_DEFERENTIAL,R. a. of ductus deferens,R. inferior vesical a. (VERAID0094),Pelvic ♂,Pelvic sub-branch,—
+VERAID0103,PEL_CREMASTERIC,R. cremasteric a.,R. inferior epigastric a. (VERAID0106),Pelvic ♂,Pelvic sub-branch,—
+VERAID0104,PEL_INF_RECTAL,R. inferior rectal a.,R. internal pudendal a. (VERAID0088),Pelvic,Pelvic sub-branch,—
+VERAID0109,PEL_ANT_DIV_L,L. anterior division (IIA),L. internal iliac a. (VERAID0108),Pelvic,Pelvic sub-branch,—
+VERAID0110,PEL_POST_DIV_L,L. posterior division (IIA),L. internal iliac a. (VERAID0108),Pelvic,Pelvic sub-branch,—
+VERAID0121,PEL_UT_ASC_L,L. uterine a. ascending branch,L. uterine a. (VERAID0115),Pelvic ♀,Pelvic sub-branch,Konarska-Włosińska et al. 2024; Bayraktar et al. 2026
+VERAID0122,PEL_UT_CERVICOVAG_L,L. cervicovaginal branch,L. uterine a. (VERAID0115),Pelvic ♀,Pelvic sub-branch,Konarska-Włosińska et al. 2024; Bayraktar et al. 2026
+VERAID0123,PEL_TUBAL_L,L. tubal branch,L. uterine a. ascending branch (VERAID0121),Pelvic ♀,Pelvic sub-branch,—
+VERAID0124,PEL_PROSTATE_L,L. prostatic aa.,L. inferior vesical a. (VERAID0117),Pelvic ♂,Pelvic sub-branch,Dias et al. 2021
+VERAID0125,PEL_DEFERENTIAL_L,L. a. of ductus deferens,L. inferior vesical a. (VERAID0117),Pelvic ♂,Pelvic sub-branch,—
+VERAID0126,PEL_CREMASTERIC_L,L. cremasteric a.,L. inferior epigastric a. (VERAID0129),Pelvic ♂,Pelvic sub-branch,—
+VERAID0127,PEL_INF_RECTAL_L,L. inferior rectal a.,L. internal pudendal a. (VERAID0113),Pelvic,Pelvic sub-branch,—
+VERAID0131,REN_POST_SUP,R. post. superior segmental,R. posterior division (VERAID0059),Renal,Renal segmental (Graves),Kafarov et al. 2023
+VERAID0132,REN_POST_INF,R. post. inferior segmental,R. posterior division (VERAID0059),Renal,Renal segmental (Graves),Kafarov et al. 2023; White et al. 2021
+VERAID0133,REN_L_POST_SUP,L. post. superior segmental,L. posterior division (VERAID0065),Renal,Renal segmental (Graves),Kafarov et al. 2023
+VERAID0134,REN_L_POST_INF,L. post. inferior segmental,L. posterior division (VERAID0065),Renal,Renal segmental (Graves),Kafarov et al. 2023; White et al. 2021

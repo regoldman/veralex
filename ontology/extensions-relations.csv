@@ -1,0 +1,50 @@
+Relation,From,To,Variant / collateral,Prevalence,Sources
+anastomosis,Ant. sup. pancreaticoduodenal,Ant. inf. pancreaticoduodenal,Ant. pancreaticoduodenal arcade,—,Uflacker's Atlas (3rd ed.)
+anastomosis,L. middle rectal a.,L. inferior rectal a.,L. middle–inferior rectal,—,Uflacker's Atlas (3rd ed.)
+anastomosis,L. tubal branch,L. ovarian a.,L. utero-ovarian anastomosis,—,Uflacker's Atlas (3rd ed.)
+anastomosis,Left gastric a.,Right gastric a.,R.-L. gastric,—,Uflacker's Atlas (3rd ed.)
+anastomosis,Post. sup. pancreaticoduodenal,Post. inf. pancreaticoduodenal,Post. pancreaticoduodenal arcade,—,Uflacker's Atlas (3rd ed.)
+anastomosis,R. middle rectal a.,R. inferior rectal a.,R. middle–inferior rectal,—,Uflacker's Atlas (3rd ed.)
+anastomosis,R. tubal branch,R. ovarian a.,R. utero-ovarian anastomosis,—,Uflacker's Atlas (3rd ed.)
+anastomosis,Right gastroepiploic a.,Left gastroepiploic a.,R.-L. gastroepiploic,—,Uflacker's Atlas (3rd ed.)
+anastomosis,Superior rectal a.,R. middle rectal a.,R. superior–middle rectal,—,Uflacker's Atlas (3rd ed.)
+anastomosis,Superior rectal a.,L. middle rectal a.,L. superior–middle rectal,—,Uflacker's Atlas (3rd ed.)
+variant,Abdominal aorta,Right hepatic a.,—,0.2–1.3%,Imam et al. 2022
+variant,Abdominal aorta,Left gastric a.,—,3.5–3.9%,Uflacker's Atlas (3rd ed.); Whitley et al. 2020
+variant,Abdominal aorta,Common hepatic a.,—,2.4–3.5%,Uflacker's Atlas (3rd ed.); Whitley et al. 2020
+variant,Abdominal aorta,Splenic a.,—,2–8%,Manatakis et al. 2021; Pandey et al. 2004
+variant,Abdominal aorta,Right renal a.,—,18–21%,Triantafyllou et al. 2025a; Gulas et al. 2018
+variant,Abdominal aorta,Left renal a.,—,18–21%,Triantafyllou et al. 2025a; Gulas et al. 2018
+variant,Celiac trunk,Superior mesenteric a.,—,0.3–0.5%,Uflacker's Atlas (3rd ed.); Whitley et al. 2020
+variant,Celiac trunk,Right inferior phrenic a.,—,29–36%,Whitley et al. 2021; Aslaner et al. 2017
+variant,Celiac trunk,Left inferior phrenic a.,—,39–46%,Whitley et al. 2021; Aslaner et al. 2017
+variant,Common hepatic a.,Splenic a.,—,<1%,Manatakis et al. 2021
+variant,Gastroduodenal a.,Right hepatic a.,—,0.4–1.2%,Favelier et al. 2015; Imam et al. 2022
+variant,L. inferior epigastric a.,L. obturator a.,—,17–25%,Sanna et al. 2018; Noussios et al. 2020
+variant,L. inferior gluteal a.,L. uterine a.,—,3–5%,Ostrowski et al. 2023
+variant,L. posterior division,L. apical segmental a.,—,~17%,Mishra et al. 2015
+variant,L. posterior division,L. upper (ant. superior) segmental a.,—,~10%,Mishra et al. 2015
+variant,L. umbilical a. (patent part),L. uterine a.,—,12–14%,Ostrowski et al. 2023
+variant,Left colic a.,Arc of Riolan,—,~10%,Standring 2020
+variant,Left gastric a.,Left hepatic a.,—,8–18%,Michels 1966; Favelier et al. 2015; Gebresilassie et al. 2025
+variant,Left gastric a.,Common hepatic a.,—,<1%,Michels 1966
+variant,Left gastric a.,Right inferior phrenic a.,—,1–2%,Whitley et al. 2021
+variant,Left renal a.,Left inferior phrenic a.,—,0.8–1.5%,Whitley et al. 2021
+variant,Left renal a.,L. lower segmental a.,—,~17%,Kafarov et al. 2023
+variant,Left renal a.,L. testicular a.,—,3.7–5%,Terayama et al. 2020; Çiçekcibaşi et al. 2002
+variant,Left renal a.,L. ovarian a.,—,5–6.3%,Terayama et al. 2020; Çiçekcibaşi et al. 2002
+variant,Middle colic a.,Arc of Riolan,—,~10%,Standring 2020
+variant,Proper hepatic a.,Middle hepatic a. (= Segment IV a.),—,1–9%,Triantafyllou et al. 2025b
+variant,R. anterior division,R. lower segmental a.,—,variable,Kafarov et al. 2023; Urban et al. 2001
+variant,R. inferior epigastric a.,R. obturator a.,—,17–25%,Sanna et al. 2018; Noussios et al. 2020
+variant,R. inferior gluteal a.,R. uterine a.,—,3–5%,Ostrowski et al. 2023
+variant,R. posterior division,R. apical segmental a.,—,23–25%,Mishra et al. 2015; Urban et al. 2001
+variant,R. posterior division,R. upper (ant. superior) segmental a.,—,~10%,Mishra et al. 2015
+variant,R. umbilical a. (patent part),R. uterine a.,—,12–14%,Ostrowski et al. 2023
+variant,Right hepatic a.,Middle hepatic a. (= Segment IV a.),—,34–44%,Triantafyllou et al. 2025b
+variant,Right renal a.,Right inferior phrenic a.,—,7–10%,Whitley et al. 2021
+variant,Right renal a.,R. testicular a.,—,3.7–5%,Terayama et al. 2020; Çiçekcibaşi et al. 2002
+variant,Right renal a.,R. ovarian a.,—,5–6.3%,Terayama et al. 2020; Çiçekcibaşi et al. 2002
+variant,Superior mesenteric a.,Right hepatic a.,—,10–21%,Michels 1966; Favelier et al. 2015; Samuolyte et al. 2025
+variant,Superior mesenteric a.,Common hepatic a.,—,1.2–2.5%,Michels 1966; Song et al. 2010
+variant,Superior mesenteric a.,Splenic a.,—,<1%,Manatakis et al. 2021

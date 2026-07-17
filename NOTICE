@@ -1,0 +1,16 @@
+VeraLex — Vascular Evidence-based Reference Anatomy (Arterial Ontology)
+Copyright 2026 Roger Goldman, MD, PhD
+
+This product includes software developed for the VeraLex Arterial Ontology
+project. The software is licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+The ontology data (contents of the /ontology directory) is licensed
+separately under the Creative Commons Attribution 4.0 International license
+(CC BY 4.0). See LICENSE-DATA.
+
+RadLex® is a registered trademark of the Radiological Society of North
+America (RSNA). RadLex identifiers (RIDxxxxx) are used in this project for
+interoperability only. VeraLex is an independent, research-oriented extension
+and is not affiliated with, endorsed by, or reviewed by RSNA or the RadLex
+project.

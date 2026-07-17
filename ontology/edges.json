@@ -1,0 +1,2203 @@
+[
+  {
+    "source": "RID480",
+    "target": "RID905",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID918",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID928",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34500_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34500_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34502_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34502_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34508",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34509",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "PEL_OVARIAN_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "PEL_OVARIAN_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "PEL_TESTICULAR_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "PEL_TESTICULAR_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34504",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34506",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID905",
+    "target": "RID906",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID905",
+    "target": "RID907",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID905",
+    "target": "RID915",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID907",
+    "target": "RID909",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID907",
+    "target": "RID912",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID909",
+    "target": "RID910",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID909",
+    "target": "RID911",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID909",
+    "target": "RID34558",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID910",
+    "target": "RID34568",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID910",
+    "target": "SEG_RHA_ANT",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID910",
+    "target": "SEG_RHA_POST",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "SEG_RHA_ANT",
+    "target": "SEG_S5",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "SEG_RHA_ANT",
+    "target": "SEG_S8",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "SEG_RHA_POST",
+    "target": "SEG_S6",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "SEG_RHA_POST",
+    "target": "SEG_S7",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID911",
+    "target": "SEG_LHA_MED",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID911",
+    "target": "SEG_LHA_LAT",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID911",
+    "target": "SEG_S1",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "SEG_LHA_LAT",
+    "target": "SEG_S2",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "SEG_LHA_LAT",
+    "target": "SEG_S3",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID912",
+    "target": "RID914",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID912",
+    "target": "RID913",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID914",
+    "target": "PAN_SPDA_ANT",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID914",
+    "target": "PAN_SPDA_POST",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID915",
+    "target": "RID916",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID915",
+    "target": "RID917",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID915",
+    "target": "RID34570",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID915",
+    "target": "SPL_GREAT_PAN",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID915",
+    "target": "SPL_CAUD_PAN",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID915",
+    "target": "SPL_POLAR",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34570",
+    "target": "PAN_TRANSVERSE",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID919",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID920",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID921",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID922",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID34580",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID34581",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID919",
+    "target": "GI_IPDA_ANT",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID919",
+    "target": "GI_IPDA_POST",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID922",
+    "target": "GI_APPENDICULAR",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID920",
+    "target": "GI_MARGINAL_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34580",
+    "target": "GI_VASA_RECTA_SB",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34500_R",
+    "target": "ADR_SUP_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34500_L",
+    "target": "ADR_SUP_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34508",
+    "target": "ADR_INF_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34508",
+    "target": "REN_ANT_DIV",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34508",
+    "target": "REN_POST_DIV",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34508",
+    "target": "REN_LOWER",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_ANT_DIV",
+    "target": "REN_APICAL",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_ANT_DIV",
+    "target": "REN_UPPER",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_ANT_DIV",
+    "target": "REN_MIDDLE",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_POST_DIV",
+    "target": "REN_POST_SUP",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_POST_DIV",
+    "target": "REN_POST_INF",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34509",
+    "target": "REN_L_ANT_DIV",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34509",
+    "target": "REN_L_POST_DIV",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34509",
+    "target": "ADR_INF_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_L_ANT_DIV",
+    "target": "REN_L_APICAL",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_L_ANT_DIV",
+    "target": "REN_L_UPPER",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_L_ANT_DIV",
+    "target": "REN_L_MIDDLE",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_L_ANT_DIV",
+    "target": "REN_L_LOWER",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_L_POST_DIV",
+    "target": "REN_L_POST_SUP",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "REN_L_POST_DIV",
+    "target": "REN_L_POST_INF",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID928",
+    "target": "RID929",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID928",
+    "target": "RID930",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID928",
+    "target": "RID931",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID929",
+    "target": "GI_MARGINAL_R",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34520",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID480",
+    "target": "RID34521",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34520",
+    "target": "RID936",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34520",
+    "target": "RID935",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34521",
+    "target": "RID936_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34521",
+    "target": "RID935_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID936",
+    "target": "PEL_ANT_DIV",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID936",
+    "target": "PEL_POST_DIV",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_POST_DIV",
+    "target": "RID34530",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_POST_DIV",
+    "target": "RID34538",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_POST_DIV",
+    "target": "RID34539",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "RID34531",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "RID34532",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "RID34533",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "RID34534",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "PEL_UMBILICAL",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_UMBILICAL",
+    "target": "RID34535",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "RID34536",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV",
+    "target": "RID34537",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34532",
+    "target": "PEL_INF_RECTAL",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34534",
+    "target": "PEL_UT_ASC",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34534",
+    "target": "PEL_UT_CERVICOVAG",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_UT_ASC",
+    "target": "PEL_TUBAL",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34536",
+    "target": "PEL_PROSTATE",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34536",
+    "target": "PEL_DEFERENTIAL",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34540",
+    "target": "PEL_CREMASTERIC",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID935",
+    "target": "RID34540",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID935",
+    "target": "RID34541",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID936_L",
+    "target": "PEL_ANT_DIV_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID936_L",
+    "target": "PEL_POST_DIV_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_POST_DIV_L",
+    "target": "RID34530_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_POST_DIV_L",
+    "target": "RID34538_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_POST_DIV_L",
+    "target": "RID34539_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "RID34531_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "RID34532_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "RID34533_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "RID34534_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "PEL_UMBILICAL_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_UMBILICAL_L",
+    "target": "RID34535_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "RID34536_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_ANT_DIV_L",
+    "target": "RID34537_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34532_L",
+    "target": "PEL_INF_RECTAL_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34534_L",
+    "target": "PEL_UT_ASC_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34534_L",
+    "target": "PEL_UT_CERVICOVAG_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_UT_ASC_L",
+    "target": "PEL_TUBAL_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34536_L",
+    "target": "PEL_PROSTATE_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34536_L",
+    "target": "PEL_DEFERENTIAL_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34540_L",
+    "target": "PEL_CREMASTERIC_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID935_L",
+    "target": "RID34540_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID935_L",
+    "target": "RID34541_L",
+    "relation": "branch_of",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PAN_SPDA_ANT",
+    "target": "GI_IPDA_ANT",
+    "relation": "anastomosis",
+    "label": "Ant. pancreaticoduodenal arcade",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PAN_SPDA_POST",
+    "target": "GI_IPDA_POST",
+    "relation": "anastomosis",
+    "label": "Post. pancreaticoduodenal arcade",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID913",
+    "target": "RID916",
+    "relation": "anastomosis",
+    "label": "R.-L. gastroepiploic",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID906",
+    "target": "RID34558",
+    "relation": "anastomosis",
+    "label": "R.-L. gastric",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID931",
+    "target": "RID34537",
+    "relation": "anastomosis",
+    "label": "R. superior\u2013middle rectal",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID931",
+    "target": "RID34537_L",
+    "relation": "anastomosis",
+    "label": "L. superior\u2013middle rectal",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34537",
+    "target": "PEL_INF_RECTAL",
+    "relation": "anastomosis",
+    "label": "R. middle\u2013inferior rectal",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID34537_L",
+    "target": "PEL_INF_RECTAL_L",
+    "relation": "anastomosis",
+    "label": "L. middle\u2013inferior rectal",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_TUBAL",
+    "target": "PEL_OVARIAN_R",
+    "relation": "anastomosis",
+    "label": "R. utero-ovarian anastomosis",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "PEL_TUBAL_L",
+    "target": "PEL_OVARIAN_L",
+    "relation": "anastomosis",
+    "label": "L. utero-ovarian anastomosis",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "source": "RID918",
+    "target": "RID910",
+    "relation": "variant",
+    "prevalenceRange": "10\u201321%",
+    "classifications": [
+      {
+        "name": "Michel III",
+        "type": "replaced",
+        "desc": "Replaced RHA: entire RHA from SMA; standard PHA\u2192RHA absent"
+      },
+      {
+        "name": "Michel IV (RHA component)",
+        "type": "replaced",
+        "desc": "Both RHA and LHA replaced; RHA from SMA, LHA from LGA"
+      },
+      {
+        "name": "Michel VI",
+        "type": "accessory",
+        "desc": "Accessory RHA: additional RHA from SMA; standard PHA\u2192RHA still present"
+      },
+      {
+        "name": "Michel VII (RHA component)",
+        "type": "accessory",
+        "desc": "Accessory RHA from SMA + accessory LHA from LGA"
+      },
+      {
+        "name": "Michel VIII",
+        "type": "mixed",
+        "desc": "Replaced RHA from SMA with accessory LHA, or vice versa"
+      }
+    ],
+    "refs": [
+      "michels1966",
+      "favelier2015",
+      "defined_hepatic2025"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "michels1966",
+        "text": "In Michels' 200-cadaver series, a replaced RHA from the SMA (Type III) was identified in 11% of specimens, with accessory RHA (Type VI) in an additional 7%."
+      },
+      {
+        "ref": "favelier2015",
+        "text": "Favelier et al. report that an aberrant right hepatic artery is found in 10\u201330% of the population, originating from the SMA in 96% of cases and from the pancreaticoduodenal trunk in 4%."
+      },
+      {
+        "ref": "defined_hepatic2025",
+        "text": "The 2025 Frontiers systematic review across multiple surgical cohorts reports atypical hepatic arterial anatomy in 20\u201345% of individuals, with replaced RHA (Michel III) being the most common single variant."
+      }
+    ],
+    "desc": "An aberrant RHA from the SMA is found in 10\u201321% of the population. Of these, ~96% arise directly from the SMA trunk. Courses posterior to portal vein and pancreatic head."
+  },
+  {
+    "source": "RID912",
+    "target": "RID910",
+    "relation": "variant",
+    "prevalenceRange": "0.4\u20131.2%",
+    "classifications": [
+      {
+        "name": "Unclassified (Michel)",
+        "type": "replaced",
+        "desc": "RHA from GDA or pancreaticoduodenal trunk; not in original Michel 10 types"
+      }
+    ],
+    "refs": [
+      "favelier2015",
+      "imam2022"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "favelier2015",
+        "text": "Favelier et al. note that 4% of aberrant RHAs originate from the pancreaticoduodenal trunk rather than the SMA directly, yielding an overall population prevalence of approximately 0.4\u20131.2%."
+      },
+      {
+        "ref": "imam2022",
+        "text": "Imam et al. identified replaced RHA from the pancreaticoduodenal artery in 9 of 241 living donors (3.7%), and from the gastroduodenal artery in 3 donors (1.2%), none fitting standard Michel classes."
+      }
+    ],
+    "desc": "An aberrant RHA originating from the gastroduodenal a. or pancreaticoduodenal trunk is found in ~4% of aberrant RHAs (0.4\u20131.2% overall)."
+  },
+  {
+    "source": "RID480",
+    "target": "RID910",
+    "relation": "variant",
+    "prevalenceRange": "0.2\u20131.3%",
+    "classifications": [
+      {
+        "name": "Unclassified (Michel)",
+        "type": "replaced",
+        "desc": "RHA arising directly from the aorta; not in original Michel 10 types"
+      }
+    ],
+    "refs": [
+      "imam2022"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "imam2022",
+        "text": "Imam et al. report replaced RHA arising directly from the aorta in 2 of 241 donors (0.8%), classified as 'class 0' outside the Michel system."
+      }
+    ],
+    "desc": "Direct aortic origin of RHA. Rare; reported in individual case series and living donor evaluations."
+  },
+  {
+    "source": "RID906",
+    "target": "RID911",
+    "relation": "variant",
+    "prevalenceRange": "8\u201318%",
+    "classifications": [
+      {
+        "name": "Michel II",
+        "type": "replaced",
+        "desc": "Replaced LHA: entire LHA from LGA; standard PHA\u2192LHA absent"
+      },
+      {
+        "name": "Michel IV (LHA component)",
+        "type": "replaced",
+        "desc": "Both RHA and LHA replaced; LHA from LGA, RHA from SMA"
+      },
+      {
+        "name": "Michel V",
+        "type": "accessory",
+        "desc": "Accessory LHA: additional LHA from LGA; standard PHA\u2192LHA still present"
+      },
+      {
+        "name": "Michel VII (LHA component)",
+        "type": "accessory",
+        "desc": "Accessory RHA from SMA + accessory LHA from LGA"
+      },
+      {
+        "name": "Michel VIII",
+        "type": "mixed",
+        "desc": "Replaced LHA from LGA with accessory RHA, or vice versa"
+      }
+    ],
+    "refs": [
+      "michels1966",
+      "favelier2015",
+      "defined_abdomrad2025"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "michels1966",
+        "text": "Michels identified a replaced LHA from the LGA (Type II) in 10% and an accessory LHA (Type V) in an additional 8% of his 200-cadaver series."
+      },
+      {
+        "ref": "favelier2015",
+        "text": "Favelier et al. describe the aberrant LHA from the LGA as the second most common hepatic variant, present in 8\u201318% of the population across imaging and cadaveric studies."
+      },
+      {
+        "ref": "defined_abdomrad2025",
+        "text": "The 2025 Abdominal Radiology review found Michel Type V (accessory LHA) at 9.3% in their CT cohort, the most common single hepatic variant in that population."
+      }
+    ],
+    "desc": "An aberrant LHA from the LGA is found in 8\u201318% of the population. May be replaced (sole supply) or accessory (dual supply with standard LHA)."
+  },
+  {
+    "source": "RID918",
+    "target": "RID907",
+    "relation": "variant",
+    "prevalenceRange": "1.2\u20132.5%",
+    "classifications": [
+      {
+        "name": "Michel IX",
+        "type": "replaced",
+        "desc": "Entire CHA from SMA. Celiac trunk gives off only LGA + SA."
+      }
+    ],
+    "refs": [
+      "michels1966",
+      "songCT2010"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "michels1966",
+        "text": "Michels classified an entire hepatic trunk arising from the SMA as Type IX, observed in approximately 2.5% of his cadaveric series."
+      },
+      {
+        "ref": "songCT2010",
+        "text": "Song et al. identified a CHA originating from the SMA in 60 of 5002 patients (1.2%) by spiral CT and DSA analysis."
+      }
+    ],
+    "desc": "Entire CHA arises from SMA. All downstream vessels (proper hepatic, GDA, hepatic segmental) supplied via SMA."
+  },
+  {
+    "source": "RID906",
+    "target": "RID907",
+    "relation": "variant",
+    "prevalenceRange": "<1%",
+    "classifications": [
+      {
+        "name": "Michel X",
+        "type": "replaced",
+        "desc": "Entire CHA from LGA. Very rare."
+      }
+    ],
+    "refs": [
+      "michels1966"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "michels1966",
+        "text": "Michels described the CHA arising from the LGA as Type X, the rarest of his 10 classified types, found in fewer than 1% of cases."
+      }
+    ],
+    "desc": "Entire CHA arises from the left gastric a. Extremely rare."
+  },
+  {
+    "source": "RID910",
+    "target": "SEG_LHA_MED",
+    "relation": "variant",
+    "prevalenceRange": "34\u201344%",
+    "classifications": [
+      {
+        "name": "MHA from RHA",
+        "type": "origin variant",
+        "desc": "Middle hepatic a. (A4) arises from the right hepatic a. or right anterior sectoral a."
+      }
+    ],
+    "refs": [
+      "mha_meta2025"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "mha_meta2025",
+        "text": "The 2025 MHA meta-analysis of 15 studies (n=3,819) found the RHA as the origin in 43.87% (95% CI 34.85\u201353.07), nearly as common as the LHA origin."
+      }
+    ],
+    "desc": "MHA arises from RHA or its anterior sectoral branch. Critical during right hepatectomy \u2014 transection may devascularize segment IV."
+  },
+  {
+    "source": "RID909",
+    "target": "SEG_LHA_MED",
+    "relation": "variant",
+    "prevalenceRange": "1\u20139%",
+    "classifications": [
+      {
+        "name": "MHA from PHA/CHA",
+        "type": "origin variant",
+        "desc": "Middle hepatic a. arises directly from the proper hepatic a. or common hepatic a. as a trifurcation"
+      }
+    ],
+    "refs": [
+      "mha_meta2025"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "mha_meta2025",
+        "text": "The meta-analysis found MHA originating from the CHA in 8.99% (95% CI 0.00\u201332.68), and rarely from the proper hepatic artery (0.28%)."
+      }
+    ],
+    "desc": "MHA arises as a direct branch of PHA or CHA, creating a trifurcation at the hepatic hilum."
+  },
+  {
+    "source": "RID480",
+    "target": "RID906",
+    "relation": "variant",
+    "prevalenceRange": "3.5\u20133.9%",
+    "classifications": [
+      {
+        "name": "Uflacker II (hepatosplenic trunk)",
+        "type": "trunk",
+        "desc": "Celiac trunk is a hepatosplenic bifurcation (CHA + SA); LGA arises independently from aorta"
+      }
+    ],
+    "refs": [
+      "uflackerAtlas",
+      "whitley2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "uflacker1997",
+        "text": "Uflacker classified the hepatosplenic trunk (CHA + SA only, LGA independent) as Type II in his angiographic atlas."
+      },
+      {
+        "ref": "whitley2020",
+        "text": "Whitley et al. meta-analysis of 17,391 subjects by MDCT found the hepatosplenic trunk at 3.88% pooled prevalence, the most common celiac bifurcation pattern."
+      }
+    ],
+    "desc": "LGA arises directly from the aorta rather than from the celiac trunk."
+  },
+  {
+    "source": "RID480",
+    "target": "RID907",
+    "relation": "variant",
+    "prevalenceRange": "2.4\u20133.5%",
+    "classifications": [
+      {
+        "name": "Uflacker V (gastrosplenic trunk)",
+        "type": "trunk",
+        "desc": "Celiac trunk is a gastrosplenic bifurcation (LGA + SA); CHA arises independently from aorta"
+      }
+    ],
+    "refs": [
+      "uflackerAtlas",
+      "whitley2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "uflacker1997",
+        "text": "Uflacker classified the gastrosplenic trunk (LGA + SA only, CHA independent) as Type V."
+      },
+      {
+        "ref": "whitley2020",
+        "text": "Whitley et al. found the gastrosplenic trunk at 3.46% pooled prevalence across 36 MDCT studies."
+      }
+    ],
+    "desc": "CHA arises directly from the aorta (not from SMA). Celiac gives off only LGA + SA."
+  },
+  {
+    "source": "RID905",
+    "target": "RID918",
+    "relation": "variant",
+    "prevalenceRange": "0.3\u20130.5%",
+    "classifications": [
+      {
+        "name": "Uflacker VI (celiacomesenteric trunk)",
+        "type": "trunk",
+        "desc": "Common trunk for all celiac + SMA branches"
+      }
+    ],
+    "refs": [
+      "uflackerAtlas",
+      "whitley2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "uflacker1997",
+        "text": "Uflacker classified the celiacomesenteric trunk as Type VI, where all celiac and SMA branches share a single origin."
+      },
+      {
+        "ref": "whitley2020",
+        "text": "Whitley et al. found the celiacomesenteric trunk at 0.46% pooled prevalence \u2014 rare but clinically significant for pancreatic surgery planning."
+      }
+    ],
+    "desc": "SMA shares a common trunk with celiac branches rather than arising independently from the aorta."
+  },
+  {
+    "source": "RID480",
+    "target": "RID915",
+    "relation": "variant",
+    "prevalenceRange": "2\u20138%",
+    "classifications": [
+      {
+        "name": "Splenic a. of aortic origin",
+        "type": "replaced",
+        "desc": "Splenic a. arises directly from the aorta rather than from the celiac trunk"
+      }
+    ],
+    "refs": [
+      "manatakis2021",
+      "pandey2004"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "manatakis2021",
+        "text": "Manatakis et al. systematic review of 3,132 cadaveric specimens found the splenic artery originating from the abdominal aorta in 2.1% of cases."
+      },
+      {
+        "ref": "pandey2004",
+        "text": "Pandey et al. found the splenic artery originating from the abdominal aorta in 8.1% of 320 cadavers, the second most common origin after the celiac trunk (90.6%)."
+      }
+    ],
+    "desc": "Splenic a. arises directly from the aorta. Prevalence varies by study (2\u20138%); important for pancreatic surgery and splenic artery embolization planning."
+  },
+  {
+    "source": "RID918",
+    "target": "RID915",
+    "relation": "variant",
+    "prevalenceRange": "<1%",
+    "classifications": [
+      {
+        "name": "Splenic a. from SMA",
+        "type": "replaced",
+        "desc": "Splenic a. arises from the SMA rather than the celiac trunk"
+      }
+    ],
+    "refs": [
+      "manatakis2021"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "manatakis2021",
+        "text": "Manatakis et al. found the splenic artery originating from the SMA or common hepatic artery in 0.7% of cadaveric specimens."
+      }
+    ],
+    "desc": "Splenic a. arises from SMA. Very rare; may coexist with celiac trunk absence or hepatomesenteric trunk configurations."
+  },
+  {
+    "source": "RID907",
+    "target": "RID915",
+    "relation": "variant",
+    "prevalenceRange": "<1%",
+    "classifications": [
+      {
+        "name": "Splenic a. from CHA",
+        "type": "replaced",
+        "desc": "Splenic a. arises from the common hepatic a. as part of a hepatosplenic configuration"
+      }
+    ],
+    "refs": [
+      "manatakis2021"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "manatakis2021",
+        "text": "Manatakis et al. found the splenic artery originating from the SMA or common hepatic artery in 0.7% of cadaveric specimens combined."
+      }
+    ],
+    "desc": "Splenic a. arises from CHA. Rare; part of variant trunk configurations."
+  },
+  {
+    "source": "RID905",
+    "target": "RID34500_R",
+    "relation": "variant",
+    "prevalenceRange": "29\u201336%",
+    "classifications": [
+      {
+        "name": "RIPA of celiac origin",
+        "type": "origin variant",
+        "desc": "RIPA arises from the celiac trunk rather than the aorta directly"
+      }
+    ],
+    "refs": [
+      "whitley_ipa2021",
+      "aslaner2017"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "whitley_ipa2021",
+        "text": "Whitley et al. meta-analysis found the RIPA arose from the celiac trunk in 35.7% (95% CI 28.7\u201342.6%) of cases when arising independently."
+      },
+      {
+        "ref": "aslaner2017",
+        "text": "Aslaner et al. CTA study of 1,000 patients found the majority of independently-arising RIPA and LIPA originated from the celiac axis."
+      }
+    ],
+    "desc": "RIPA from celiac trunk. Very common alternative origin (~36%). Important for HCC chemoembolization \u2014 RIPA is the most common extrahepatic collateral supply to HCC."
+  },
+  {
+    "source": "RID905",
+    "target": "RID34500_L",
+    "relation": "variant",
+    "prevalenceRange": "39\u201346%",
+    "classifications": [
+      {
+        "name": "LIPA of celiac origin",
+        "type": "origin variant",
+        "desc": "LIPA arises from the celiac trunk rather than the aorta directly"
+      }
+    ],
+    "refs": [
+      "whitley_ipa2021",
+      "aslaner2017"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "whitley_ipa2021",
+        "text": "Whitley et al. found the LIPA arose from the celiac trunk in 46.1% (95% CI 38.6\u201353.5%), nearly equal to the aortic origin at 46.8%."
+      },
+      {
+        "ref": "aslaner2017",
+        "text": "Aslaner et al. confirmed the celiac axis as the most common origin of the LIPA in their 1,000-patient CTA series."
+      }
+    ],
+    "desc": "LIPA from celiac trunk. Nearly as common as aortic origin (~46%). The two origins are essentially equiprevalent."
+  },
+  {
+    "source": "RID34508",
+    "target": "RID34500_R",
+    "relation": "variant",
+    "prevalenceRange": "7\u201310%",
+    "classifications": [
+      {
+        "name": "RIPA of right renal origin",
+        "type": "origin variant",
+        "desc": "RIPA arises from the right renal artery"
+      }
+    ],
+    "refs": [
+      "whitley_ipa2021"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "whitley_ipa2021",
+        "text": "Whitley et al. found the RIPA arose from the right renal artery in 10.3% (95% CI 7.27\u201313.3%) \u2014 the third most common origin."
+      }
+    ],
+    "desc": "RIPA from right renal artery. Clinically significant \u2014 must be identified during renal surgery or donor nephrectomy."
+  },
+  {
+    "source": "RID906",
+    "target": "RID34500_R",
+    "relation": "variant",
+    "prevalenceRange": "1\u20132%",
+    "classifications": [
+      {
+        "name": "RIPA of left gastric origin",
+        "type": "origin variant",
+        "desc": "RIPA arises from the left gastric artery"
+      }
+    ],
+    "refs": [
+      "whitley_ipa2021"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "whitley_ipa2021",
+        "text": "Whitley et al. found the RIPA arose from the left gastric artery in 2.07% (95% CI 0.97\u20133.16%)."
+      }
+    ],
+    "desc": "RIPA from left gastric artery. Uncommon."
+  },
+  {
+    "source": "RID34509",
+    "target": "RID34500_L",
+    "relation": "variant",
+    "prevalenceRange": "0.8\u20131.5%",
+    "classifications": [
+      {
+        "name": "LIPA of left renal origin",
+        "type": "origin variant",
+        "desc": "LIPA arises from the left renal artery"
+      }
+    ],
+    "refs": [
+      "whitley_ipa2021"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "whitley_ipa2021",
+        "text": "Whitley et al. found the LIPA arose from the left renal artery in 1.47% (95% CI 0.78\u20132.15%)."
+      }
+    ],
+    "desc": "LIPA from left renal artery. Uncommon."
+  },
+  {
+    "source": "RID480",
+    "target": "RID34508",
+    "relation": "variant",
+    "prevalenceRange": "18\u201321%",
+    "classifications": [
+      {
+        "name": "Accessory renal artery",
+        "type": "accessory",
+        "desc": "One or more additional renal arteries; may be hilar, superior polar, or inferior polar"
+      }
+    ],
+    "refs": [
+      "triantafyllou2025",
+      "gulas2018"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "triantafyllou2025",
+        "text": "Triantafyllou et al. meta-analysis of 111 studies found typical single renal artery anatomy in 78.9%, with an overall accessory renal artery prevalence of 21.1%."
+      },
+      {
+        "ref": "gulas2018",
+        "text": "Gulas et al. report that the number of additional renal arteries ranged from 1 to 6, with major clinical importance in laparoscopic donor nephrectomy."
+      }
+    ],
+    "desc": "Additional renal artery/arteries from aorta to right kidney. Pooled prevalence ~21% (either side)."
+  },
+  {
+    "source": "RID480",
+    "target": "RID34509",
+    "relation": "variant",
+    "prevalenceRange": "18\u201321%",
+    "classifications": [
+      {
+        "name": "Accessory renal artery",
+        "type": "accessory",
+        "desc": "One or more additional renal arteries; may be hilar, superior polar, or inferior polar"
+      }
+    ],
+    "refs": [
+      "triantafyllou2025",
+      "gulas2018"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "triantafyllou2025",
+        "text": "Triantafyllou et al. found pooled prevalence of one, two, three, and four accessory renal arteries at 18.7%, 1.8%, 0.01%, and <0.01% respectively."
+      },
+      {
+        "ref": "gulas2018",
+        "text": "Gulas et al. note that the upper pole artery represents a major surgical risk, frequently mistaken for connective tissue and unknowingly transected."
+      }
+    ],
+    "desc": "Additional renal artery/arteries from aorta to left kidney. Pooled prevalence ~21% (either side)."
+  },
+  {
+    "source": "REN_POST_DIV",
+    "target": "REN_APICAL",
+    "relation": "variant",
+    "prevalenceRange": "23\u201325%",
+    "classifications": [
+      {
+        "name": "Apical a. of posterior origin",
+        "type": "origin variant",
+        "desc": "Apical segmental a. arises from the posterior division rather than the anterior division"
+      }
+    ],
+    "refs": [
+      "mishra2015",
+      "urban2001"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "mishra2015",
+        "text": "Mishra et al. found the apical segmental artery arose from the posterior division of the renal artery in 28% of specimens on the right side in their 50-kidney corrosion cast study."
+      },
+      {
+        "ref": "urban2001",
+        "text": "Urban et al. noted that the apical segment may be supplied by the posterior division, receiving blood supply from behind the renal pelvis."
+      }
+    ],
+    "desc": "Apical segmental a. arises from the R. posterior division. Common variant; important for partial nephrectomy planning \u2014 the apical segment straddles the anterior-posterior watershed."
+  },
+  {
+    "source": "REN_L_POST_DIV",
+    "target": "REN_L_APICAL",
+    "relation": "variant",
+    "prevalenceRange": "~17%",
+    "classifications": [
+      {
+        "name": "Apical a. of posterior origin",
+        "type": "origin variant",
+        "desc": "Apical segmental a. arises from the posterior division rather than the anterior division"
+      }
+    ],
+    "refs": [
+      "mishra2015"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "mishra2015",
+        "text": "Mishra et al. found the apical segmental artery arose from the posterior division in 20% of specimens on the left side."
+      }
+    ],
+    "desc": "Apical segmental a. arises from the L. posterior division. Less common on the left than the right."
+  },
+  {
+    "source": "REN_POST_DIV",
+    "target": "REN_UPPER",
+    "relation": "variant",
+    "prevalenceRange": "~10%",
+    "classifications": [
+      {
+        "name": "Upper segmental a. of posterior origin (USAT4)",
+        "type": "origin variant",
+        "desc": "Upper (ant. superior) segmental a. arises from the posterior division"
+      }
+    ],
+    "refs": [
+      "mishra2015"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "mishra2015",
+        "text": "Mishra et al. classified USAT4 as the upper segmental artery arising from the posterior division of the renal artery, observed in 10% of their 50-kidney series."
+      }
+    ],
+    "desc": "Upper segmental a. arises from the R. posterior division (USAT4 pattern). Rare but clinically relevant for posterior approach surgeries."
+  },
+  {
+    "source": "REN_L_POST_DIV",
+    "target": "REN_L_UPPER",
+    "relation": "variant",
+    "prevalenceRange": "~10%",
+    "classifications": [
+      {
+        "name": "Upper segmental a. of posterior origin (USAT4)",
+        "type": "origin variant",
+        "desc": "Upper (ant. superior) segmental a. arises from the posterior division"
+      }
+    ],
+    "refs": [
+      "mishra2015"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "mishra2015",
+        "text": "Mishra et al. classified USAT4 as the upper segmental artery arising from the posterior division, observed in 10% of kidneys."
+      }
+    ],
+    "desc": "Upper segmental a. arises from the L. posterior division (USAT4 pattern). Rare but clinically relevant for posterior approach surgeries."
+  },
+  {
+    "source": "REN_ANT_DIV",
+    "target": "REN_LOWER",
+    "relation": "variant",
+    "prevalenceRange": "variable",
+    "classifications": [
+      {
+        "name": "Lower segmental a. of anterior division origin",
+        "type": "origin variant",
+        "desc": "Lower segmental a. arises from the anterior division rather than the main renal trunk"
+      }
+    ],
+    "refs": [
+      "kafarov2023",
+      "urban2001"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "kafarov2023",
+        "text": "Kafarov et al. found the lower segmental artery arose from the anterior (ventral) division in the two-zonal vascular supply system, which accounted for 54.3% of kidneys."
+      },
+      {
+        "ref": "urban2001",
+        "text": "Urban et al. described the inferior segmental artery as variably arising from the anterior division or as an early branch of the main renal trunk."
+      }
+    ],
+    "desc": "R. lower segmental a. arises from the anterior division rather than as an early independent branch of the main renal trunk."
+  },
+  {
+    "source": "RID34509",
+    "target": "REN_L_LOWER",
+    "relation": "variant",
+    "prevalenceRange": "~17%",
+    "classifications": [
+      {
+        "name": "Lower segmental a. of independent trunk origin",
+        "type": "origin variant",
+        "desc": "Lower segmental a. arises as an early branch of the main renal artery trunk rather than from the anterior division"
+      }
+    ],
+    "refs": [
+      "kafarov2023"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "kafarov2023",
+        "text": "Kafarov et al. found the inferior polar zonal artery arose as an independent branch from the main renal artery in three-zonal patterns totaling approximately 17% of cases."
+      }
+    ],
+    "desc": "L. lower segmental a. arises as an early independent branch of the main left renal artery trunk, rather than from the anterior division."
+  },
+  {
+    "source": "RID34508",
+    "target": "PEL_TESTICULAR_R",
+    "relation": "variant",
+    "prevalenceRange": "3.7\u20135%",
+    "classifications": [
+      {
+        "name": "Gonadal a. of renal origin",
+        "type": "replaced",
+        "desc": "Testicular a. arises from renal a. instead of aorta"
+      }
+    ],
+    "refs": [
+      "terayama2020",
+      "cicekcibasi2002"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "terayama2020",
+        "text": "Terayama et al. found the testicular artery arose from the renal artery in 3.7% of sides across their cadaveric series."
+      },
+      {
+        "ref": "cicekcibasi2002",
+        "text": "\u00c7i\u00e7ekciba\u015fi et al. found gonadal artery origin variations in 8.8% of 180 fetal gonadal arteries, more commonly in males and on the right side."
+      }
+    ],
+    "desc": "R. testicular a. arises from right renal a. rather than from the aorta."
+  },
+  {
+    "source": "RID34509",
+    "target": "PEL_TESTICULAR_L",
+    "relation": "variant",
+    "prevalenceRange": "3.7\u20135%",
+    "classifications": [
+      {
+        "name": "Gonadal a. of renal origin",
+        "type": "replaced",
+        "desc": "Testicular a. arises from renal a. instead of aorta"
+      }
+    ],
+    "refs": [
+      "terayama2020",
+      "cicekcibasi2002"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "terayama2020",
+        "text": "Terayama et al. found the testicular artery arose from the renal artery in 3.7% of sides across their cadaveric series."
+      },
+      {
+        "ref": "cicekcibasi2002",
+        "text": "\u00c7i\u00e7ekciba\u015fi et al. found gonadal artery origin variations in 8.8% of 180 fetal gonadal arteries, more commonly in males and on the right side."
+      }
+    ],
+    "desc": "L. testicular a. arises from left renal a. rather than from the aorta."
+  },
+  {
+    "source": "RID34508",
+    "target": "PEL_OVARIAN_R",
+    "relation": "variant",
+    "prevalenceRange": "5\u20136.3%",
+    "classifications": [
+      {
+        "name": "Gonadal a. of renal origin",
+        "type": "replaced",
+        "desc": "Ovarian a. arises from renal a. instead of aorta"
+      }
+    ],
+    "refs": [
+      "terayama2020",
+      "cicekcibasi2002"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "terayama2020",
+        "text": "Terayama et al. found the ovarian artery arose from the renal artery in 6.3% of sides, more frequently than for the testicular artery."
+      },
+      {
+        "ref": "cicekcibasi2002",
+        "text": "\u00c7i\u00e7ekciba\u015fi et al. classified gonadal origin variations into four types, with renal artery origin being the most common variant pattern."
+      }
+    ],
+    "desc": "R. ovarian a. arises from right renal a. rather than from the aorta."
+  },
+  {
+    "source": "RID34509",
+    "target": "PEL_OVARIAN_L",
+    "relation": "variant",
+    "prevalenceRange": "5\u20136.3%",
+    "classifications": [
+      {
+        "name": "Gonadal a. of renal origin",
+        "type": "replaced",
+        "desc": "Ovarian a. arises from renal a. instead of aorta"
+      }
+    ],
+    "refs": [
+      "terayama2020",
+      "cicekcibasi2002"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "terayama2020",
+        "text": "Terayama et al. found the ovarian artery arose from the renal artery in 6.3% of sides, more frequently than for the testicular artery."
+      },
+      {
+        "ref": "cicekcibasi2002",
+        "text": "\u00c7i\u00e7ekciba\u015fi et al. classified gonadal origin variations into four types, with renal artery origin being the most common variant pattern."
+      }
+    ],
+    "desc": "L. ovarian a. arises from left renal a. rather than from the aorta."
+  },
+  {
+    "source": "RID34540",
+    "target": "RID34533",
+    "relation": "variant",
+    "prevalenceRange": "17\u201325%",
+    "classifications": [
+      {
+        "name": "Arterial corona mortis",
+        "type": "replaced",
+        "desc": "Aberrant obturator a. from inferior epigastric or external iliac; crosses superior pubic ramus"
+      }
+    ],
+    "refs": [
+      "sanna2018",
+      "noussios2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "sanna2018",
+        "text": "Sanna et al. meta-analysis of 2,184 hemi-pelvises found overall corona mortis prevalence at 49.3%, with the arterial type at 17.0% and venous at 41.7%."
+      },
+      {
+        "ref": "noussios2020",
+        "text": "Noussios et al. systematic review found corona mortis present in approximately 46% of hemi-pelvises, with arterial corona mortis at 25%."
+      }
+    ],
+    "desc": "R. obturator a. arises from the R. inferior epigastric system. Per-hemipelvis prevalence."
+  },
+  {
+    "source": "RID34540_L",
+    "target": "RID34533_L",
+    "relation": "variant",
+    "prevalenceRange": "17\u201325%",
+    "classifications": [
+      {
+        "name": "Arterial corona mortis",
+        "type": "replaced",
+        "desc": "Aberrant obturator a. from inferior epigastric or external iliac; crosses superior pubic ramus"
+      }
+    ],
+    "refs": [
+      "sanna2018",
+      "noussios2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "sanna2018",
+        "text": "Sanna et al. meta-analysis of 2,184 hemi-pelvises found overall corona mortis prevalence at 49.3%, with the arterial type at 17.0% and venous at 41.7%."
+      },
+      {
+        "ref": "noussios2020",
+        "text": "Noussios et al. systematic review found corona mortis present in approximately 46% of hemi-pelvises, with arterial corona mortis at 25%."
+      }
+    ],
+    "desc": "L. obturator a. arises from the L. inferior epigastric system. Per-hemipelvis prevalence."
+  },
+  {
+    "source": "PEL_UMBILICAL",
+    "target": "RID34534",
+    "relation": "variant",
+    "prevalenceRange": "12\u201314%",
+    "classifications": [
+      {
+        "name": "Uterine a. of umbilical origin",
+        "type": "replaced",
+        "desc": "Uterine a. from patent umbilical a. rather than directly from IIA anterior division"
+      }
+    ],
+    "refs": [
+      "ostrowski2023"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "ostrowski2023",
+        "text": "Ostrowski et al. meta-analysis established the uterine artery originates from the internal iliac artery in 61.7% of cases, from the umbilical artery in 13.9%, and from the inferior gluteal artery in 5.2%."
+      }
+    ],
+    "desc": "R. uterine a. arises from the R. umbilical a. rather than directly from the anterior division of the IIA."
+  },
+  {
+    "source": "PEL_UMBILICAL_L",
+    "target": "RID34534_L",
+    "relation": "variant",
+    "prevalenceRange": "12\u201314%",
+    "classifications": [
+      {
+        "name": "Uterine a. of umbilical origin",
+        "type": "replaced",
+        "desc": "Uterine a. from patent umbilical a. rather than directly from IIA anterior division"
+      }
+    ],
+    "refs": [
+      "ostrowski2023"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "ostrowski2023",
+        "text": "Ostrowski et al. meta-analysis established the uterine artery originates from the internal iliac artery in 61.7% of cases, from the umbilical artery in 13.9%, and from the inferior gluteal artery in 5.2%."
+      }
+    ],
+    "desc": "L. uterine a. arises from the L. umbilical a."
+  },
+  {
+    "source": "RID34531",
+    "target": "RID34534",
+    "relation": "variant",
+    "prevalenceRange": "3\u20135%",
+    "classifications": [
+      {
+        "name": "Uterine a. of inferior gluteal origin",
+        "type": "replaced",
+        "desc": "Uterine a. from inferior gluteal a."
+      }
+    ],
+    "refs": [
+      "ostrowski2023"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "ostrowski2023",
+        "text": "Ostrowski et al. found a pooled prevalence of 5.22% (95% CI: 0.00\u201315.44%) for the uterine artery originating from the inferior gluteal artery."
+      }
+    ],
+    "desc": "R. uterine a. arises from the R. inferior gluteal a. (~5%)."
+  },
+  {
+    "source": "RID34531_L",
+    "target": "RID34534_L",
+    "relation": "variant",
+    "prevalenceRange": "3\u20135%",
+    "classifications": [
+      {
+        "name": "Uterine a. of inferior gluteal origin",
+        "type": "replaced",
+        "desc": "Uterine a. from inferior gluteal a."
+      }
+    ],
+    "refs": [
+      "ostrowski2023"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "ostrowski2023",
+        "text": "Ostrowski et al. found a pooled prevalence of 5.22% (95% CI: 0.00\u201315.44%) for the uterine artery originating from the inferior gluteal artery."
+      }
+    ],
+    "desc": "L. uterine a. arises from the L. inferior gluteal a. (~5%)."
+  },
+  {
+    "source": "RID920",
+    "target": "GI_ARC_RIOLAN",
+    "relation": "variant",
+    "prevalenceRange": "~10%",
+    "classifications": [
+      {
+        "name": "Arc of Riolan (SMA side)",
+        "type": "collateral",
+        "desc": "Inconstant meandering mesenteric artery connecting SMA territory to IMA territory"
+      }
+    ],
+    "refs": [
+      "standring2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "standring2020",
+        "text": "Gray's Anatomy (42nd ed.) describes the arc of Riolan as an inconstant mesenteric collateral present in approximately 10% of individuals, connecting SMA and IMA territories."
+      }
+    ],
+    "desc": "SMA-side origin of the inconstant arc of Riolan / meandering mesenteric a."
+  },
+  {
+    "source": "RID929",
+    "target": "GI_ARC_RIOLAN",
+    "relation": "variant",
+    "prevalenceRange": "~10%",
+    "classifications": [
+      {
+        "name": "Arc of Riolan (IMA side)",
+        "type": "collateral",
+        "desc": "IMA-side connection of the meandering mesenteric artery"
+      }
+    ],
+    "refs": [
+      "standring2020"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "standring2020",
+        "text": "Gray's Anatomy notes the meandering mesenteric artery (arc of Riolan) provides a critical collateral pathway when either the SMA or IMA is occluded."
+      }
+    ],
+    "desc": "IMA-side connection of the arc of Riolan, linking to left colic territory."
+  },
+  {
+    "source": "SEG_LHA_MED",
+    "target": "SEG_S4A",
+    "relation": "branch_of",
+    "refs": [
+      "favelier2015"
+    ]
+  },
+  {
+    "source": "SEG_LHA_MED",
+    "target": "SEG_S4B",
+    "relation": "branch_of",
+    "refs": [
+      "favelier2015"
+    ]
+  }
+]

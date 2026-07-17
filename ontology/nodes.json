@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "RID480",
+    "name": "Abdominal aorta",
+    "region": "aorta",
+    "level": 0,
+    "desc": "Main trunk; continuation of thoracic aorta from T12 to L4 bifurcation",
+    "refs": [],
+    "fmaid": "FMA:3789",
+    "fmaName": "Abdominal aorta"
+  },
+  {
+    "id": "RID905",
+    "name": "Celiac trunk",
+    "region": "celiac",
+    "level": 1,
+    "desc": "First major ventral branch at T12\u2013L1; classic trifurcation into LGA, CHA, SA",
+    "refs": [],
+    "fmaid": "FMA:50737",
+    "fmaName": "Celiac artery"
+  },
+  {
+    "id": "RID906",
+    "name": "Left gastric a.",
+    "region": "celiac",
+    "level": 2,
+    "desc": "Supplies lesser curvature of stomach; gives esophageal branches",
+    "refs": [],
+    "fmaid": "FMA:14768",
+    "fmaName": "Left gastric artery"
+  },
+  {
+    "id": "RID907",
+    "name": "Common hepatic a.",
+    "region": "celiac",
+    "level": 2,
+    "desc": "Runs rightward to porta hepatis; parent of proper hepatic and gastroduodenal",
+    "refs": [],
+    "fmaid": "FMA:14771",
+    "fmaName": "Common hepatic artery"
+  },
+  {
+    "id": "RID915",
+    "name": "Splenic a.",
+    "region": "celiac",
+    "level": 2,
+    "alsoRegions": [
+      "spleen"
+    ],
+    "desc": "Tortuous course along superior pancreas to splenic hilum",
+    "refs": [],
+    "fmaid": "FMA:14773",
+    "fmaName": "Splenic artery"
+  },
+  {
+    "id": "RID909",
+    "name": "Proper hepatic a.",
+    "region": "liver",
+    "level": 3,
+    "desc": "Continuation of common hepatic after gastroduodenal origin",
+    "refs": [],
+    "fmaid": "FMA:14772",
+    "fmaName": "Hepatic artery proper"
+  },
+  {
+    "id": "RID912",
+    "name": "Gastroduodenal a.",
+    "region": "celiac",
+    "level": 3,
+    "desc": "Descends behind duodenum; major source of GI bleeding in ulcers",
+    "refs": [],
+    "fmaid": "FMA:14775",
+    "fmaName": "Gastroduodenal artery"
+  },
+  {
+    "id": "RID34558",
+    "name": "Right gastric a.",
+    "region": "celiac",
+    "level": 4,
+    "desc": "Runs along lesser curvature; anastomoses with left gastric",
+    "refs": [],
+    "fmaid": "FMA:14776",
+    "fmaName": "Right gastric artery"
+  },
+  {
+    "id": "RID910",
+    "name": "Right hepatic a.",
+    "region": "liver",
+    "level": 4,
+    "desc": "Supplies right lobe; divides into anterior and posterior sectoral branches",
+    "refs": [],
+    "fmaid": "FMA:14778",
+    "fmaName": "Right hepatic artery"
+  },
+  {
+    "id": "RID911",
+    "name": "Left hepatic a.",
+    "region": "liver",
+    "level": 4,
+    "desc": "Supplies left lobe and caudate lobe; divides into medial and lateral branches",
+    "refs": [],
+    "fmaid": "FMA:14779",
+    "fmaName": "Left hepatic artery"
+  },
+  {
+    "id": "RID34568",
+    "name": "Cystic a.",
+    "region": "liver",
+    "level": 5,
+    "desc": "Usually from right hepatic a.; supplies gallbladder",
+    "refs": [],
+    "fmaid": "FMA:14835",
+    "fmaName": "Cystic artery"
+  },
+  {
+    "id": "SEG_RHA_ANT",
+    "name": "RHA anterior sector",
+    "region": "liver",
+    "level": 5,
+    "desc": "Anterior sectoral branch of RHA; supplies segments V and VIII",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70441",
+    "fmaName": "Anterior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_RHA_POST",
+    "name": "RHA posterior sector",
+    "region": "liver",
+    "level": 5,
+    "desc": "Posterior sectoral branch of RHA; supplies segments VI and VII",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70444",
+    "fmaName": "Posterior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S5",
+    "name": "Segment V a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to Couinaud segment V (anterior-inferior right lobe)",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70443",
+    "fmaName": "Anterior inferior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S8",
+    "name": "Segment VIII a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to Couinaud segment VIII (anterior-superior right lobe)",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70442",
+    "fmaName": "Anterior superior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S6",
+    "name": "Segment VI a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to Couinaud segment VI (posterior-inferior right lobe)",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70446",
+    "fmaName": "Posterior inferior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S7",
+    "name": "Segment VII a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to Couinaud segment VII (posterior-superior right lobe)",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70445",
+    "fmaName": "Posterior superior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_LHA_MED",
+    "name": "Middle hepatic a. (= Segment IV a.)",
+    "region": "liver",
+    "level": 5,
+    "desc": "Supplies segment IV (quadrate lobe). Also called A4. Most commonly arises from LHA (~48%) but nearly as often from RHA (~44%).",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70448",
+    "fmaName": "Medial segmental hepatic artery"
+  },
+  {
+    "id": "SEG_LHA_LAT",
+    "name": "LHA lateral branch",
+    "region": "liver",
+    "level": 5,
+    "desc": "Lateral sectoral branch of LHA; supplies segments II and III",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70451",
+    "fmaName": "Lateral segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S2",
+    "name": "Segment II a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to segment II (lateral-superior left lobe)",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70452",
+    "fmaName": "Lateral superior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S3",
+    "name": "Segment III a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to segment III (lateral-inferior left lobe)",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:70453",
+    "fmaName": "Lateral inferior segmental hepatic artery"
+  },
+  {
+    "id": "SEG_S1",
+    "name": "Segment I a. (caudate)",
+    "region": "liver",
+    "level": 6,
+    "desc": "Caudate lobe supply; may arise from RHA or LHA or both",
+    "refs": [
+      "favelier2015"
+    ],
+    "fmaid": "FMA:77145",
+    "fmaName": "Artery of caudate lobe"
+  },
+  {
+    "id": "RID914",
+    "name": "Sup. pancreaticoduodenal a.",
+    "region": "pancreas",
+    "level": 4,
+    "desc": "From gastroduodenal a.; anterior & posterior branches supply pancreatic head",
+    "refs": [],
+    "fmaid": "FMA:70437",
+    "fmaName": "Superior pancreaticoduodenal artery"
+  },
+  {
+    "id": "RID913",
+    "name": "Right gastroepiploic a.",
+    "region": "celiac",
+    "level": 4,
+    "desc": "From gastroduodenal a.; runs along greater curvature from right",
+    "refs": [],
+    "fmaid": "FMA:14781",
+    "fmaName": "Right gastro-epiploic artery"
+  },
+  {
+    "id": "PAN_SPDA_ANT",
+    "name": "Ant. sup. pancreaticoduodenal",
+    "region": "pancreas",
+    "level": 5,
+    "desc": "Anterior branch descending on pancreatic head",
+    "refs": [],
+    "fmaid": "FMA:14782",
+    "fmaName": "Anterior superior pancreaticoduodenal artery"
+  },
+  {
+    "id": "PAN_SPDA_POST",
+    "name": "Post. sup. pancreaticoduodenal",
+    "region": "pancreas",
+    "level": 5,
+    "desc": "Posterior branch behind pancreatic head",
+    "refs": [],
+    "fmaid": "FMA:14784",
+    "fmaName": "Posterior superior pancreaticoduodenal artery"
+  },
+  {
+    "id": "RID34570",
+    "name": "Dorsal pancreatic a.",
+    "region": "pancreas",
+    "level": 3,
+    "desc": "Branch of splenic a.; supplies body of pancreas",
+    "refs": [],
+    "fmaid": "FMA:14787",
+    "fmaName": "Dorsal pancreatic artery"
+  },
+  {
+    "id": "SPL_GREAT_PAN",
+    "name": "Great pancreatic a. (a. pancreatica magna)",
+    "region": "pancreas",
+    "level": 3,
+    "desc": "Largest pancreatic branch of splenic a.; supplies body/tail",
+    "refs": [],
+    "fmaid": "FMA:14792",
+    "fmaName": "Great pancreatic artery"
+  },
+  {
+    "id": "SPL_CAUD_PAN",
+    "name": "Caudal pancreatic a.",
+    "region": "pancreas",
+    "level": 3,
+    "desc": "Terminal pancreatic branch; supplies tail of pancreas",
+    "refs": [],
+    "fmaid": "FMA:14793",
+    "fmaName": "Caudal pancreatic artery"
+  },
+  {
+    "id": "PAN_TRANSVERSE",
+    "name": "Transverse pancreatic a.",
+    "region": "pancreas",
+    "level": 4,
+    "desc": "Inferior pancreatic a.; runs along inferior pancreatic border",
+    "refs": [
+      "uflackerAtlas"
+    ]
+  },
+  {
+    "id": "RID916",
+    "name": "Left gastroepiploic a.",
+    "region": "celiac",
+    "level": 3,
+    "alsoRegions": [
+      "spleen"
+    ],
+    "desc": "Branch of splenic a.; runs along greater curvature from left",
+    "refs": [],
+    "fmaid": "FMA:14796",
+    "fmaName": "Left gastro-epiploic artery"
+  },
+  {
+    "id": "RID917",
+    "name": "Short gastric aa.",
+    "region": "celiac",
+    "level": 3,
+    "alsoRegions": [
+      "spleen"
+    ],
+    "desc": "5\u20137 small branches from splenic a. to gastric fundus",
+    "refs": [],
+    "fmaid": "FMA:70808",
+    "fmaName": "Set of short gastric arteries"
+  },
+  {
+    "id": "SPL_POLAR",
+    "name": "Splenic polar aa.",
+    "region": "spleen",
+    "level": 3,
+    "desc": "Terminal branches at splenic hilum: upper and lower polar",
+    "refs": [
+      "bilek2024"
+    ]
+  },
+  {
+    "id": "RID918",
+    "name": "Superior mesenteric a.",
+    "region": "sma",
+    "level": 1,
+    "desc": "Second ventral branch at L1; supplies midgut (duodenum to splenic flexure)",
+    "refs": [],
+    "fmaid": "FMA:14749",
+    "fmaName": "Superior mesenteric artery"
+  },
+  {
+    "id": "RID919",
+    "name": "Inf. pancreaticoduodenal a.",
+    "region": "sma",
+    "level": 2,
+    "desc": "First branch of SMA; anastomoses with sup. pancreaticoduodenal",
+    "refs": [],
+    "fmaid": "FMA:14805",
+    "fmaName": "Inferior pancreaticoduodenal artery"
+  },
+  {
+    "id": "GI_IPDA_ANT",
+    "name": "Ant. inf. pancreaticoduodenal",
+    "region": "pancreas",
+    "level": 3,
+    "desc": "Anterior branch; forms anterior pancreaticoduodenal arcade",
+    "refs": [],
+    "fmaid": "FMA:70479",
+    "fmaName": "Anterior inferior pancreaticoduodenal artery"
+  },
+  {
+    "id": "GI_IPDA_POST",
+    "name": "Post. inf. pancreaticoduodenal",
+    "region": "pancreas",
+    "level": 3,
+    "desc": "Posterior branch; forms posterior pancreaticoduodenal arcade",
+    "refs": [],
+    "fmaid": "FMA:70480",
+    "fmaName": "Posterior inferior pancreaticoduodenal artery"
+  },
+  {
+    "id": "RID920",
+    "name": "Middle colic a.",
+    "region": "sma",
+    "level": 2,
+    "desc": "Supplies transverse colon; right & left branches",
+    "refs": [],
+    "fmaid": "FMA:14810",
+    "fmaName": "Middle colic artery"
+  },
+  {
+    "id": "RID921",
+    "name": "Right colic a.",
+    "region": "sma",
+    "level": 2,
+    "desc": "Supplies ascending colon; may be absent in 10\u201320%",
+    "refs": [],
+    "fmaid": "FMA:14811",
+    "fmaName": "Right colic artery"
+  },
+  {
+    "id": "RID922",
+    "name": "Ileocolic a.",
+    "region": "sma",
+    "level": 2,
+    "desc": "Terminal SMA branch; supplies ileum, cecum, appendix",
+    "refs": [],
+    "fmaid": "FMA:14815",
+    "fmaName": "Ileocolic artery"
+  },
+  {
+    "id": "RID34580",
+    "name": "Jejunal aa.",
+    "region": "sma",
+    "level": 2,
+    "desc": "4\u20136 branches forming arterial arcades in mesentery",
+    "refs": [],
+    "fmaid": "FMA:70809",
+    "fmaName": "Set of jejunal arteries"
+  },
+  {
+    "id": "RID34581",
+    "name": "Ileal aa.",
+    "region": "sma",
+    "level": 2,
+    "desc": "Multiple branches to ileum; fewer arcades than jejunal",
+    "refs": [],
+    "fmaid": "FMA:70810",
+    "fmaName": "Set of ileal arteries"
+  },
+  {
+    "id": "GI_APPENDICULAR",
+    "name": "Appendicular a.",
+    "region": "sma",
+    "level": 3,
+    "desc": "Branch of ileocolic; sole supply to appendix",
+    "refs": [],
+    "fmaid": "FMA:14818",
+    "fmaName": "Appendicular artery"
+  },
+  {
+    "id": "GI_MARGINAL_R",
+    "name": "Marginal artery of colon",
+    "region": "sma",
+    "level": 3,
+    "desc": "Right portion of marginal artery of Drummond along colon",
+    "refs": [],
+    "fmaid": "FMA:14831",
+    "fmaName": "Marginal artery of colon"
+  },
+  {
+    "id": "GI_VASA_RECTA_SB",
+    "name": "Vasa recta (small bowel)",
+    "region": "sma",
+    "level": 3,
+    "desc": "Terminal straight arteries from arcades to bowel wall",
+    "refs": [
+      "ajr_ibd2006"
+    ]
+  },
+  {
+    "id": "RID34500_R",
+    "name": "Right inferior phrenic a.",
+    "region": "paired",
+    "level": 1,
+    "alsoRegions": [
+      "adrenal"
+    ],
+    "desc": "Supplies right inferior diaphragm; gives off superior suprarenal branches. Origin highly variable: aorta (~50%), celiac trunk (~36%), or right renal a. (~10%).",
+    "refs": [],
+    "fmaid": "FMA:14746",
+    "fmaName": "Right inferior phrenic artery"
+  },
+  {
+    "id": "RID34500_L",
+    "name": "Left inferior phrenic a.",
+    "region": "paired",
+    "level": 1,
+    "alsoRegions": [
+      "adrenal"
+    ],
+    "desc": "Supplies left inferior diaphragm; gives off superior suprarenal branches. Origin: aorta (~47%) or celiac trunk (~46%).",
+    "refs": [],
+    "fmaid": "FMA:14747",
+    "fmaName": "Left inferior phrenic artery"
+  },
+  {
+    "id": "ADR_SUP_R",
+    "name": "R. superior suprarenal aa.",
+    "region": "adrenal",
+    "level": 2,
+    "desc": "Multiple small branches from right inferior phrenic a. to right adrenal gland",
+    "refs": [],
+    "fmaid": "FMA:14864",
+    "fmaName": "Right superior suprarenal artery"
+  },
+  {
+    "id": "ADR_SUP_L",
+    "name": "L. superior suprarenal aa.",
+    "region": "adrenal",
+    "level": 2,
+    "desc": "Multiple small branches from left inferior phrenic a. to left adrenal gland",
+    "refs": [],
+    "fmaid": "FMA:14865",
+    "fmaName": "Left superior suprarenal artery"
+  },
+  {
+    "id": "RID34502_R",
+    "name": "R. middle suprarenal a.",
+    "region": "adrenal",
+    "level": 1,
+    "desc": "From aorta directly to right adrenal gland",
+    "refs": [],
+    "fmaid": "FMA:14755",
+    "fmaName": "Right middle suprarenal artery"
+  },
+  {
+    "id": "RID34502_L",
+    "name": "L. middle suprarenal a.",
+    "region": "adrenal",
+    "level": 1,
+    "desc": "From aorta directly to left adrenal gland",
+    "refs": [],
+    "fmaid": "FMA:14756",
+    "fmaName": "Left middle suprarenal artery"
+  },
+  {
+    "id": "ADR_INF_R",
+    "name": "R. inferior suprarenal a.",
+    "region": "adrenal",
+    "level": 2,
+    "desc": "From right renal artery to inferior pole of right adrenal gland",
+    "refs": [],
+    "fmaid": "FMA:69265",
+    "fmaName": "Right inferior suprarenal artery"
+  },
+  {
+    "id": "ADR_INF_L",
+    "name": "L. inferior suprarenal a.",
+    "region": "adrenal",
+    "level": 2,
+    "desc": "From left renal artery to inferior pole of left adrenal gland",
+    "refs": [],
+    "fmaid": "FMA:69266",
+    "fmaName": "Left inferior suprarenal artery"
+  },
+  {
+    "id": "RID34508",
+    "name": "Right renal a.",
+    "region": "renal",
+    "level": 1,
+    "refs": [
+      "urban2001",
+      "white2021",
+      "kafarov2023"
+    ],
+    "desc": "Longer course; passes posterior to IVC to right kidney. Arises from aorta at L1\u2013L2. Pre-hilar bifurcation into anterior and posterior divisions; the lower segmental a. commonly arises as an early branch from the main trunk.",
+    "fmaid": "FMA:14751",
+    "fmaName": "Renal artery"
+  },
+  {
+    "id": "RID34509",
+    "name": "Left renal a.",
+    "region": "renal",
+    "level": 1,
+    "refs": [
+      "urban2001",
+      "white2021",
+      "kafarov2023"
+    ],
+    "desc": "Shorter course; passes posterior to left renal vein. Arises from aorta at L1\u2013L2. Pre-hilar bifurcation into anterior and posterior divisions; the lower segmental a. typically arises from the anterior division.",
+    "fmaid": "FMA:14751",
+    "fmaName": "Renal artery"
+  },
+  {
+    "id": "REN_ANT_DIV",
+    "name": "R. anterior division",
+    "region": "renal",
+    "level": 2,
+    "refs": [
+      "urban2001",
+      "white2021"
+    ],
+    "desc": "Anterior division of right renal artery; supplies ventral renal parenchyma (~75% of renal blood flow). Gives rise to apical, upper (ant. superior), and middle (ant. inferior) segmental arteries.",
+    "fmaName": "Anterior division of right renal artery",
+    "fmaid": "FMA:70486"
+  },
+  {
+    "id": "REN_POST_DIV",
+    "name": "R. posterior division",
+    "region": "renal",
+    "level": 2,
+    "refs": [
+      "kafarov2023",
+      "mishra2015"
+    ],
+    "desc": "Posterior division of right renal artery; supplies dorsal renal parenchyma behind the renal pelvis (~25% of renal blood flow). Divides into posterior superior and posterior inferior segmental branches in the most prevalent pattern (~54%). The apical segmental a. may arise from this division in ~23\u201325% of cases.",
+    "fmaName": "Posterior division of right renal artery",
+    "fmaid": "FMA:70489"
+  },
+  {
+    "id": "REN_APICAL",
+    "name": "R. apical segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "mishra2015",
+      "urban2001"
+    ],
+    "desc": "Supplies apical (superior) renal segment. Usually from anterior division (~75%), but arises from posterior division in ~23\u201325% on the right.",
+    "fmaName": "Superior segmental branch of right renal artery",
+    "fmaid": "FMA:86340"
+  },
+  {
+    "id": "REN_UPPER",
+    "name": "R. upper (ant. superior) segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "mishra2015",
+      "urban2001"
+    ],
+    "desc": "Supplies upper anterior renal segment (anterior to upper calyces). Rarely may arise from the posterior division (~10%).",
+    "fmaName": "Anterior superior segmental branch of right renal artery",
+    "fmaid": "FMA:86342"
+  },
+  {
+    "id": "REN_MIDDLE",
+    "name": "R. middle (ant. inferior) segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "urban2001"
+    ],
+    "desc": "Supplies middle anterior renal segment (anterior to lower calyces).",
+    "fmaName": "Anterior inferior segmental branch of right renal artery",
+    "fmaid": "FMA:86344"
+  },
+  {
+    "id": "REN_LOWER",
+    "name": "R. lower segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "urban2001",
+      "white2021",
+      "kafarov2023"
+    ],
+    "desc": "Supplies lower (inferior) renal segment. On the right, commonly arises as an early branch of the main renal artery trunk; may also arise from the anterior division.",
+    "fmaName": "Inferior segmental branch of right renal artery",
+    "fmaid": "FMA:86346"
+  },
+  {
+    "id": "REN_POST_SUP",
+    "name": "R. post. superior segmental",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "kafarov2023"
+    ],
+    "desc": "Superior branch of posterior division; supplies upper posterior renal parenchyma dorsal to the renal pelvis. Separated from anterior segments by the avascular plane (Br\u00f6del line)."
+  },
+  {
+    "id": "REN_POST_INF",
+    "name": "R. post. inferior segmental",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "kafarov2023",
+      "white2021"
+    ],
+    "desc": "Inferior branch of posterior division; supplies lower posterior renal parenchyma; may extend to the inferior calyx in ~73% of cases."
+  },
+  {
+    "id": "REN_L_ANT_DIV",
+    "name": "L. anterior division",
+    "region": "renal",
+    "level": 2,
+    "refs": [
+      "urban2001",
+      "white2021"
+    ],
+    "desc": "Anterior division of left renal artery; supplies ventral renal parenchyma (~75% of renal blood flow). Gives rise to apical, upper (ant. superior), middle (ant. inferior), and lower segmental arteries.",
+    "fmaName": "Anterior division of left renal artery",
+    "fmaid": "FMA:70487"
+  },
+  {
+    "id": "REN_L_POST_DIV",
+    "name": "L. posterior division",
+    "region": "renal",
+    "level": 2,
+    "refs": [
+      "kafarov2023",
+      "mishra2015"
+    ],
+    "desc": "Posterior division of left renal artery; supplies dorsal renal parenchyma behind the renal pelvis (~25% of renal blood flow). Divides into posterior superior and posterior inferior segmental branches in the most prevalent pattern (~54%). The apical segmental a. may arise from this division in ~17% of cases on the left.",
+    "fmaName": "Posterior division of left renal artery",
+    "fmaid": "FMA:70490"
+  },
+  {
+    "id": "REN_L_APICAL",
+    "name": "L. apical segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "mishra2015"
+    ],
+    "desc": "Supplies apical (superior) renal segment. Usually from anterior division (~83% on left), but arises from posterior division in ~17%.",
+    "fmaName": "Superior segmental branch of left renal artery",
+    "fmaid": "FMA:86341"
+  },
+  {
+    "id": "REN_L_UPPER",
+    "name": "L. upper (ant. superior) segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "mishra2015",
+      "urban2001"
+    ],
+    "desc": "Supplies upper anterior renal segment (anterior to upper calyces). Rarely may arise from the posterior division (~10%).",
+    "fmaName": "Anterior superior segmental branch of left renal artery",
+    "fmaid": "FMA:86343"
+  },
+  {
+    "id": "REN_L_MIDDLE",
+    "name": "L. middle (ant. inferior) segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "urban2001"
+    ],
+    "desc": "Supplies middle anterior renal segment (anterior to lower calyces).",
+    "fmaName": "Anterior inferior segmental branch of left renal artery",
+    "fmaid": "FMA:86345"
+  },
+  {
+    "id": "REN_L_LOWER",
+    "name": "L. lower segmental a.",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "urban2001",
+      "kafarov2023"
+    ],
+    "desc": "Supplies lower (inferior) renal segment. On the left, most commonly arises from the anterior division; may arise as an independent early branch from the main renal artery trunk in ~17% of cases.",
+    "fmaName": "Inferior segmental branch of left renal artery",
+    "fmaid": "FMA:86347"
+  },
+  {
+    "id": "REN_L_POST_SUP",
+    "name": "L. post. superior segmental",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "kafarov2023"
+    ],
+    "desc": "Superior branch of posterior division; supplies upper posterior renal parenchyma dorsal to the renal pelvis. Separated from anterior segments by the avascular plane (Br\u00f6del line)."
+  },
+  {
+    "id": "REN_L_POST_INF",
+    "name": "L. post. inferior segmental",
+    "region": "renal",
+    "level": 3,
+    "refs": [
+      "kafarov2023",
+      "white2021"
+    ],
+    "desc": "Inferior branch of posterior division; supplies lower posterior renal parenchyma."
+  },
+  {
+    "id": "PEL_OVARIAN_R",
+    "name": "R. ovarian a.",
+    "region": "pelvis_f",
+    "level": 1,
+    "desc": "Arises from anterolateral aorta at L2; descends in suspensory ligament of ovary; anastomoses with uterine a.",
+    "refs": [],
+    "fmaid": "FMA:14762",
+    "fmaName": "Right ovarian artery"
+  },
+  {
+    "id": "PEL_OVARIAN_L",
+    "name": "L. ovarian a.",
+    "region": "pelvis_f",
+    "level": 1,
+    "desc": "Arises from anterolateral aorta at L2; descends in suspensory ligament of ovary; anastomoses with uterine a.",
+    "refs": [],
+    "fmaid": "FMA:14763",
+    "fmaName": "Left ovarian artery"
+  },
+  {
+    "id": "PEL_TESTICULAR_R",
+    "name": "R. testicular a.",
+    "region": "pelvis_m",
+    "level": 1,
+    "desc": "Arises from anterolateral aorta at L2; long retroperitoneal course to testis through inguinal canal",
+    "refs": [],
+    "fmaid": "FMA:14759",
+    "fmaName": "Right testicular artery"
+  },
+  {
+    "id": "PEL_TESTICULAR_L",
+    "name": "L. testicular a.",
+    "region": "pelvis_m",
+    "level": 1,
+    "desc": "Arises from anterolateral aorta at L2; long retroperitoneal course to testis through inguinal canal",
+    "refs": [],
+    "fmaid": "FMA:14760",
+    "fmaName": "Left testicular artery"
+  },
+  {
+    "id": "RID34504",
+    "name": "Lumbar aa.",
+    "region": "parietal",
+    "level": 1,
+    "desc": "Four paired segmental branches; supply posterior abdominal wall",
+    "refs": [],
+    "fmaid": "FMA:70807",
+    "fmaName": "Set of lumbar arteries"
+  },
+  {
+    "id": "RID34506",
+    "name": "Median sacral a.",
+    "region": "parietal",
+    "level": 1,
+    "desc": "Unpaired; from posterior aorta above bifurcation; to sacrum/coccyx",
+    "refs": [],
+    "fmaid": "FMA:14757",
+    "fmaName": "Median sacral artery"
+  },
+  {
+    "id": "RID928",
+    "name": "Inferior mesenteric a.",
+    "region": "ima",
+    "level": 1,
+    "desc": "Third ventral branch at L3; supplies hindgut (splenic flexure to rectum)",
+    "refs": [],
+    "fmaid": "FMA:14750",
+    "fmaName": "Inferior mesenteric artery"
+  },
+  {
+    "id": "RID929",
+    "name": "Left colic a.",
+    "region": "ima",
+    "level": 2,
+    "desc": "Supplies descending colon; ascending & descending branches",
+    "refs": [],
+    "fmaid": "FMA:14826",
+    "fmaName": "Left colic artery"
+  },
+  {
+    "id": "RID930",
+    "name": "Sigmoid aa.",
+    "region": "ima",
+    "level": 2,
+    "desc": "2\u20134 branches supplying sigmoid colon",
+    "refs": [],
+    "fmaid": "FMA:70811",
+    "fmaName": "Set of sigmoid arteries"
+  },
+  {
+    "id": "RID931",
+    "name": "Superior rectal a.",
+    "region": "ima",
+    "level": 2,
+    "desc": "Terminal IMA branch; supplies upper rectum",
+    "refs": [],
+    "fmaid": "FMA:14832",
+    "fmaName": "Superior rectal artery"
+  },
+  {
+    "id": "GI_ARC_RIOLAN",
+    "name": "Arc of Riolan",
+    "region": "ima",
+    "level": 3,
+    "desc": "Meandering mesenteric a.; variable collateral between SMA and IMA territories",
+    "refs": [
+      "shi2021",
+      "wang2021"
+    ]
+  },
+  {
+    "id": "RID34520",
+    "name": "R. common iliac a.",
+    "region": "iliac",
+    "level": 1,
+    "desc": "Right terminal branch of abdominal aorta at L4",
+    "refs": [],
+    "fmaid": "FMA:14765",
+    "fmaName": "Right common iliac artery"
+  },
+  {
+    "id": "RID34521",
+    "name": "L. common iliac a.",
+    "region": "iliac",
+    "level": 1,
+    "desc": "Left terminal branch of abdominal aorta at L4",
+    "refs": [],
+    "fmaid": "FMA:14766",
+    "fmaName": "Left common iliac artery"
+  },
+  {
+    "id": "RID936",
+    "name": "R. internal iliac a.",
+    "region": "pelvis",
+    "level": 2,
+    "desc": "Right; supplies pelvic organs, gluteal region, perineum",
+    "refs": [],
+    "fmaid": "FMA:18809",
+    "fmaName": "Right internal iliac artery"
+  },
+  {
+    "id": "PEL_ANT_DIV",
+    "name": "R. anterior division (IIA)",
+    "region": "pelvis",
+    "level": 3,
+    "desc": "Right anterior trunk; visceral and parietal branches",
+    "refs": [],
+    "fmaid": "FMA:69799",
+    "fmaName": "Anterior division of right internal iliac artery"
+  },
+  {
+    "id": "PEL_POST_DIV",
+    "name": "R. posterior division (IIA)",
+    "region": "pelvis",
+    "level": 3,
+    "desc": "Right posterior trunk; parietal branches",
+    "refs": [],
+    "fmaid": "FMA:69801",
+    "fmaName": "Posterior division of right internal iliac artery"
+  },
+  {
+    "id": "RID34530",
+    "name": "R. superior gluteal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right; largest branch of posterior division; exits greater sciatic foramen",
+    "refs": [],
+    "fmaid": "FMA:18869",
+    "fmaName": "Right superior gluteal artery"
+  },
+  {
+    "id": "RID34531",
+    "name": "R. inferior gluteal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right anterior division; exits below piriformis; supplies gluteus maximus",
+    "refs": [],
+    "fmaid": "FMA:18872",
+    "fmaName": "Right inferior gluteal artery"
+  },
+  {
+    "id": "RID34532",
+    "name": "R. internal pudendal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right anterior division; supplies external genitalia and perineum",
+    "refs": [],
+    "fmaid": "FMA:18836",
+    "fmaName": "Right internal pudendal artery"
+  },
+  {
+    "id": "RID34533",
+    "name": "R. obturator a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right anterior division; exits via obturator foramen to medial thigh",
+    "refs": [],
+    "fmaid": "FMA:18866",
+    "fmaName": "Right obturator artery"
+  },
+  {
+    "id": "RID34534",
+    "name": "R. uterine a.",
+    "region": "pelvis_f",
+    "level": 4,
+    "desc": "Right anterior division (\u2640); crosses ureter ('water under the bridge')",
+    "refs": [],
+    "fmaid": "FMA:18830",
+    "fmaName": "Right uterine artery"
+  },
+  {
+    "id": "PEL_UMBILICAL",
+    "name": "R. umbilical a. (patent part)",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right proximal patent segment; gives off superior vesical branches",
+    "refs": [
+      "hampel2023"
+    ],
+    "fmaid": "FMA:77151",
+    "fmaName": "Patent part of umbilical artery"
+  },
+  {
+    "id": "RID34535",
+    "name": "R. superior vesical a.",
+    "region": "pelvis",
+    "level": 5,
+    "desc": "Right; from patent umbilical a.; supplies superior bladder",
+    "refs": [],
+    "fmaid": "FMA:18840",
+    "fmaName": "Right superior vesical artery"
+  },
+  {
+    "id": "RID34536",
+    "name": "R. inferior vesical a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right anterior division; supplies inferior bladder, prostate (\u2642), vagina (\u2640)",
+    "refs": [],
+    "fmaid": "FMA:18824",
+    "fmaName": "Right inferior vesical artery"
+  },
+  {
+    "id": "RID34537",
+    "name": "R. middle rectal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right anterior division; supplies mid-rectum",
+    "refs": [],
+    "fmaid": "FMA:18827",
+    "fmaName": "Right middle rectal artery"
+  },
+  {
+    "id": "RID34538",
+    "name": "R. iliolumbar a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right posterior division; ascends to supply iliacus and psoas",
+    "refs": [],
+    "fmaid": "FMA:18846",
+    "fmaName": "Right iliolumbar artery"
+  },
+  {
+    "id": "RID34539",
+    "name": "R. lateral sacral aa.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right posterior division; supply sacral canal",
+    "refs": [],
+    "fmaid": "FMA:70812",
+    "fmaName": "Set of lateral sacral arteries"
+  },
+  {
+    "id": "PEL_UT_ASC",
+    "name": "R. uterine a. ascending branch",
+    "region": "pelvis_f",
+    "level": 5,
+    "desc": "Right; ascends along lateral uterine wall; supplies corpus",
+    "refs": [
+      "konarska2024",
+      "bayraktar2026"
+    ]
+  },
+  {
+    "id": "PEL_UT_CERVICOVAG",
+    "name": "R. cervicovaginal branch",
+    "region": "pelvis_f",
+    "level": 5,
+    "desc": "Right; descending branch; supplies cervix and upper vagina",
+    "refs": [
+      "konarska2024",
+      "bayraktar2026"
+    ]
+  },
+  {
+    "id": "PEL_TUBAL",
+    "name": "R. tubal branch",
+    "region": "pelvis_f",
+    "level": 5,
+    "desc": "Right; branch to uterine tube; anastomoses with ovarian a.",
+    "refs": [],
+    "fmaid": "FMA:75576",
+    "fmaName": "Set of tubal branches of ovarian artery"
+  },
+  {
+    "id": "PEL_PROSTATE",
+    "name": "R. prostatic aa.",
+    "region": "pelvis_m",
+    "level": 5,
+    "desc": "Right; from inferior vesical a.; supply prostate gland",
+    "refs": [
+      "dias2021"
+    ]
+  },
+  {
+    "id": "PEL_DEFERENTIAL",
+    "name": "R. a. of ductus deferens",
+    "region": "pelvis_m",
+    "level": 5,
+    "desc": "Right; from superior or inferior vesical; supplies vas deferens",
+    "refs": [],
+    "fmaid": "FMA:18930",
+    "fmaName": "Artery of ductus deferens"
+  },
+  {
+    "id": "PEL_CREMASTERIC",
+    "name": "R. cremasteric a.",
+    "region": "pelvis_m",
+    "level": 5,
+    "desc": "Right; from inferior epigastric; supplies cremasteric muscle and tunica",
+    "refs": [],
+    "fmaid": "FMA:70193",
+    "fmaName": "Right cremasteric artery"
+  },
+  {
+    "id": "PEL_INF_RECTAL",
+    "name": "R. inferior rectal a.",
+    "region": "pelvis",
+    "level": 5,
+    "desc": "Right; branch of internal pudendal a.; supplies lower rectum and anal canal",
+    "refs": [],
+    "fmaid": "FMA:20825",
+    "fmaName": "Right inferior rectal artery"
+  },
+  {
+    "id": "RID935",
+    "name": "R. external iliac a.",
+    "region": "iliac",
+    "level": 2,
+    "desc": "Right; continues as femoral a. below inguinal ligament",
+    "refs": [],
+    "fmaid": "FMA:18806",
+    "fmaName": "Right external iliac artery"
+  },
+  {
+    "id": "RID34540",
+    "name": "R. inferior epigastric a.",
+    "region": "iliac",
+    "level": 3,
+    "desc": "Right; ascends in rectus sheath; landmark for inguinal hernia classification",
+    "refs": [],
+    "fmaid": "FMA:20688",
+    "fmaName": "Right inferior epigastric artery"
+  },
+  {
+    "id": "RID34541",
+    "name": "R. deep circumflex iliac a.",
+    "region": "iliac",
+    "level": 3,
+    "desc": "Right; runs along iliac crest; supplies iliacus and transversalis",
+    "refs": [],
+    "fmaid": "FMA:20690",
+    "fmaName": "Right deep circumflex iliac artery"
+  },
+  {
+    "id": "RID936_L",
+    "name": "L. internal iliac a.",
+    "region": "pelvis",
+    "level": 2,
+    "desc": "Left; supplies pelvic organs, gluteal region, perineum",
+    "refs": [],
+    "fmaid": "FMA:18810",
+    "fmaName": "Left internal iliac artery"
+  },
+  {
+    "id": "PEL_ANT_DIV_L",
+    "name": "L. anterior division (IIA)",
+    "region": "pelvis",
+    "level": 3,
+    "desc": "Left anterior trunk; visceral and parietal branches",
+    "refs": [],
+    "fmaid": "FMA:69800",
+    "fmaName": "Anterior division of left internal iliac artery"
+  },
+  {
+    "id": "PEL_POST_DIV_L",
+    "name": "L. posterior division (IIA)",
+    "region": "pelvis",
+    "level": 3,
+    "desc": "Left posterior trunk; parietal branches",
+    "refs": [],
+    "fmaid": "FMA:69802",
+    "fmaName": "Posterior division of left internal iliac artery"
+  },
+  {
+    "id": "RID34530_L",
+    "name": "L. superior gluteal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left; largest branch of posterior division; exits greater sciatic foramen",
+    "refs": [],
+    "fmaid": "FMA:18870",
+    "fmaName": "Left superior gluteal artery"
+  },
+  {
+    "id": "RID34531_L",
+    "name": "L. inferior gluteal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left anterior division; exits below piriformis; supplies gluteus maximus",
+    "refs": [],
+    "fmaid": "FMA:18873",
+    "fmaName": "Left inferior gluteal artery"
+  },
+  {
+    "id": "RID34532_L",
+    "name": "L. internal pudendal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left anterior division; supplies external genitalia and perineum",
+    "refs": [],
+    "fmaid": "FMA:18837",
+    "fmaName": "Left internal pudendal artery"
+  },
+  {
+    "id": "RID34533_L",
+    "name": "L. obturator a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left anterior division; exits via obturator foramen to medial thigh",
+    "refs": [],
+    "fmaid": "FMA:18867",
+    "fmaName": "Left obturator artery"
+  },
+  {
+    "id": "RID34534_L",
+    "name": "L. uterine a.",
+    "region": "pelvis_f",
+    "level": 4,
+    "desc": "Left anterior division (\u2640); crosses ureter ('water under the bridge')",
+    "refs": [],
+    "fmaid": "FMA:18831",
+    "fmaName": "Left uterine artery"
+  },
+  {
+    "id": "RID34535_L",
+    "name": "L. superior vesical a.",
+    "region": "pelvis",
+    "level": 5,
+    "desc": "Left; from patent umbilical a.; supplies superior bladder",
+    "refs": [],
+    "fmaid": "FMA:18841",
+    "fmaName": "Left superior vesical artery"
+  },
+  {
+    "id": "RID34536_L",
+    "name": "L. inferior vesical a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left anterior division; supplies inferior bladder, prostate (\u2642), vagina (\u2640)",
+    "refs": [],
+    "fmaid": "FMA:18825",
+    "fmaName": "Left inferior vesical artery"
+  },
+  {
+    "id": "RID34537_L",
+    "name": "L. middle rectal a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left anterior division; supplies mid-rectum",
+    "refs": [],
+    "fmaid": "FMA:18828",
+    "fmaName": "Left middle rectal artery"
+  },
+  {
+    "id": "RID34538_L",
+    "name": "L. iliolumbar a.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left posterior division; ascends to supply iliacus and psoas",
+    "refs": [],
+    "fmaid": "FMA:18847",
+    "fmaName": "Left iliolumbar artery"
+  },
+  {
+    "id": "RID34539_L",
+    "name": "L. lateral sacral aa.",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Left posterior division; supply sacral canal",
+    "refs": [],
+    "fmaid": "FMA:70812",
+    "fmaName": "Set of lateral sacral arteries"
+  },
+  {
+    "id": "PEL_UT_ASC_L",
+    "name": "L. uterine a. ascending branch",
+    "region": "pelvis_f",
+    "level": 5,
+    "desc": "Left; ascends along lateral uterine wall; supplies corpus",
+    "refs": [
+      "konarska2024",
+      "bayraktar2026"
+    ]
+  },
+  {
+    "id": "PEL_UT_CERVICOVAG_L",
+    "name": "L. cervicovaginal branch",
+    "region": "pelvis_f",
+    "level": 5,
+    "desc": "Left; descending branch; supplies cervix and upper vagina",
+    "refs": [
+      "konarska2024",
+      "bayraktar2026"
+    ]
+  },
+  {
+    "id": "PEL_TUBAL_L",
+    "name": "L. tubal branch",
+    "region": "pelvis_f",
+    "level": 5,
+    "desc": "Left; branch to uterine tube; anastomoses with ovarian a.",
+    "refs": [],
+    "fmaid": "FMA:75576",
+    "fmaName": "Set of tubal branches of ovarian artery"
+  },
+  {
+    "id": "PEL_PROSTATE_L",
+    "name": "L. prostatic aa.",
+    "region": "pelvis_m",
+    "level": 5,
+    "desc": "Left; from inferior vesical a.; supply prostate gland",
+    "refs": [
+      "dias2021"
+    ]
+  },
+  {
+    "id": "PEL_DEFERENTIAL_L",
+    "name": "L. a. of ductus deferens",
+    "region": "pelvis_m",
+    "level": 5,
+    "desc": "Left; from superior or inferior vesical; supplies vas deferens",
+    "refs": [],
+    "fmaid": "FMA:18930",
+    "fmaName": "Artery of ductus deferens"
+  },
+  {
+    "id": "PEL_CREMASTERIC_L",
+    "name": "L. cremasteric a.",
+    "region": "pelvis_m",
+    "level": 5,
+    "desc": "Left; from inferior epigastric; supplies cremasteric muscle and tunica",
+    "refs": [],
+    "fmaid": "FMA:70194",
+    "fmaName": "Left cremasteric artery"
+  },
+  {
+    "id": "PEL_INF_RECTAL_L",
+    "name": "L. inferior rectal a.",
+    "region": "pelvis",
+    "level": 5,
+    "desc": "Left; branch of internal pudendal a.; supplies lower rectum and anal canal",
+    "refs": [],
+    "fmaid": "FMA:20826",
+    "fmaName": "Left inferior rectal artery"
+  },
+  {
+    "id": "RID935_L",
+    "name": "L. external iliac a.",
+    "region": "iliac",
+    "level": 2,
+    "desc": "Left; continues as femoral a. below inguinal ligament",
+    "refs": [],
+    "fmaid": "FMA:18807",
+    "fmaName": "Left external iliac artery"
+  },
+  {
+    "id": "RID34540_L",
+    "name": "L. inferior epigastric a.",
+    "region": "iliac",
+    "level": 3,
+    "desc": "Left; ascends in rectus sheath; landmark for inguinal hernia classification",
+    "refs": [],
+    "fmaid": "FMA:20689",
+    "fmaName": "Left inferior epigastric artery"
+  },
+  {
+    "id": "RID34541_L",
+    "name": "L. deep circumflex iliac a.",
+    "region": "iliac",
+    "level": 3,
+    "desc": "Left; runs along iliac crest; supplies iliacus and transversalis",
+    "refs": [],
+    "fmaid": "FMA:20691",
+    "fmaName": "Left deep circumflex iliac artery"
+  },
+  {
+    "id": "SEG_S4A",
+    "name": "Segment 4A a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to Couinaud subsegment IVa (superior)",
+    "fmaid": "FMA:70449",
+    "fmaName": "Medial superior segmental hepatic artery",
+    "refs": [
+      "favelier2015"
+    ]
+  },
+  {
+    "id": "SEG_S4B",
+    "name": "Segment 4B a.",
+    "region": "liver",
+    "level": 6,
+    "desc": "Segmental artery to Couinaud subsegment IVb (inferior)",
+    "fmaid": "FMA:70450",
+    "fmaName": "Medial inferior segmental hepatic artery",
+    "refs": [
+      "favelier2015"
+    ]
+  },
+  {
+    "id": "PEL_UMBILICAL_L",
+    "name": "L. umbilical a. (patent part)",
+    "region": "pelvis",
+    "level": 4,
+    "desc": "Right proximal patent segment; gives off superior vesical branches",
+    "refs": [
+      "hampel2023"
+    ],
+    "fmaid": "FMA:77151",
+    "fmaName": "Patent part of umbilical artery"
+  }
+]

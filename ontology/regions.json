@@ -1,0 +1,36 @@
+{
+  "colors": {
+    "aorta": "#DC2626",
+    "celiac": "#EA580C",
+    "liver": "#F59E0B",
+    "spleen": "#A855F7",
+    "pancreas": "#EC4899",
+    "sma": "#D97706",
+    "ima": "#65A30D",
+    "paired": "#0891B2",
+    "renal": "#06B6D4",
+    "adrenal": "#14B8A6",
+    "parietal": "#6366F1",
+    "iliac": "#DB2777",
+    "pelvis": "#9333EA",
+    "pelvis_f": "#E879F9",
+    "pelvis_m": "#7C3AED"
+  },
+  "labels": {
+    "aorta": "Aorta",
+    "celiac": "Celiac",
+    "liver": "Hepatic",
+    "spleen": "Splenic",
+    "pancreas": "Pancreas",
+    "sma": "SMA",
+    "ima": "IMA",
+    "paired": "Inf. Phrenic",
+    "renal": "Renal",
+    "adrenal": "Adrenal",
+    "parietal": "Parietal",
+    "iliac": "Iliac",
+    "pelvis": "Pelvic",
+    "pelvis_f": "Pelvic ♀",
+    "pelvis_m": "Pelvic ♂"
+  }
+}

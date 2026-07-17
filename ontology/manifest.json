@@ -1,0 +1,13 @@
+{
+  "name": "VeraLex Arterial Ontology",
+  "title": "Vascular Evidence-based Reference Anatomy: VeraLex Arterial Ontology — Abdomen & Pelvis",
+  "version": "v00.01",
+  "released": "2026-07-16",
+  "coverage": "Abdomen & pelvis",
+  "license": {
+    "code": "Apache-2.0",
+    "data": "CC-BY-4.0"
+  },
+  "radlex": "Independent extension of RadLex; not affiliated with or endorsed by RSNA.",
+  "versioningPolicy": "MAJOR.MINOR (vMM.mm). MINOR = additive changes (new concepts, edges, references, description edits). MAJOR = breaking changes to existing VERAIDs or to the hierarchy's meaning. VERAIDs are permanent and are never reused; deprecated concepts are flagged, not deleted."
+}

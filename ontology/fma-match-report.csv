@@ -1,0 +1,135 @@
+veraid,internal_id,concept,radlex_rid,fma_id,fma_label,refs
+VERAID0001,RID480,Abdominal aorta,RID480,FMA:3789,Abdominal aorta,
+VERAID0002,RID905,Celiac trunk,RID905,FMA:50737,Celiac artery,
+VERAID0003,RID906,Left gastric a.,RID906,FMA:14768,Left gastric artery,
+VERAID0004,RID907,Common hepatic a.,RID907,FMA:14771,Common hepatic artery,
+VERAID0005,RID915,Splenic a.,RID915,FMA:14773,Splenic artery,
+VERAID0006,RID909,Proper hepatic a.,RID909,FMA:14772,Hepatic artery proper,
+VERAID0007,RID912,Gastroduodenal a.,RID912,FMA:14775,Gastroduodenal artery,
+VERAID0008,RID34558,Right gastric a.,RID34558,FMA:14776,Right gastric artery,
+VERAID0009,RID910,Right hepatic a.,RID910,FMA:14778,Right hepatic artery,
+VERAID0010,RID911,Left hepatic a.,RID911,FMA:14779,Left hepatic artery,
+VERAID0011,RID34568,Cystic a.,RID34568,FMA:14835,Cystic artery,
+VERAID0012,SEG_RHA_ANT,RHA anterior sector,,FMA:70441,Anterior segmental hepatic artery,favelier2015
+VERAID0013,SEG_RHA_POST,RHA posterior sector,,FMA:70444,Posterior segmental hepatic artery,favelier2015
+VERAID0014,SEG_S5,Segment V a.,,FMA:70443,Anterior inferior segmental hepatic artery,favelier2015
+VERAID0015,SEG_S8,Segment VIII a.,,FMA:70442,Anterior superior segmental hepatic artery,favelier2015
+VERAID0016,SEG_S6,Segment VI a.,,FMA:70446,Posterior inferior segmental hepatic artery,favelier2015
+VERAID0017,SEG_S7,Segment VII a.,,FMA:70445,Posterior superior segmental hepatic artery,favelier2015
+VERAID0018,SEG_LHA_MED,Middle hepatic a. (= Segment IV a.),,FMA:70448,Medial segmental hepatic artery,favelier2015
+VERAID0019,SEG_S4A,Segment 4A a.,,FMA:70449,Medial superior segmental hepatic artery,favelier2015
+VERAID0020,SEG_S4B,Segment 4B a.,,FMA:70450,Medial inferior segmental hepatic artery,favelier2015
+VERAID0021,SEG_LHA_LAT,LHA lateral branch,,FMA:70451,Lateral segmental hepatic artery,favelier2015
+VERAID0022,SEG_S2,Segment II a.,,FMA:70452,Lateral superior segmental hepatic artery,favelier2015
+VERAID0023,SEG_S3,Segment III a.,,FMA:70453,Lateral inferior segmental hepatic artery,favelier2015
+VERAID0024,SEG_S1,Segment I a. (caudate),,FMA:77145,Artery of caudate lobe,favelier2015
+VERAID0025,RID914,Sup. pancreaticoduodenal a.,RID914,FMA:70437,Superior pancreaticoduodenal artery,
+VERAID0026,RID913,Right gastroepiploic a.,RID913,FMA:14781,Right gastro-epiploic artery,
+VERAID0027,PAN_SPDA_ANT,Ant. sup. pancreaticoduodenal,,FMA:14782,Anterior superior pancreaticoduodenal artery,
+VERAID0028,PAN_SPDA_POST,Post. sup. pancreaticoduodenal,,FMA:14784,Posterior superior pancreaticoduodenal artery,
+VERAID0029,RID34570,Dorsal pancreatic a.,RID34570,FMA:14787,Dorsal pancreatic artery,
+VERAID0030,SPL_GREAT_PAN,Great pancreatic a. (a. pancreatica magna),,FMA:14792,Great pancreatic artery,
+VERAID0031,SPL_CAUD_PAN,Caudal pancreatic a.,,FMA:14793,Caudal pancreatic artery,
+VERAID0032,PAN_TRANSVERSE,Transverse pancreatic a.,,,,uflackerAtlas
+VERAID0033,RID916,Left gastroepiploic a.,RID916,FMA:14796,Left gastro-epiploic artery,
+VERAID0034,RID917,Short gastric aa.,RID917,FMA:70808,Set of short gastric arteries,
+VERAID0035,SPL_POLAR,Splenic polar aa.,,,,bilek2024
+VERAID0036,RID918,Superior mesenteric a.,RID918,FMA:14749,Superior mesenteric artery,
+VERAID0037,RID919,Inf. pancreaticoduodenal a.,RID919,FMA:14805,Inferior pancreaticoduodenal artery,
+VERAID0038,GI_IPDA_ANT,Ant. inf. pancreaticoduodenal,,FMA:70479,Anterior inferior pancreaticoduodenal artery,
+VERAID0039,GI_IPDA_POST,Post. inf. pancreaticoduodenal,,FMA:70480,Posterior inferior pancreaticoduodenal artery,
+VERAID0040,RID920,Middle colic a.,RID920,FMA:14810,Middle colic artery,
+VERAID0041,RID921,Right colic a.,RID921,FMA:14811,Right colic artery,
+VERAID0042,RID922,Ileocolic a.,RID922,FMA:14815,Ileocolic artery,
+VERAID0043,RID34580,Jejunal aa.,RID34580,FMA:70809,Set of jejunal arteries,
+VERAID0044,RID34581,Ileal aa.,RID34581,FMA:70810,Set of ileal arteries,
+VERAID0045,GI_APPENDICULAR,Appendicular a.,,FMA:14818,Appendicular artery,
+VERAID0046,GI_MARGINAL_R,Marginal artery of colon,,FMA:14831,Marginal artery of colon,
+VERAID0047,GI_VASA_RECTA_SB,Vasa recta (small bowel),,,,ajr_ibd2006
+VERAID0048,RID34500_R,Right inferior phrenic a.,RID34500_R,FMA:14746,Right inferior phrenic artery,
+VERAID0049,RID34500_L,Left inferior phrenic a.,RID34500_L,FMA:14747,Left inferior phrenic artery,
+VERAID0050,ADR_SUP_R,R. superior suprarenal aa.,,FMA:14864,Right superior suprarenal artery,
+VERAID0051,ADR_SUP_L,L. superior suprarenal aa.,,FMA:14865,Left superior suprarenal artery,
+VERAID0052,RID34502_R,R. middle suprarenal a.,RID34502_R,FMA:14755,Right middle suprarenal artery,
+VERAID0053,RID34502_L,L. middle suprarenal a.,RID34502_L,FMA:14756,Left middle suprarenal artery,
+VERAID0054,ADR_INF_R,R. inferior suprarenal a.,,FMA:69265,Right inferior suprarenal artery,
+VERAID0055,ADR_INF_L,L. inferior suprarenal a.,,FMA:69266,Left inferior suprarenal artery,
+VERAID0056,RID34508,Right renal a.,RID34508,FMA:14751,Renal artery,urban2001;white2021;kafarov2023
+VERAID0057,RID34509,Left renal a.,RID34509,FMA:14751,Renal artery,urban2001;white2021;kafarov2023
+VERAID0058,REN_ANT_DIV,R. anterior division,,FMA:70486,Anterior division of right renal artery,urban2001;white2021
+VERAID0059,REN_POST_DIV,R. posterior division,,FMA:70489,Posterior division of right renal artery,kafarov2023;mishra2015
+VERAID0060,REN_APICAL,R. apical segmental a.,,FMA:86340,Superior segmental branch of right renal artery,mishra2015;urban2001
+VERAID0061,REN_UPPER,R. upper (ant. superior) segmental a.,,FMA:86342,Anterior superior segmental branch of right renal artery,mishra2015;urban2001
+VERAID0062,REN_MIDDLE,R. middle (ant. inferior) segmental a.,,FMA:86344,Anterior inferior segmental branch of right renal artery,urban2001
+VERAID0063,REN_LOWER,R. lower segmental a.,,FMA:86346,Inferior segmental branch of right renal artery,urban2001;white2021;kafarov2023
+VERAID0064,REN_L_ANT_DIV,L. anterior division,,FMA:70487,Anterior division of left renal artery,urban2001;white2021
+VERAID0065,REN_L_POST_DIV,L. posterior division,,FMA:70490,Posterior division of left renal artery,kafarov2023;mishra2015
+VERAID0066,REN_L_APICAL,L. apical segmental a.,,FMA:86341,Superior segmental branch of left renal artery,mishra2015
+VERAID0067,REN_L_UPPER,L. upper (ant. superior) segmental a.,,FMA:86343,Anterior superior segmental branch of left renal artery,mishra2015;urban2001
+VERAID0068,REN_L_MIDDLE,L. middle (ant. inferior) segmental a.,,FMA:86345,Anterior inferior segmental branch of left renal artery,urban2001
+VERAID0069,REN_L_LOWER,L. lower segmental a.,,FMA:86347,Inferior segmental branch of left renal artery,urban2001;kafarov2023
+VERAID0070,PEL_OVARIAN_R,R. ovarian a.,,FMA:14762,Right ovarian artery,
+VERAID0071,PEL_OVARIAN_L,L. ovarian a.,,FMA:14763,Left ovarian artery,
+VERAID0072,PEL_TESTICULAR_R,R. testicular a.,,FMA:14759,Right testicular artery,
+VERAID0073,PEL_TESTICULAR_L,L. testicular a.,,FMA:14760,Left testicular artery,
+VERAID0074,RID34504,Lumbar aa.,RID34504,FMA:70807,Set of lumbar arteries,
+VERAID0075,RID34506,Median sacral a.,RID34506,FMA:14757,Median sacral artery,
+VERAID0076,RID928,Inferior mesenteric a.,RID928,FMA:14750,Inferior mesenteric artery,
+VERAID0077,RID929,Left colic a.,RID929,FMA:14826,Left colic artery,
+VERAID0078,RID930,Sigmoid aa.,RID930,FMA:70811,Set of sigmoid arteries,
+VERAID0079,RID931,Superior rectal a.,RID931,FMA:14832,Superior rectal artery,
+VERAID0080,GI_ARC_RIOLAN,Arc of Riolan,,,,shi2021;wang2021
+VERAID0081,RID34520,R. common iliac a.,RID34520,FMA:14765,Right common iliac artery,
+VERAID0082,RID34521,L. common iliac a.,RID34521,FMA:14766,Left common iliac artery,
+VERAID0083,RID936,R. internal iliac a.,RID936,FMA:18809,Right internal iliac artery,
+VERAID0084,PEL_ANT_DIV,R. anterior division (IIA),,FMA:69799,Anterior division of right internal iliac artery,
+VERAID0085,PEL_POST_DIV,R. posterior division (IIA),,FMA:69801,Posterior division of right internal iliac artery,
+VERAID0086,RID34530,R. superior gluteal a.,RID34530,FMA:18869,Right superior gluteal artery,
+VERAID0087,RID34531,R. inferior gluteal a.,RID34531,FMA:18872,Right inferior gluteal artery,
+VERAID0088,RID34532,R. internal pudendal a.,RID34532,FMA:18836,Right internal pudendal artery,
+VERAID0089,RID34533,R. obturator a.,RID34533,FMA:18866,Right obturator artery,
+VERAID0090,RID34534,R. uterine a.,RID34534,FMA:18830,Right uterine artery,
+VERAID0091,PEL_UMBILICAL,R. umbilical a. (patent part),,FMA:77151,Patent part of umbilical artery,hampel2023
+VERAID0092,PEL_UMBILICAL_L,L. umbilical a. (patent part),,FMA:77151,Patent part of umbilical artery,hampel2023
+VERAID0093,RID34535,R. superior vesical a.,RID34535,FMA:18840,Right superior vesical artery,
+VERAID0094,RID34536,R. inferior vesical a.,RID34536,FMA:18824,Right inferior vesical artery,
+VERAID0095,RID34537,R. middle rectal a.,RID34537,FMA:18827,Right middle rectal artery,
+VERAID0096,RID34538,R. iliolumbar a.,RID34538,FMA:18846,Right iliolumbar artery,
+VERAID0097,RID34539,R. lateral sacral aa.,RID34539,FMA:70812,Set of lateral sacral arteries,
+VERAID0098,PEL_UT_ASC,R. uterine a. ascending branch,,,,konarska2024;bayraktar2026
+VERAID0099,PEL_UT_CERVICOVAG,R. cervicovaginal branch,,,,konarska2024;bayraktar2026
+VERAID0100,PEL_TUBAL,R. tubal branch,,FMA:75576,Set of tubal branches of ovarian artery,
+VERAID0101,PEL_PROSTATE,R. prostatic aa.,,,,dias2021
+VERAID0102,PEL_DEFERENTIAL,R. a. of ductus deferens,,FMA:18930,Artery of ductus deferens,
+VERAID0103,PEL_CREMASTERIC,R. cremasteric a.,,FMA:70193,Right cremasteric artery,
+VERAID0104,PEL_INF_RECTAL,R. inferior rectal a.,,FMA:20825,Right inferior rectal artery,
+VERAID0105,RID935,R. external iliac a.,RID935,FMA:18806,Right external iliac artery,
+VERAID0106,RID34540,R. inferior epigastric a.,RID34540,FMA:20688,Right inferior epigastric artery,
+VERAID0107,RID34541,R. deep circumflex iliac a.,RID34541,FMA:20690,Right deep circumflex iliac artery,
+VERAID0108,RID936_L,L. internal iliac a.,RID936_L,FMA:18810,Left internal iliac artery,
+VERAID0109,PEL_ANT_DIV_L,L. anterior division (IIA),,FMA:69800,Anterior division of left internal iliac artery,
+VERAID0110,PEL_POST_DIV_L,L. posterior division (IIA),,FMA:69802,Posterior division of left internal iliac artery,
+VERAID0111,RID34530_L,L. superior gluteal a.,RID34530_L,FMA:18870,Left superior gluteal artery,
+VERAID0112,RID34531_L,L. inferior gluteal a.,RID34531_L,FMA:18873,Left inferior gluteal artery,
+VERAID0113,RID34532_L,L. internal pudendal a.,RID34532_L,FMA:18837,Left internal pudendal artery,
+VERAID0114,RID34533_L,L. obturator a.,RID34533_L,FMA:18867,Left obturator artery,
+VERAID0115,RID34534_L,L. uterine a.,RID34534_L,FMA:18831,Left uterine artery,
+VERAID0116,RID34535_L,L. superior vesical a.,RID34535_L,FMA:18841,Left superior vesical artery,
+VERAID0117,RID34536_L,L. inferior vesical a.,RID34536_L,FMA:18825,Left inferior vesical artery,
+VERAID0118,RID34537_L,L. middle rectal a.,RID34537_L,FMA:18828,Left middle rectal artery,
+VERAID0119,RID34538_L,L. iliolumbar a.,RID34538_L,FMA:18847,Left iliolumbar artery,
+VERAID0120,RID34539_L,L. lateral sacral aa.,RID34539_L,FMA:70812,Set of lateral sacral arteries,
+VERAID0121,PEL_UT_ASC_L,L. uterine a. ascending branch,,,,konarska2024;bayraktar2026
+VERAID0122,PEL_UT_CERVICOVAG_L,L. cervicovaginal branch,,,,konarska2024;bayraktar2026
+VERAID0123,PEL_TUBAL_L,L. tubal branch,,FMA:75576,Set of tubal branches of ovarian artery,
+VERAID0124,PEL_PROSTATE_L,L. prostatic aa.,,,,dias2021
+VERAID0125,PEL_DEFERENTIAL_L,L. a. of ductus deferens,,FMA:18930,Artery of ductus deferens,
+VERAID0126,PEL_CREMASTERIC_L,L. cremasteric a.,,FMA:70194,Left cremasteric artery,
+VERAID0127,PEL_INF_RECTAL_L,L. inferior rectal a.,,FMA:20826,Left inferior rectal artery,
+VERAID0128,RID935_L,L. external iliac a.,RID935_L,FMA:18807,Left external iliac artery,
+VERAID0129,RID34540_L,L. inferior epigastric a.,RID34540_L,FMA:20689,Left inferior epigastric artery,
+VERAID0130,RID34541_L,L. deep circumflex iliac a.,RID34541_L,FMA:20691,Left deep circumflex iliac artery,
+VERAID0131,REN_POST_SUP,R. post. superior segmental,,,,kafarov2023
+VERAID0132,REN_POST_INF,R. post. inferior segmental,,,,kafarov2023;white2021
+VERAID0133,REN_L_POST_SUP,L. post. superior segmental,,,,kafarov2023
+VERAID0134,REN_L_POST_INF,L. post. inferior segmental,,,,kafarov2023;white2021

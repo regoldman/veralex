@@ -1,0 +1,641 @@
+import { useState, useEffect, useRef, useCallback } from "react";
+import * as d3 from "d3";
+
+// Data imports — the ontology lives in /ontology as standalone, citable JSON.
+// The viewer is a thin presentation layer over that data. Regenerate the
+// extension tables with:  node scripts/generate-extensions.mjs
+import references from "../ontology/references.json";
+import veraidMap from "../ontology/veraid-map.json";
+import nodes from "../ontology/nodes.json";
+import edges from "../ontology/edges.json";
+import regions from "../ontology/regions.json";
+import manifest from "../ontology/manifest.json";
+
+const REFERENCES = references;
+const VERAID_MAP = veraidMap;
+// Keep the historical in-memory shape: ARTERY_DATA.nodes / ARTERY_DATA.links
+const ARTERY_DATA = { nodes, links: edges };
+const REGION_COLORS = regions.colors;
+const REGION_LABELS = regions.labels;
+
+// ═══════════════════════════════════════
+//  COMPONENT
+// ═══════════════════════════════════════
+export default function ArterialGraph() {
+  const svgRef = useRef(null);
+  const containerRef = useRef(null);
+  const [selected, setSelected] = useState(null);
+  const [selectedEdge, setSelectedEdge] = useState(null);
+  const [dims, setDims] = useState({ w: 960, h: 700 });
+  const [highlightRegions, setHighlightRegions] = useState(new Set(["aorta", "celiac", "sma", "ima"]));
+  const [showAnastomoses, setShowAnastomoses] = useState(true);
+  const [showVariants, setShowVariants] = useState(false);
+  const [showRefsPanel, setShowRefsPanel] = useState(false);
+  const [maxDepth, setMaxDepth] = useState(6);
+  const simRef = useRef(null);
+
+  useEffect(() => {
+    const ro = new ResizeObserver((entries) => {
+      for (const e of entries) setDims({ w: e.contentRect.width, h: Math.max(e.contentRect.height, 600) });
+    });
+    if (containerRef.current) ro.observe(containerRef.current);
+    return () => ro.disconnect();
+  }, []);
+
+  const buildGraph = useCallback(() => {
+    if (!svgRef.current) return;
+    const { w, h } = dims;
+    const svg = d3.select(svgRef.current);
+    svg.selectAll("*").remove();
+
+    let nodes = ARTERY_DATA.nodes.filter((d) => d.level <= maxDepth).map((d) => ({ ...d }));
+    const nodeIds = new Set(nodes.map((n) => n.id));
+    let links = ARTERY_DATA.links.filter((l) => nodeIds.has(l.source) && nodeIds.has(l.target)).map((d) => ({ ...d }));
+    if (!showAnastomoses) links = links.filter((l) => l.relation !== "anastomosis");
+    if (!showVariants) links = links.filter((l) => l.relation !== "variant");
+
+    // Drop any node left with no visible edges after toggling (e.g. the arc of
+    // Riolan, which exists only as a variant collateral) so it doesn't float
+    // in the graph when the relation that connects it is hidden.
+    const connectedIds = new Set();
+    links.forEach((l) => { connectedIds.add(l.source); connectedIds.add(l.target); });
+    nodes = nodes.filter((n) => n.level === 0 || connectedIds.has(n.id));
+
+    // SVG defs
+    const defs = svg.append("defs");
+    defs.append("marker").attr("id", "arr").attr("viewBox", "0 -5 10 10").attr("refX", 22).attr("refY", 0).attr("markerWidth", 6).attr("markerHeight", 6).attr("orient", "auto").append("path").attr("d", "M0,-4L8,0L0,4").attr("fill", "#94a3b8");
+    defs.append("marker").attr("id", "arr-an").attr("viewBox", "0 -5 10 10").attr("refX", 22).attr("refY", 0).attr("markerWidth", 5).attr("markerHeight", 5).attr("orient", "auto").append("path").attr("d", "M0,-3L6,0L0,3").attr("fill", "#6ee7b7");
+    defs.append("marker").attr("id", "arr-var").attr("viewBox", "0 -5 10 10").attr("refX", 22).attr("refY", 0).attr("markerWidth", 5).attr("markerHeight", 5).attr("orient", "auto").append("path").attr("d", "M0,-3L6,0L0,3").attr("fill", "#fbbf24");
+    const radGrad = defs.append("radialGradient").attr("id", "bgGrad").attr("cx", "50%").attr("cy", "45%").attr("r", "60%");
+    radGrad.append("stop").attr("offset", "0%").attr("stop-color", "#1e1b2e");
+    radGrad.append("stop").attr("offset", "100%").attr("stop-color", "#0c0a14");
+    svg.append("rect").attr("width", w).attr("height", h).attr("fill", "url(#bgGrad)");
+
+    const g = svg.append("g");
+    svg.call(d3.zoom().scaleExtent([0.2, 5]).on("zoom", (event) => g.attr("transform", event.transform)));
+
+    const maxLevel = d3.max(nodes, (d) => d.level) || 6;
+    const sim = d3.forceSimulation(nodes)
+      .force("link", d3.forceLink(links).id((d) => d.id)
+        .distance((d) => d.relation === "anastomosis" ? 130 : d.relation === "variant" ? 110 : d.source.level === 0 ? 90 : 50)
+        .strength((d) => d.relation === "anastomosis" ? 0.07 : d.relation === "variant" ? 0.04 : 0.7))
+      .force("charge", d3.forceManyBody().strength(-380))
+      .force("center", d3.forceCenter(w / 2, h / 2))
+      .force("collision", d3.forceCollide().radius(28))
+      .force("radial", d3.forceRadial((d) => (d.level / maxLevel) * Math.min(w, h) * 0.52, w / 2, h / 2).strength(0.2))
+      .force("x", d3.forceX(w / 2).strength(0.015))
+      .force("y", d3.forceY(h / 2).strength(0.08));
+    simRef.current = sim;
+
+    // ── Shared region-relevance helpers (used by hover, highlight, and hit-area) ──
+    const isPrimaryRelevant = (d) => d && (highlightRegions.has(d.region) || (d.alsoRegions && d.alsoRegions.some((r) => highlightRegions.has(r))));
+
+    // When variants are visible and a region is highlighted, identify:
+    // 1. variantBridgeLinks: the specific variant edges that connect INTO or OUT OF the highlighted region
+    // 2. variantConnectedIds: the nodes at the other end of those bridges (so their labels are undimmed)
+    // This prevents unrelated edges from those upstream nodes from also lighting up.
+    const variantBridgeLinks = new Set();
+    const variantConnectedIds = new Set();
+    if (highlightRegions.size > 0 && showVariants) {
+      links.forEach((l) => {
+        if (l.relation !== "variant") return;
+        const src = typeof l.source === "object" ? l.source : nodes.find((n) => n.id === l.source);
+        const tgt = typeof l.target === "object" ? l.target : nodes.find((n) => n.id === l.target);
+        // Only bridge when the TARGET is in the highlighted region — this shows
+        // variant *origins* (upstream sources) flowing INTO a highlighted region,
+        // but prevents highlighted upstream nodes from pulling in unrelated targets.
+        if (isPrimaryRelevant(tgt) && !isPrimaryRelevant(src)) {
+          variantBridgeLinks.add(l);
+          variantConnectedIds.add(typeof l.source === "object" ? l.source.id : l.source);
+        }
+      });
+    }
+
+    // A node is undimmed if it's in the highlighted region OR is the far endpoint of a variant bridge
+    const isNodeRelevant = (d) => isPrimaryRelevant(d) || variantConnectedIds.has(d.id);
+
+    // A LINK is relevant only if:
+    //   - at least one endpoint is PRIMARILY relevant (in the highlighted region), OR
+    //   - the link itself is a variant bridge link
+    // This ensures that unrelated edges touching variant-connected upstream nodes stay dimmed.
+    const isLinkRelevant = (d) => {
+      if (variantBridgeLinks.has(d)) return true;
+      const src = typeof d.source === "object" ? d.source : nodes.find((n) => n.id === d.source);
+      const tgt = typeof d.target === "object" ? d.target : nodes.find((n) => n.id === d.target);
+      return isPrimaryRelevant(src) || isPrimaryRelevant(tgt);
+    };
+
+    // ── Compute parallel-edge offsets ──
+    // For each pair of nodes, count how many links exist and assign each
+    // a curvature offset so they fan out and don't overlap.
+    const pairKey = (s, t) => [s, t].sort().join("||");
+    const pairCounts = {};
+    const pairIndex = {};
+    links.forEach((l) => {
+      const sid = typeof l.source === "object" ? l.source.id : l.source;
+      const tid = typeof l.target === "object" ? l.target.id : l.target;
+      const k = pairKey(sid, tid);
+      if (!pairCounts[k]) pairCounts[k] = 0;
+      pairCounts[k]++;
+      // Store this link's index among its siblings
+      l._pairKey = k;
+      l._pairIdx = pairCounts[k] - 1;
+    });
+    // Assign a signed curvature multiplier: 0 for single links, fanned for multiples
+    links.forEach((l) => {
+      const n = pairCounts[l._pairKey];
+      if (n === 1) { l._curve = 0; return; }
+      // Spread from -(n-1)/2 to +(n-1)/2
+      const spread = 28; // pixels of offset per step
+      l._curve = (l._pairIdx - (n - 1) / 2) * spread;
+    });
+
+    // Helper: compute curved path + midpoint for a link
+    const curvedPath = (d) => {
+      const sx = d.source.x, sy = d.source.y, tx = d.target.x, ty = d.target.y;
+      if (d._curve === 0) return { path: `M${sx},${sy}L${tx},${ty}`, mx: (sx+tx)/2, my: (sy+ty)/2 };
+      const dx = tx - sx, dy = ty - sy;
+      const len = Math.sqrt(dx*dx + dy*dy) || 1;
+      // Unit normal perpendicular to the line
+      const nx = -dy / len, ny = dx / len;
+      // Control point offset by curvature
+      const cx = (sx + tx) / 2 + nx * d._curve;
+      const cy = (sy + ty) / 2 + ny * d._curve;
+      // Quadratic bezier midpoint is at t=0.5: B(0.5) = 0.25*S + 0.5*C + 0.25*T
+      const mx = 0.25 * sx + 0.5 * cx + 0.25 * tx;
+      const my = 0.25 * sy + 0.5 * cy + 0.25 * ty;
+      return { path: `M${sx},${sy}Q${cx},${cy},${tx},${ty}`, mx, my };
+    };
+
+    // Links — curved paths
+    const link = g.append("g").selectAll("path").data(links).join("path")
+      .attr("fill", "none")
+      .attr("stroke", (d) => d.relation === "anastomosis" ? "#6ee7b7" : d.relation === "variant" ? "#fbbf24" : "#475569")
+      .attr("stroke-width", (d) => d.relation === "variant" ? 1.3 : d.relation === "anastomosis" ? 1.2 : 1.6)
+      .attr("stroke-dasharray", (d) => d.relation === "anastomosis" ? "5,4" : d.relation === "variant" ? "4,3" : "none")
+      .attr("marker-end", (d) => d.relation === "anastomosis" ? "url(#arr-an)" : d.relation === "variant" ? "url(#arr-var)" : "url(#arr)")
+      .attr("opacity", (d) => d.relation === "variant" ? 0.75 : 0.6);
+
+    // Invisible wide hit-area paths for variant and anastomosis edges (easier to click/hover)
+    const interactiveEdges = links.filter((d) => d.relation === "variant" || d.relation === "anastomosis");
+    const linkHit = g.append("g").selectAll("path").data(interactiveEdges).join("path")
+      .attr("fill", "none")
+      .attr("stroke", "transparent")
+      .attr("stroke-width", 14)
+      .style("cursor", "pointer")
+      .on("click", (event, d) => {
+        event.stopPropagation();
+        setSelected(null);
+        setSelectedEdge(d);
+      })
+      .on("mouseenter", function(event, d) {
+        // Don't brighten if region filtering is active and this edge is outside the filter
+        if (highlightRegions.size > 0 && !isLinkRelevant(d)) return;
+        link.filter((l) => l === d).attr("stroke-width", 3).attr("opacity", 1);
+      })
+      .on("mouseleave", function(event, d) {
+        // Restore to either dimmed or base-dimmed depending on region filter
+        if (highlightRegions.size > 0) {
+          link.filter((l) => l === d)
+            .attr("stroke-width", d.relation === "variant" ? 1.3 : 1.2)
+            .attr("opacity", isLinkRelevant(d) ? 0.8 : 0.04);
+        } else {
+          link.filter((l) => l === d)
+            .attr("stroke-width", d.relation === "variant" ? 1.3 : 1.2)
+            .attr("opacity", 0.10);
+        }
+      });
+
+    // Link labels — with background halo for readability
+    const labelData = links.filter((d) => d.label || (d.relation === "variant" && d.prevalenceRange));
+
+    // Background rects (drawn first, behind text)
+    const linkLabelBg = g.append("g").selectAll("rect").data(labelData).join("rect")
+      .attr("fill", "#0c0a14").attr("rx", 3).attr("ry", 3).attr("opacity", 0.85);
+
+    const linkLabel = g.append("g").selectAll("text").data(labelData).join("text")
+      .text((d) => {
+        if (d.prevalenceRange) return d.prevalenceRange;
+        return d.label || "";
+      })
+      .attr("fill", (d) => d.relation === "variant" ? "#fbbf24" : "#6ee7b7")
+      .attr("font-size", 9)
+      .attr("font-weight", (d) => d.relation === "variant" ? 600 : 400)
+      .attr("font-family", "'JetBrains Mono', monospace")
+      .attr("text-anchor", "middle").attr("opacity", 0.85).attr("dy", 3);
+
+    // Nodes
+    const getR = (d) => d.level === 0 ? 16 : d.level === 1 ? 12 : d.level === 2 ? 9 : d.level <= 4 ? 7 : 5;
+    const nodeG = g.append("g").selectAll("g").data(nodes).join("g").style("cursor", "pointer")
+      .call(d3.drag()
+        .on("start", (event, d) => { if (!event.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+        .on("drag", (event, d) => { d.fx = event.x; d.fy = event.y; })
+        .on("end", (event, d) => { if (!event.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }));
+
+    nodeG.append("circle").attr("r", getR)
+      .attr("fill", (d) => REGION_COLORS[d.region] || "#64748b")
+      .attr("stroke", (d) => { const c = d3.color(REGION_COLORS[d.region] || "#64748b"); return c ? c.brighter(1.5).toString() : "#94a3b8"; })
+      .attr("stroke-width", 1.5).attr("opacity", 0.9);
+    nodeG.append("circle").attr("r", (d) => getR(d) + 5).attr("fill", "none")
+      .attr("stroke", (d) => REGION_COLORS[d.region] || "#64748b").attr("stroke-width", 0.4).attr("opacity", 0.2);
+    nodeG.append("text").text((d) => d.name).attr("dx", (d) => getR(d) + 4).attr("dy", 3)
+      .attr("fill", "#e2e8f0").attr("font-size", (d) => d.level === 0 ? 13 : d.level <= 2 ? 10.5 : d.level <= 4 ? 9 : 8)
+      .attr("font-family", "'Inter', 'Segoe UI', system-ui, sans-serif")
+      .attr("font-weight", (d) => d.level <= 1 ? 600 : 400);
+
+    nodeG.on("click", (event, d) => { event.stopPropagation(); setSelectedEdge(null); setSelected(d); });
+    svg.on("click", () => { setSelected(null); setSelectedEdge(null); });
+
+    sim.on("tick", () => {
+      link.attr("d", (d) => curvedPath(d).path);
+      linkHit.attr("d", (d) => curvedPath(d).path);
+
+      linkLabel.each(function(d) {
+        const { mx, my } = curvedPath(d);
+        d3.select(this).attr("x", mx).attr("y", my);
+      });
+
+      // Size background rects to fit their paired text
+      linkLabelBg.each(function(d, i) {
+        const { mx, my } = curvedPath(d);
+        const textNode = linkLabel.nodes()[i];
+        if (textNode) {
+          const bbox = textNode.getBBox();
+          d3.select(this)
+            .attr("x", bbox.x - 3)
+            .attr("y", bbox.y - 1)
+            .attr("width", bbox.width + 6)
+            .attr("height", bbox.height + 2);
+        }
+      });
+
+      nodeG.attr("transform", (d) => `translate(${d.x},${d.y})`);
+    });
+
+    // Always apply highlighting — when no regions are selected, everything is dimmed.
+    // Select region tabs to illuminate specific vascular territories.
+    {
+      const anySelected = highlightRegions.size > 0;
+      nodeG.attr("opacity", (d) => anySelected && isNodeRelevant(d) ? 1 : anySelected ? 0.12 : 0.18);
+      link.attr("opacity", (d) => anySelected && isLinkRelevant(d) ? 0.8 : anySelected ? 0.04 : 0.10);
+      linkLabel.attr("opacity", (d) => anySelected && isLinkRelevant(d) ? 0.85 : anySelected ? 0.06 : 0.12);
+      linkLabelBg.attr("opacity", (d) => anySelected && isLinkRelevant(d) ? 0.85 : anySelected ? 0.06 : 0.12);
+      linkHit.style("pointer-events", (d) => anySelected ? (isLinkRelevant(d) ? "auto" : "none") : "auto");
+    }
+  }, [dims, highlightRegions, showAnastomoses, showVariants, maxDepth]);
+
+  useEffect(() => {
+    buildGraph();
+    return () => { if (simRef.current) simRef.current.stop(); };
+  }, [buildGraph]);
+
+  const getConnections = (nodeId) => {
+    return ARTERY_DATA.links
+      .filter((l) => (l.source === nodeId || l.target === nodeId) &&
+        (l.relation !== "variant" || showVariants) &&
+        (l.relation !== "anastomosis" || showAnastomoses))
+      .map((l) => {
+        const otherId = l.source === nodeId ? l.target : l.source;
+        const other = ARTERY_DATA.nodes.find((n) => n.id === otherId);
+        const dir = l.source === nodeId ? "→" : "←";
+        return { name: other?.name, otherId: other?.id, dir, relation: l.relation, label: l.label, variantName: l.variantName, prevalenceRange: l.prevalenceRange, classifications: l.classifications, refs: l.refs, desc: l.desc };
+      });
+  };
+
+  const DEPTH_LABELS = ["Aorta", "Main trunks", "Lobar / Divisional", "Sectoral / Segmental", "Sub-segmental", "Interlobar", "Intraparenchymal"];
+  const visibleNodes = ARTERY_DATA.nodes.filter((d) => d.level <= maxDepth);
+  const visibleNodeIds = new Set(visibleNodes.map((n) => n.id));
+  const linkCount = ARTERY_DATA.links.filter((l) =>
+    visibleNodeIds.has(l.source) && visibleNodeIds.has(l.target) &&
+    (l.relation !== "variant" || showVariants) && (l.relation !== "anastomosis" || showAnastomoses)).length;
+  const allRegionKeys = Object.keys(REGION_LABELS);
+
+  return (
+    <div style={{ display: "flex", flexDirection: "column", height: "100vh", background: "#0c0a14", fontFamily: "'Inter', 'Segoe UI', system-ui, sans-serif", color: "#e2e8f0", overflow: "hidden" }}>
+      {/* Header */}
+      <div style={{ padding: "10px 16px", borderBottom: "1px solid #1e1b3a", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 8, background: "linear-gradient(180deg, #13111f 0%, #0c0a14 100%)" }}>
+        <div>
+          <h1 style={{ margin: 0, fontSize: 16, fontWeight: 700, letterSpacing: "-0.02em", background: "linear-gradient(135deg, #f87171, #fb923c, #facc15)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+            Vascular Evidence-based Reference Anatomy: VeraLex Arterial Ontology — Abdomen & Pelvis
+          </h1>
+          <p style={{ margin: "2px 0 0", fontSize: 10, color: "#64748b" }}>
+            {visibleNodes.length} of {ARTERY_DATA.nodes.length} entities · {linkCount} relations · Depth: {maxDepth} ({DEPTH_LABELS[maxDepth] || "All"})
+          </p>
+          <p style={{ margin: "1px 0 0", fontSize: 9, color: "#475569" }}>
+            {manifest.version} · {manifest.coverage} · additional body regions planned · extends RadLex (not affiliated with RSNA)
+          </p>
+        </div>
+        <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
+          {/* Depth slider */}
+          <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+            <span style={{ fontSize: 10, color: "#94a3b8", whiteSpace: "nowrap" }}>Depth</span>
+            <input type="range" min={0} max={6} value={maxDepth} onChange={(e) => setMaxDepth(Number(e.target.value))}
+              style={{ width: 80, accentColor: "#f97316", cursor: "pointer" }} />
+            <span style={{ fontSize: 10, color: "#f97316", fontFamily: "'JetBrains Mono', monospace", minWidth: 12, textAlign: "center" }}>{maxDepth}</span>
+          </div>
+          <label style={{ display: "flex", alignItems: "center", gap: 5, fontSize: 11, color: "#6ee7b7", cursor: "pointer" }}>
+            <input type="checkbox" checked={showAnastomoses} onChange={(e) => setShowAnastomoses(e.target.checked)} style={{ accentColor: "#6ee7b7" }} /> Anastomoses
+          </label>
+          <label style={{ display: "flex", alignItems: "center", gap: 5, fontSize: 11, color: "#fbbf24", cursor: "pointer" }}>
+            <input type="checkbox" checked={showVariants} onChange={(e) => setShowVariants(e.target.checked)} style={{ accentColor: "#fbbf24" }} /> Variants
+          </label>
+          <button onClick={() => setShowRefsPanel(!showRefsPanel)} style={{ padding: "3px 10px", borderRadius: 4, border: "1px solid #334155", background: showRefsPanel ? "#1e293b" : "transparent", color: "#94a3b8", fontSize: 11, cursor: "pointer" }}>
+            {showRefsPanel ? "Close Refs" : "References"}
+          </button>
+        </div>
+      </div>
+
+      {/* Legend */}
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 4, padding: "6px 16px", borderBottom: "1px solid #1e1b3a", alignItems: "center" }}>
+        {/* Select All / Clear All */}
+        <button onClick={() => {
+          setHighlightRegions((prev) => prev.size > 0 ? new Set() : new Set(allRegionKeys));
+        }}
+          style={{ padding: "2px 8px", borderRadius: 16, border: "1px solid #334155", background: highlightRegions.size > 0 ? "#1e293b" : "#16142a", color: "#94a3b8", fontSize: 10, fontWeight: 600, cursor: "pointer", marginRight: 4, transition: "all 0.15s" }}>
+          {highlightRegions.size > 0 ? "Clear all" : "Select all"}
+        </button>
+        {Object.entries(REGION_LABELS).map(([key, label]) => {
+          const isActive = highlightRegions.has(key);
+          return (
+          <button key={key} onClick={() => {
+            setHighlightRegions((prev) => {
+              const next = new Set(prev);
+              if (next.has(key)) next.delete(key); else next.add(key);
+              return next;
+            });
+          }}
+            style={{ display: "flex", alignItems: "center", gap: 4, padding: "2px 8px", borderRadius: 16, border: isActive ? `1px solid ${REGION_COLORS[key]}` : "1px solid #2d2b42", background: isActive ? `${REGION_COLORS[key]}22` : "#16142a", color: REGION_COLORS[key], fontSize: 10, fontWeight: 500, cursor: "pointer", transition: "all 0.15s" }}>
+            <span style={{ width: 7, height: 7, borderRadius: "50%", background: REGION_COLORS[key], display: "inline-block" }} />
+            {label}
+          </button>
+          );
+        })}
+        <span style={{ marginLeft: 8, fontSize: 9, color: "#475569" }}>
+          <span style={{ color: "#475569" }}>━━</span> branch
+          <span style={{ color: "#6ee7b7", marginLeft: 6 }}>╌╌</span> anastomosis
+          <span style={{ color: "#fbbf24", marginLeft: 6 }}>╌╌</span> variant
+        </span>
+      </div>
+
+      {/* Main area */}
+      <div style={{ display: "flex", flex: 1, overflow: "hidden" }}>
+        <div ref={containerRef} style={{ flex: 1, overflow: "hidden", minWidth: 0 }}>
+          <svg ref={svgRef} width={dims.w} height={dims.h} />
+        </div>
+
+        {/* References Panel */}
+        {showRefsPanel && (
+          <div style={{ width: 310, borderLeft: "1px solid #1e1b3a", padding: 14, overflowY: "auto", background: "#13111f" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 }}>
+              <h2 style={{ margin: 0, fontSize: 14, fontWeight: 700, color: "#f1f5f9" }}>Literature References</h2>
+              <button onClick={() => setShowRefsPanel(false)} style={{ background: "none", border: "none", color: "#64748b", fontSize: 18, cursor: "pointer" }}>×</button>
+            </div>
+            <p style={{ fontSize: 10, color: "#64748b", marginBottom: 12, lineHeight: 1.4 }}>
+              Every concept and relation is referenced. Variant origins cite primary
+              prevalence studies; where no single study applies, a standard atlas
+              (Uflacker's Atlas of Vascular Anatomy; Netter for major vessels) is cited.
+            </p>
+            {Object.entries(REFERENCES).map(([key, ref]) => (
+              <div key={key} style={{ marginBottom: 10, padding: "8px 10px", background: "#1a1830", borderRadius: 6, fontSize: 10, lineHeight: 1.5 }}>
+                <div style={{ color: "#fbbf24", fontWeight: 600, fontFamily: "'JetBrains Mono', monospace", marginBottom: 3 }}>[{key}]</div>
+                <div style={{ color: "#cbd5e1" }}>{ref.full}</div>
+                {(ref.doi || ref.url || ref.isbn) && <div style={{ marginTop: 2 }}><a href={ref.doi ? `https://doi.org/${ref.doi}` : ref.url ? ref.url : `https://search.worldcat.org/isbn/${ref.isbn}`} target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", fontSize: 10, textDecoration: "underline", textDecorationColor: "#334155" }}>{ref.doi ? `DOI: ${ref.doi}` : ref.isbn ? `ISBN: ${ref.isbn}` : "Source ↗"}</a></div>}
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* Node detail panel */}
+        {selected && !showRefsPanel && (
+          <div style={{ width: 310, borderLeft: "1px solid #1e1b3a", padding: 14, overflowY: "auto", background: "#13111f" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "start", marginBottom: 8 }}>
+              <div>
+                <span style={{ display: "inline-block", padding: "2px 7px", borderRadius: 4, background: `${(REGION_COLORS[selected.region] || "#64748b")}33`, color: REGION_COLORS[selected.region] || "#94a3b8", fontSize: 9, fontWeight: 600, marginBottom: 4, textTransform: "uppercase", letterSpacing: "0.05em" }}>
+                  {REGION_LABELS[selected.region] || selected.region}
+                </span>
+                <h2 style={{ margin: "4px 0 0", fontSize: 15, fontWeight: 700, color: "#f1f5f9" }}>{selected.name}</h2>
+              </div>
+              <button onClick={() => setSelected(null)} style={{ background: "none", border: "none", color: "#64748b", fontSize: 18, cursor: "pointer", lineHeight: 1 }}>×</button>
+            </div>
+
+            <div style={{ fontSize: 10, color: "#94a3b8", fontFamily: "'JetBrains Mono', monospace", marginBottom: 8, padding: "3px 7px", background: "#1a1830", borderRadius: 4 }}>
+              <span style={{ color: "#f97316", fontWeight: 600 }}>{VERAID_MAP[selected.id] || selected.id}</span>
+              {selected.id.startsWith("RID") && <span style={{ color: "#64748b" }}> ({selected.id} · RadLex)</span>}
+              {!selected.id.startsWith("RID") && <span style={{ color: "#64748b" }}> (VeraLex extended)</span>}
+              {selected.fmaName && (
+                <div style={{ marginTop: 3, color: "#7dd3fc" }}>
+                  {selected.fmaid ? (
+                    <a href={`https://bioportal.bioontology.org/ontologies/FMA?p=classes&conceptid=http://purl.org/sig/ont/fma/fma${selected.fmaid.replace(/^FMA:/, "")}`} target="_blank" rel="noopener noreferrer" style={{ color: "#7dd3fc", textDecoration: "underline", textDecorationColor: "#334155" }}>
+                      {selected.fmaid}
+                    </a>
+                  ) : (
+                    <span style={{ color: "#64748b" }}>FMA: ID pending</span>
+                  )}
+                  <span style={{ color: "#64748b" }}> · {selected.fmaName}</span>
+                </div>
+              )}
+            </div>
+
+            <p style={{ fontSize: 12, color: "#cbd5e1", lineHeight: 1.5, margin: "0 0 10px" }}>{selected.desc}</p>
+
+            {/* Node-level references (for segmental anatomy citations) */}
+            {selected.refs && selected.refs.length > 0 && (
+              <div style={{ fontSize: 9, color: "#64748b", marginBottom: 10, lineHeight: 1.5 }}>
+                <span style={{ color: "#94a3b8", fontWeight: 600 }}>Refs: </span>
+                {selected.refs.map((r, ri) => {
+                  const ref = REFERENCES[r];
+                  const label = ref?.short || r;
+                  const href = ref?.doi ? `https://doi.org/${ref.doi}` : ref?.url ? ref.url : ref?.isbn ? `https://search.worldcat.org/isbn/${ref.isbn}` : "";
+                  return (
+                    <span key={ri}>
+                      {ri > 0 && "; "}
+                      {href ? <a href={href} target="_blank" rel="noopener noreferrer" style={{ color: "#94a3b8", textDecoration: "underline", textDecorationColor: "#334155", cursor: "pointer" }}>{label}</a> : label}
+                    </span>
+                  );
+                })}
+              </div>
+            )}
+
+            <h3 style={{ fontSize: 11, fontWeight: 600, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.05em", margin: "0 0 8px" }}>Connections</h3>
+            {(() => {
+              const conns = getConnections(selected.id);
+              const groups = [
+                { key: "parent",  title: "Arises from",      hint: "parent",              accent: "#38bdf8", items: conns.filter((c) => c.relation === "branch_of" && c.dir === "\u2190") },
+                { key: "child",   title: "Branches",         hint: "children",            accent: "#fb923c", items: conns.filter((c) => c.relation === "branch_of" && c.dir === "\u2192") },
+                { key: "vorigin", title: "Variant origins",  hint: "alternative parent",  accent: "#fbbf24", items: conns.filter((c) => c.relation === "variant" && c.dir === "\u2190") },
+                { key: "vbranch", title: "Variant branches", hint: "supplied variantly",  accent: "#fbbf24", items: conns.filter((c) => c.relation === "variant" && c.dir === "\u2192") },
+                { key: "anast",   title: "Anastomoses",      hint: "collateral",          accent: "#6ee7b7", items: conns.filter((c) => c.relation === "anastomosis") },
+              ].filter((g) => g.items.length > 0);
+
+              if (groups.length === 0) return <div style={{ fontSize: 11, color: "#64748b" }}>No connections visible at this depth.</div>;
+
+              const renderRefs = (refs) => (
+                <div style={{ fontSize: 9, color: "#64748b", marginTop: 2 }}>
+                  Sources: {refs.map((r, ri) => {
+                    const ref = REFERENCES[r];
+                    const label = ref?.short || r;
+                    const href = ref?.doi ? `https://doi.org/${ref.doi}` : ref?.url ? ref.url : ref?.isbn ? `https://search.worldcat.org/isbn/${ref.isbn}` : "";
+                    return (
+                      <span key={ri}>
+                        {ri > 0 && "; "}
+                        {href ? <a href={href} target="_blank" rel="noopener noreferrer" style={{ color: "#94a3b8", textDecoration: "underline", textDecorationColor: "#334155", cursor: "pointer" }}>{label}</a> : label}
+                      </span>
+                    );
+                  })}
+                </div>
+              );
+
+              const renderRow = (c, i, accent) => {
+                const isEnriched = c.relation === "variant" || c.relation === "anastomosis";
+                return (
+                  <div key={i} style={{ padding: "5px 8px", borderRadius: 4, background: "#1a1830", borderLeft: `3px solid ${accent}`, fontSize: 11 }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+                      <span style={{ color: "#e2e8f0", flex: 1, fontWeight: isEnriched ? 600 : 500 }}>{c.name}</span>
+                      <span style={{ fontSize: 9, color: "#64748b", fontFamily: "'JetBrains Mono', monospace" }}>{VERAID_MAP[c.otherId] || ""}</span>
+                    </div>
+                    {c.prevalenceRange && (
+                      <div style={{ fontSize: 10, color: "#fde68a", marginTop: 2 }}>
+                        Prevalence: <span style={{ color: "#fbbf24", fontWeight: 700 }}>{c.prevalenceRange}</span>
+                      </div>
+                    )}
+                    {isEnriched && c.desc && <div style={{ fontSize: 10, color: "#cbd5e1", marginTop: 2, lineHeight: 1.4 }}>{c.desc}</div>}
+                    {isEnriched && c.classifications && c.classifications.length > 0 && (
+                      <div style={{ marginTop: 4 }}>
+                        {c.classifications.map((cl, j) => (
+                          <div key={j} style={{ fontSize: 10, color: "#cbd5e1", marginBottom: 3, paddingLeft: 8, borderLeft: `2px solid ${accent}44` }}>
+                            <span style={{ color: accent, fontWeight: 600 }}>{cl.name}</span>
+                            {cl.type && <span style={{ color: "#64748b", marginLeft: 4, fontSize: 9 }}>({cl.type})</span>}
+                            {cl.desc && <div style={{ color: "#94a3b8", fontSize: 9 }}>{cl.desc}</div>}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                    {c.relation === "anastomosis" && c.label && <div style={{ marginTop: 2, fontSize: 9, color: "#6ee7b7" }}>{c.label}</div>}
+                    {isEnriched && c.refs && c.refs.length > 0 && renderRefs(c.refs)}
+                  </div>
+                );
+              };
+
+              return (
+                <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+                  {groups.map((g) => (
+                    <div key={g.key}>
+                      <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginBottom: 5 }}>
+                        <span style={{ fontSize: 10, fontWeight: 700, color: g.accent, textTransform: "uppercase", letterSpacing: "0.05em" }}>{g.title}</span>
+                        <span style={{ fontSize: 9, color: "#475569" }}>{g.hint} · {g.items.length}</span>
+                      </div>
+                      <div style={{ display: "flex", flexDirection: "column", gap: 3 }}>
+                        {g.items.map((c, i) => renderRow(c, i, g.accent))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              );
+            })()}
+
+            <div style={{ marginTop: 14, padding: "7px 9px", background: "#1a1830", borderRadius: 6, fontSize: 9, color: "#64748b", lineHeight: 1.6 }}>
+              <strong style={{ color: "#94a3b8" }}>Edge types</strong><br />
+              <span style={{ color: "#f97316" }}>━</span> branch_of (standard anatomy){" "}
+              <span style={{ color: "#6ee7b7" }}>╌</span> anastomosis (collateral){" "}
+              <span style={{ color: "#fbbf24" }}>╌</span> variant (alternative origin)<br />
+              <span style={{ color: "#38bdf8", fontWeight: 700 }}>←</span> upstream (parent){" "}
+              <span style={{ color: "#fb923c", fontWeight: 700 }}>→</span> downstream (branch)<br />
+              Variant edges connect to <em>existing</em> nodes — downstream branches are preserved.
+            </div>
+          </div>
+        )}
+
+        {/* Edge detail panel — shown when a variant or anastomosis edge is clicked */}
+        {selectedEdge && !showRefsPanel && !selected && (() => {
+          const srcNode = ARTERY_DATA.nodes.find((n) => n.id === (typeof selectedEdge.source === "object" ? selectedEdge.source.id : selectedEdge.source));
+          const tgtNode = ARTERY_DATA.nodes.find((n) => n.id === (typeof selectedEdge.target === "object" ? selectedEdge.target.id : selectedEdge.target));
+          const isVariant = selectedEdge.relation === "variant";
+          const accentColor = isVariant ? "#fbbf24" : "#6ee7b7";
+          return (
+            <div style={{ width: 310, borderLeft: "1px solid #1e1b3a", padding: 14, overflowY: "auto", background: "#13111f" }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "start", marginBottom: 10 }}>
+                <div>
+                  <span style={{ display: "inline-block", padding: "2px 7px", borderRadius: 4, background: `${accentColor}22`, color: accentColor, fontSize: 9, fontWeight: 600, marginBottom: 6, textTransform: "uppercase", letterSpacing: "0.05em" }}>
+                    {isVariant ? "Variant Connection" : "Anastomosis"}
+                  </span>
+                  <h2 style={{ margin: "4px 0 0", fontSize: 14, fontWeight: 700, color: "#f1f5f9", lineHeight: 1.3 }}>
+                    {srcNode?.name} → {tgtNode?.name}
+                  </h2>
+                </div>
+                <button onClick={() => setSelectedEdge(null)} style={{ background: "none", border: "none", color: "#64748b", fontSize: 18, cursor: "pointer", lineHeight: 1 }}>×</button>
+              </div>
+
+              {selectedEdge.prevalenceRange && (
+                <div style={{ display: "inline-block", padding: "4px 10px", borderRadius: 6, background: "#fbbf2418", marginBottom: 10, fontSize: 18, fontWeight: 700, color: "#fbbf24", fontFamily: "'JetBrains Mono', monospace" }}>
+                  {selectedEdge.prevalenceRange}
+                </div>
+              )}
+
+              {selectedEdge.desc && (
+                <p style={{ fontSize: 12, color: "#cbd5e1", lineHeight: 1.5, margin: "0 0 12px" }}>{selectedEdge.desc}</p>
+              )}
+
+              {selectedEdge.label && !isVariant && (
+                <p style={{ fontSize: 12, color: "#6ee7b7", lineHeight: 1.5, margin: "0 0 12px" }}>{selectedEdge.label}</p>
+              )}
+
+              {/* Classifications */}
+              {selectedEdge.classifications && selectedEdge.classifications.length > 0 && (
+                <div style={{ marginBottom: 12 }}>
+                  <h3 style={{ fontSize: 11, fontWeight: 600, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.05em", margin: "0 0 8px" }}>
+                    Classifications ({selectedEdge.classifications.length})
+                  </h3>
+                  {selectedEdge.classifications.map((cl, j) => (
+                    <div key={j} style={{ marginBottom: 6, padding: "6px 10px", background: "#1a1830", borderRadius: 6, borderLeft: `3px solid ${accentColor}` }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 2 }}>
+                        <span style={{ fontSize: 12, fontWeight: 700, color: "#fde68a" }}>{cl.name}</span>
+                        <span style={{ fontSize: 9, color: "#94a3b8", padding: "1px 5px", background: "#0c0a14", borderRadius: 3 }}>{cl.type}</span>
+                      </div>
+                      <div style={{ fontSize: 11, color: "#cbd5e1", lineHeight: 1.4 }}>{cl.desc}</div>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {/* References with source excerpts */}
+              {selectedEdge.refs && selectedEdge.refs.length > 0 && (
+                <div>
+                  <h3 style={{ fontSize: 11, fontWeight: 600, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.05em", margin: "0 0 8px" }}>
+                    Sources
+                  </h3>
+                  {selectedEdge.refs.map((refKey, j) => {
+                    const ref = REFERENCES[refKey];
+                    if (!ref) return null;
+                    const quote = selectedEdge.sourceQuotes?.find((q) => q.ref === refKey);
+                    return (
+                      <div key={j} style={{ marginBottom: 8, padding: "6px 10px", background: "#1a1830", borderRadius: 6, fontSize: 10, lineHeight: 1.5 }}>
+                        <div style={{ color: accentColor, fontWeight: 600, fontFamily: "'JetBrains Mono', monospace", marginBottom: 2 }}>[{refKey}]</div>
+                        <div style={{ color: "#cbd5e1" }}>{ref.full}</div>
+                        {(ref.doi || ref.url || ref.isbn) && <div style={{ marginTop: 2 }}><a href={ref.doi ? `https://doi.org/${ref.doi}` : ref.url ? ref.url : `https://search.worldcat.org/isbn/${ref.isbn}`} target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", fontSize: 10, textDecoration: "underline", textDecorationColor: "#334155" }}>{ref.doi ? `DOI: ${ref.doi}` : ref.isbn ? `ISBN: ${ref.isbn}` : "Source ↗"}</a></div>}
+                        {quote && (
+                          <div style={{ marginTop: 6, padding: "6px 8px", background: "#0c0a14", borderRadius: 4, borderLeft: `2px solid ${accentColor}44`, fontSize: 10, color: "#e2e8f0", lineHeight: 1.5, fontStyle: "italic" }}>
+                            {quote.text}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+
+              {/* Node links */}
+              <div style={{ marginTop: 12, padding: "8px 10px", background: "#1a1830", borderRadius: 6, fontSize: 10, color: "#94a3b8", lineHeight: 1.5 }}>
+                <strong>Nodes:</strong>{" "}
+                <span style={{ color: "#e2e8f0", cursor: "pointer", textDecoration: "underline", textDecorationColor: "#334155" }}
+                  onClick={() => { setSelectedEdge(null); setSelected(srcNode); }}>{srcNode?.name}</span>
+                {" → "}
+                <span style={{ color: "#e2e8f0", cursor: "pointer", textDecoration: "underline", textDecorationColor: "#334155" }}
+                  onClick={() => { setSelectedEdge(null); setSelected(tgtNode); }}>{tgtNode?.name}</span>
+              </div>
+            </div>
+          );
+        })()}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use VeraLex, please cite it using the metadata below."
+title: "VeraLex: Vascular Evidence-based Reference Anatomy — Arterial Ontology (Abdomen & Pelvis)"
+abstract: >-
+  VeraLex is an evidence-based ontology of the abdominal and pelvic arterial
+  tree that extends the RadLex ontology with additional granularity (hepatic
+  Couinaud segments, renal segmental anatomy per Graves, splenic, pancreatic,
+  GI, adrenal, and pelvic sub-branches) and models variant arterial origins and
+  anastomoses with literature-derived prevalence data. The repository includes
+  the ontology as standalone JSON and an interactive graph viewer.
+version: "v00.01"
+date-released: "2026-07-16"
+license: Apache-2.0
+type: dataset
+authors:
+  - family-names: "Goldman"
+    given-names: "Roger"
+    affiliation: "University of California, Davis"
+    orcid: "https://orcid.org/0000-0003-0394-3744"
+repository-code: "https://github.com/regoldman/veralex"
+url: "https://regoldman.github.io/veralex/"
+keywords:
+  - arterial anatomy
+  - vascular anatomy
+  - interventional radiology
+  - ontology
+  - RadLex
+  - anatomical variants
