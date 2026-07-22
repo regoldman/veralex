@@ -2381,5 +2381,73 @@
     "refs": [
       "favelier2015"
     ]
+  },
+  {
+    "veraid": "VERAREL0183",
+    "source": "RID905",
+    "target": "GI_ARC_BUHLER",
+    "relation": "variant",
+    "prevalenceRange": "0.9\u20132.9%",
+    "classifications": [
+      {
+        "name": "Arc of B\u00fchler (celiac side)",
+        "type": "collateral",
+        "desc": "Direct connection to the celiac trunk, independent of the pancreaticoduodenal arcades and the dorsal pancreatic a."
+      }
+    ],
+    "refs": [
+      "kowalczyk2023",
+      "saad2005",
+      "song2002"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "kowalczyk2023",
+        "text": "Pooled prevalence across 11 studies (3685 patients, 50 cases) was 1.7% (95% CI 0.9-2.9); 1.9% in the angiographic subgroup and 1.4% on CT."
+      },
+      {
+        "ref": "saad2005",
+        "text": "Identified in 4 of 120 asymptomatic combined celiac-SMA angiograms (3.3%); all measured under 2.5 mm and half preferentially filled the opposite visceral vessel on power injection."
+      },
+      {
+        "ref": "song2002",
+        "text": "Reported among collateral pathways in celiac axis stenosis, distinct from the pancreaticoduodenal arcade and dorsal pancreatic routes."
+      }
+    ],
+    "desc": "Celiac-side connection of the arc of B\u00fchler; the recipient limb when the celiac axis is stenotic or compressed."
+  },
+  {
+    "veraid": "VERAREL0184",
+    "source": "RID918",
+    "target": "GI_ARC_BUHLER",
+    "relation": "variant",
+    "prevalenceRange": "0.9\u20132.9%",
+    "classifications": [
+      {
+        "name": "Arc of B\u00fchler (SMA side)",
+        "type": "collateral",
+        "desc": "Direct connection to the SMA trunk, bypassing the pancreaticoduodenal arcades."
+      }
+    ],
+    "refs": [
+      "kowalczyk2023",
+      "saad2005",
+      "song2002"
+    ],
+    "sourceQuotes": [
+      {
+        "ref": "kowalczyk2023",
+        "text": "Pooled prevalence across 11 studies (3685 patients, 50 cases) was 1.7% (95% CI 0.9-2.9); 1.9% in the angiographic subgroup and 1.4% on CT."
+      },
+      {
+        "ref": "saad2005",
+        "text": "Identified in 4 of 120 asymptomatic combined celiac-SMA angiograms (3.3%); all measured under 2.5 mm and half preferentially filled the opposite visceral vessel on power injection."
+      },
+      {
+        "ref": "song2002",
+        "text": "Reported among collateral pathways in celiac axis stenosis, distinct from the pancreaticoduodenal arcade and dorsal pancreatic routes."
+      }
+    ],
+    "desc": "SMA-side connection of the arc of B\u00fchler; the donor limb in celiac axis stenosis, and a route of concern before GDA embolization."
   }
 ]

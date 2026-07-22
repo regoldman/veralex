@@ -22,11 +22,11 @@ where one exists, otherwise to the publisher/catalog record.
 
 ## Summary
 
-- Total concepts in graph: **134** — 65 carrying RadLex identifiers, **69** VeraLex-added.
-- Added relations: **49** total (10 anastomosis, 39 variant).
-- Added concepts by granularity basis: Adrenal branch (4), GI sub-branch / arcade (6), Hepatic segmental (Couinaud) (13), Pancreatic branch (3), Pelvic sub-branch (24), Renal segmental (Graves) (16), Splenic branch (3).
+- Total concepts in graph: **135** — 65 carrying RadLex identifiers, **70** VeraLex-added.
+- Added relations: **51** total (10 anastomosis, 41 variant).
+- Added concepts by granularity basis: Adrenal branch (4), GI sub-branch / arcade (7), Hepatic segmental (Couinaud) (13), Pancreatic branch (3), Pelvic sub-branch (24), Renal segmental (Graves) (16), Splenic branch (3).
 
-## Added concepts (69)
+## Added concepts (70)
 
 Nodes introduced by VeraLex that have no RadLex identifier. Parent shows the
 concept each attaches to, identified by its VERAID. FMA gives the Foundational
@@ -103,8 +103,9 @@ Model of Anatomy cross-reference where the concept is canonical.
 | VERAID0132 | R. post. inferior segmental | R. posterior division (VERAID0059) | Renal | — | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315); [White et al. 2021](https://doi.org/10.1148/rg.2021200162) |
 | VERAID0133 | L. post. superior segmental | L. posterior division (VERAID0065) | Renal | — | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315) |
 | VERAID0134 | L. post. inferior segmental | L. posterior division (VERAID0065) | Renal | — | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315); [White et al. 2021](https://doi.org/10.1148/rg.2021200162) |
+| VERAID0135 | Arc of Bühler | — | Celiac | — | [Kowalczyk et al. 2023](https://doi.org/10.1038/s41598-023-36316-9); [Saad et al. 2005](https://doi.org/10.1177/153857440503900407); [Song et al. 2002](https://doi.org/10.1148/radiographics.22.4.g02jl13881) |
 
-## Added relations (49)
+## Added relations (51)
 
 Variant origins and anastomoses (collateral pathways). RadLex encodes neither
 variant arterial origins nor named anastomoses, so all rows below are additions.
@@ -130,6 +131,7 @@ variant arterial origins nor named anastomoses, so all rows below are additions.
 | VERAREL0152 | variant | Celiac trunk | Superior mesenteric a. | — | 0.3–0.5% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
 | VERAREL0156 | variant | Celiac trunk | Right inferior phrenic a. | — | 29–36% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679); [Aslaner et al. 2017](https://doi.org/10.3348/kjr.2017.18.2.336) |
 | VERAREL0157 | variant | Celiac trunk | Left inferior phrenic a. | — | 39–46% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679); [Aslaner et al. 2017](https://doi.org/10.3348/kjr.2017.18.2.336) |
+| VERAREL0183 | variant | Celiac trunk | Arc of Bühler | — | 0.9–2.9% | [Kowalczyk et al. 2023](https://doi.org/10.1038/s41598-023-36316-9); [Saad et al. 2005](https://doi.org/10.1177/153857440503900407); [Song et al. 2002](https://doi.org/10.1148/radiographics.22.4.g02jl13881) |
 | VERAREL0155 | variant | Common hepatic a. | Splenic a. | — | <1% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5) |
 | VERAREL0143 | variant | Gastroduodenal a. | Right hepatic a. | — | 0.4–1.2% | [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Imam et al. 2022](https://doi.org/10.5603/FM.a2021.0024) |
 | VERAREL0174 | variant | L. inferior epigastric a. | L. obturator a. | — | 17–25% | [Sanna et al. 2018](https://doi.org/10.1016/j.injury.2017.12.007); [Noussios et al. 2020](https://doi.org/10.14740/jocmr4062) |
@@ -160,6 +162,7 @@ variant arterial origins nor named anastomoses, so all rows below are additions.
 | VERAREL0142 | variant | Superior mesenteric a. | Right hepatic a. | — | 10–21% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Samuolyte et al. 2025](https://doi.org/10.3389/fsurg.2025.1593800) |
 | VERAREL0146 | variant | Superior mesenteric a. | Common hepatic a. | — | 1.2–2.5% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Song et al. 2010](https://doi.org/10.1148/radiol.09090389) |
 | VERAREL0154 | variant | Superior mesenteric a. | Splenic a. | — | <1% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5) |
+| VERAREL0184 | variant | Superior mesenteric a. | Arc of Bühler | — | 0.9–2.9% | [Kowalczyk et al. 2023](https://doi.org/10.1038/s41598-023-36316-9); [Saad et al. 2005](https://doi.org/10.1177/153857440503900407); [Song et al. 2002](https://doi.org/10.1148/radiographics.22.4.g02jl13881) |
 
 ---
 

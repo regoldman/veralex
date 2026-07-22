@@ -115,9 +115,13 @@ Add sources to `ontology/references.json`. Each entry has `short`, `full`, and
 ```
 
 Books may also carry a `url` (catalog/publisher record) for a precise link, but the
-identifier is still `isbn`. Where no single primary study applies, cite a general
-atlas reference already in the file (`uflackerAtlas`, or `netterAtlas` for major
-named vessels). Every node and edge must reference at least one source.
+identifier is still `isbn`. Where no single primary study applies, cite the general
+atlas reference already in the file (`uflackerAtlas`).
+
+Every **relation** must cite at least one source. A **concept** needs provenance from
+one of three places — a RadLex `RIDxxxxx` identifier, an FMA cross-reference, or a
+bibliographic reference — so a concept anchored to RadLex or FMA does not additionally
+require a citation. `npm run validate` enforces this.
 
 ## Versioning and releasing
 

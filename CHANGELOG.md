@@ -10,6 +10,14 @@ version of the ontology can be referenced permanently.
 ## [Unreleased]
 
 ### Added
+- **Arc of Bühler** (`VERAID0135`) — the persistent embryonic ventral segmental
+  anastomosis between the celiac trunk and SMA, independent of the
+  pancreaticoduodenal arcades and the dorsal pancreatic a. Modelled as a concept
+  with two `variant` relations (`VERAREL0183` celiac side, `VERAREL0184` SMA side),
+  following the arc of Riolan pattern, so the vessel carries its own identifier for
+  labelling rather than existing only as a connection. Prevalence 0.9–2.9%
+  (pooled 1.7%). New references: Kowalczyk et al. 2023 (meta-analysis, 11 studies /
+  3685 patients), Saad et al. 2005, Song et al. 2002.
 - **Citable identifiers for relations.** Every edge in `edges.json` now carries an
   inline `veraid` in a dedicated namespace, `VERAREL0001`–`VERAREL0182`. Relations
   are now individually citable, and each extension relation is listed by identifier
@@ -38,6 +46,15 @@ version of the ontology can be referenced permanently.
   cannot leak into each other.
 
 ### Fixed
+- `CONTRIBUTING.md` instructed contributors to cite `netterAtlas` for major named
+  vessels, but no such key exists in `references.json` — following that guidance
+  would fail `npm run validate`. The mention is removed and the concept-provenance
+  rule (RadLex id **or** FMA cross-reference **or** citation) is now stated
+  explicitly, matching what the validator actually enforces.
+- Corrected the v00.01 claim that every concept cites a source. All 182 relations
+  do; 43 of 134 concepts carried a bibliographic reference, the rest being anchored
+  by their RadLex and FMA mappings. The entry also credited a Netter atlas that was
+  never part of the reference set.
 - Search: selecting a concept that exists only through variant or anastomosis
   relations (the arc of Riolan) appeared to do nothing. Such a node is removed
   from the graph entirely when its relations are hidden, not merely dimmed, so
@@ -67,8 +84,10 @@ Initial public release. Abdomen & pelvis.
   literature-derived prevalence (39), and named `anastomosis` collateral
   pathways (10).
 - Stable VERAIDs (`VERAID0001`–`VERAID0134`) for every concept.
-- Full referencing: every concept and relation cites at least one source — primary
-  studies where available, otherwise a general atlas reference (Uflacker's Atlas of
-  Vascular Anatomy 3rd ed.; Netter's Atlas of Human Anatomy 2nd ed. for major vessels).
+- Provenance for every concept and relation. All relations cite at least one source —
+  primary studies where available, otherwise Uflacker's Atlas of Vascular Anatomy
+  (3rd ed.). Concepts are anchored by a RadLex identifier, an FMA cross-reference, or
+  a bibliographic reference; 43 carry a citation and the remainder are anchored by
+  their RadLex and FMA mappings.
 - Interactive viewer, generated `EXTENSIONS.md` + CSV extension tables, and an
   ontology validation script.

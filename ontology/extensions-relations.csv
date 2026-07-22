@@ -18,6 +18,7 @@ VERAREL0162,variant,Abdominal aorta,Left renal a.,—,18–21%,Triantafyllou et 
 VERAREL0152,variant,Celiac trunk,Superior mesenteric a.,—,0.3–0.5%,Uflacker's Atlas (3rd ed.); Whitley et al. 2020
 VERAREL0156,variant,Celiac trunk,Right inferior phrenic a.,—,29–36%,Whitley et al. 2021; Aslaner et al. 2017
 VERAREL0157,variant,Celiac trunk,Left inferior phrenic a.,—,39–46%,Whitley et al. 2021; Aslaner et al. 2017
+VERAREL0183,variant,Celiac trunk,Arc of Bühler,—,0.9–2.9%,Kowalczyk et al. 2023; Saad et al. 2005; Song et al. 2002
 VERAREL0155,variant,Common hepatic a.,Splenic a.,—,<1%,Manatakis et al. 2021
 VERAREL0143,variant,Gastroduodenal a.,Right hepatic a.,—,0.4–1.2%,Favelier et al. 2015; Imam et al. 2022
 VERAREL0174,variant,L. inferior epigastric a.,L. obturator a.,—,17–25%,Sanna et al. 2018; Noussios et al. 2020
@@ -48,3 +49,4 @@ VERAREL0171,variant,Right renal a.,R. ovarian a.,—,5–6.3%,Terayama et al. 20
 VERAREL0142,variant,Superior mesenteric a.,Right hepatic a.,—,10–21%,Michels 1966; Favelier et al. 2015; Samuolyte et al. 2025
 VERAREL0146,variant,Superior mesenteric a.,Common hepatic a.,—,1.2–2.5%,Michels 1966; Song et al. 2010
 VERAREL0154,variant,Superior mesenteric a.,Splenic a.,—,<1%,Manatakis et al. 2021
+VERAREL0184,variant,Superior mesenteric a.,Arc of Bühler,—,0.9–2.9%,Kowalczyk et al. 2023; Saad et al. 2005; Song et al. 2002

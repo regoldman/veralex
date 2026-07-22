@@ -165,5 +165,20 @@
     "short": "Hampel et al. 2023",
     "full": "Hampel GA, Shekhawat D, Chaiyamoon A, et al. The superior vesical artery: a review of conflicting definitions and how these could affect invasive procedures. Clin Anat. 2023;36(6):958-962.",
     "doi": "10.1002/ca.24084"
+  },
+  "saad2005": {
+    "short": "Saad et al. 2005",
+    "full": "Saad WEA, Davies MG, Sahler L, Lee D, Patel N, Kitanosono T, Sasson T, Waldman D. Arc of Buhler: incidence and diameter in asymptomatic individuals. Vasc Endovascular Surg. 2005;39(4):347-349.",
+    "doi": "10.1177/153857440503900407"
+  },
+  "song2002": {
+    "short": "Song et al. 2002",
+    "full": "Song SY, Chung JW, Kwon JW, Joh JH, Shin SJ, Kim HB, Park JH. Collateral pathways in patients with celiac axis stenosis: angiographic-spiral CT correlation. RadioGraphics. 2002;22(4):881-893.",
+    "doi": "10.1148/radiographics.22.4.g02jl13881"
+  },
+  "kowalczyk2023": {
+    "short": "Kowalczyk et al. 2023",
+    "full": "Kowalczyk KA, P\u0119kala J, Kawzowicz M, P\u0119kala PA, Tomaszewski KA. The meta-analysis and systematic review of prevalence and clinical anatomy of the arc of Buhler. Sci Rep. 2023;13:9183.",
+    "doi": "10.1038/s41598-023-36316-9"
   }
 }

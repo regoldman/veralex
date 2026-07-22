@@ -18,8 +18,8 @@ prevalence data drawn from the peer-reviewed literature.
 
 ## What's in the graph
 
-The current release covers the **abdomen and pelvis**: 134 arterial
-entities and 182 relations spanning the celiac, mesenteric, renal, adrenal,
+The current release covers the **abdomen and pelvis**: 135 arterial
+entities and 184 relations spanning the celiac, mesenteric, renal, adrenal,
 gonadal, and iliac/pelvic territories, down to hepatic Couinaud segmental and
 renal segmental level. Additional body regions are planned for future releases.
 The version is recorded in [`ontology/manifest.json`](./ontology/manifest.json)
@@ -28,11 +28,11 @@ and on the [releases](https://github.com/regoldman/veralex/releases) page.
 Both concepts and relations carry stable, citable identifiers in two separate,
 permanent namespaces:
 
-- **`VERAID####`** — concepts (`VERAID0001`–`VERAID0134`), mapped in
+- **`VERAID####`** — concepts (`VERAID0001`–`VERAID0135`), mapped in
   [`ontology/veraid-map.json`](./ontology/veraid-map.json). Where a RadLex concept
   exists its `RIDxxxxx` identifier is retained for interoperability; concepts
   VeraLex adds have descriptive internal IDs.
-- **`VERAREL####`** — relations (`VERAREL0001`–`VERAREL0182`), stored inline on
+- **`VERAREL####`** — relations (`VERAREL0001`–`VERAREL0184`), stored inline on
   each edge in [`ontology/edges.json`](./ontology/edges.json).
 
 Identifiers are never reused. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the
@@ -67,10 +67,10 @@ an alternative parent without duplicating the downstream sub-tree.
 RadLex provides arterial concepts to roughly the named-branch level and does not
 model variant origins or anastomoses. VeraLex adds:
 
-- **69 concepts** with no RadLex identifier — finer-grained sub-anatomy
+- **70 concepts** with no RadLex identifier — finer-grained sub-anatomy
   (hepatic Couinaud segments; renal segmental anatomy per Graves; splenic,
   pancreatic, GI, adrenal, and pelvic sub-branches).
-- **49 relations** RadLex does not encode — 39 variant origins and 10
+- **51 relations** RadLex does not encode — 41 variant origins and 10
   anastomoses, each with literature-derived prevalence and sources.
 
 The complete, itemized list is in [`ontology/EXTENSIONS.md`](./ontology/EXTENSIONS.md),

@@ -68,3 +68,4 @@ VERAID0131,REN_POST_SUP,R. post. superior segmental,R. posterior division (VERAI
 VERAID0132,REN_POST_INF,R. post. inferior segmental,R. posterior division (VERAID0059),Renal,Renal segmental (Graves),Kafarov et al. 2023; White et al. 2021
 VERAID0133,REN_L_POST_SUP,L. post. superior segmental,L. posterior division (VERAID0065),Renal,Renal segmental (Graves),Kafarov et al. 2023
 VERAID0134,REN_L_POST_INF,L. post. inferior segmental,L. posterior division (VERAID0065),Renal,Renal segmental (Graves),Kafarov et al. 2023; White et al. 2021
+VERAID0135,GI_ARC_BUHLER,Arc of Bühler,—,Celiac,GI sub-branch / arcade,Kowalczyk et al. 2023; Saad et al. 2005; Song et al. 2002

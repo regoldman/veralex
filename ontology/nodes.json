@@ -1432,5 +1432,20 @@
     ],
     "fmaid": "FMA:77151",
     "fmaName": "Patent part of umbilical artery"
+  },
+  {
+    "id": "GI_ARC_BUHLER",
+    "name": "Arc of B\u00fchler",
+    "region": "celiac",
+    "alsoRegions": [
+      "sma"
+    ],
+    "level": 2,
+    "desc": "Persistent embryonic ventral segmental anastomosis directly connecting the celiac trunk and SMA, independent of the pancreaticoduodenal arcades and the dorsal pancreatic a. Pooled prevalence 1.7% (95% CI 0.9\u20132.9). Reported diameters are small (under 2.5 mm in one angiographic series), but it may carry hemodynamically significant flow and is relevant before GDA ligation or embolization when the celiac axis or SMA is compromised.",
+    "refs": [
+      "kowalczyk2023",
+      "saad2005",
+      "song2002"
+    ]
   }
 ]
