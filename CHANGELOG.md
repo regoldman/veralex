@@ -38,6 +38,17 @@ version of the ontology can be referenced permanently.
   cannot leak into each other.
 
 ### Fixed
+- Search: selecting a concept that exists only through variant or anastomosis
+  relations (the arc of Riolan) appeared to do nothing. Such a node is removed
+  from the graph entirely when its relations are hidden, not merely dimmed, so
+  auto-reveal now enables the relation types a concept needs in order to be
+  drawn at all — and the result list flags it as hidden beforehand.
+- Search: centering was driven from the force simulation's tick handler, which
+  stops running once the layout settles, so a second selection that did not
+  rebuild the graph never panned. Centering now runs on its own animation-frame
+  loop, pans as soon as the layout settles, and gives up waiting after ~1.2s
+  rather than stalling. Pulses from a previous selection are interrupted so their
+  queued transitions cannot overwrite the new focus.
 - Corrected the entity and relation counts in `README.md` and in the v00.01 entry
   below. The published figures (137 concepts / 185 relations / `VERAID0143`)
   described the ontology *before* the FMA cross-referencing pass, which removed

@@ -34,6 +34,8 @@ const prefersReducedMotion = () =>
   window.matchMedia &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const NODE_LEVEL = new Map(nodes.map((n) => [n.id, n.level]));
+
 // ═══════════════════════════════════════
 //  IDENTIFIER CHIP
 // ═══════════════════════════════════════
@@ -79,7 +81,7 @@ export default function ArterialGraph() {
   const [revealNote, setRevealNote] = useState("");
   const searchInputRef = useRef(null);
   const applyFocusRef = useRef(null);
-  const pendingCenterRef = useRef(null);
+  const centerRafRef = useRef(null);
 
   const results = useMemo(
     () => (query.trim().length >= 2 ? search(SEARCH_INDEX, query, 12) : []),
@@ -323,20 +325,34 @@ export default function ArterialGraph() {
       });
 
       nodeG.attr("transform", (d) => `translate(${d.x},${d.y})`);
+    });
 
-      // Centering waits for the layout to settle — immediately after a rebuild
-      // the nodes have no meaningful positions to pan to.
-      const pending = pendingCenterRef.current;
-      if (pending && sim.alpha() < 0.06) {
-        pendingCenterRef.current = null;
-        const pt = pending();
-        if (pt && Number.isFinite(pt.x) && Number.isFinite(pt.y)) {
+    // ── Centering ──────────────────────────────────────────────────────────
+    // Driven by requestAnimationFrame rather than the simulation's tick handler.
+    // The simulation stops ticking once it settles, so a tick-driven pan simply
+    // never runs for a second selection that doesn't rebuild the graph. This
+    // polls instead: it centers as soon as the layout is settled, and gives up
+    // waiting after ~1.2s so a still-moving graph pans anyway.
+    const centerOn = (getPoint) => {
+      if (centerRafRef.current) cancelAnimationFrame(centerRafRef.current);
+      const duration = prefersReducedMotion() ? 0 : 420;
+      let frames = 0;
+      const step = () => {
+        const pt = getPoint();
+        const ready = pt && Number.isFinite(pt.x) && Number.isFinite(pt.y);
+        const settled = !simRef.current || simRef.current.alpha() < 0.09;
+        if (ready && (settled || frames > 70)) {
+          centerRafRef.current = null;
           const k = 1.4;
           const t = d3.zoomIdentity.translate(w / 2 - pt.x * k, h / 2 - pt.y * k).scale(k);
-          svg.transition().duration(prefersReducedMotion() ? 0 : 650).call(zoom.transform, t);
+          svg.transition().duration(duration).call(zoom.transform, t);
+          return;
         }
-      }
-    });
+        if (++frames > 100) { centerRafRef.current = null; return; }
+        centerRafRef.current = requestAnimationFrame(step);
+      };
+      centerRafRef.current = requestAnimationFrame(step);
+    };
 
     // Always apply highlighting — when no regions are selected, everything is dimmed.
     // Select region tabs to illuminate specific vascular territories.
@@ -354,8 +370,12 @@ export default function ArterialGraph() {
     // false when the target isn't in the current graph, so the caller can tell
     // the difference between "focused" and "still filtered out".
     applyFocusRef.current = (target) => {
-      g.selectAll("circle.focus-ring").remove();
-      link.attr("stroke-width", (d) => d.relation === "variant" ? 1.3 : d.relation === "anastomosis" ? 1.2 : 1.6);
+      // Interrupt any pulse still running from a previous selection, otherwise
+      // its queued transitions overwrite the new focus and the second click
+      // looks like it did nothing.
+      g.selectAll("circle.focus-ring").interrupt().remove();
+      link.interrupt().attr("stroke-width", (d) => d.relation === "variant" ? 1.3 : d.relation === "anastomosis" ? 1.2 : 1.6);
+      if (centerRafRef.current) { cancelAnimationFrame(centerRafRef.current); centerRafRef.current = null; }
       if (!target) return true;
       const reduced = prefersReducedMotion();
 
@@ -379,7 +399,7 @@ export default function ArterialGraph() {
           };
           pulse(ring, 3);
         }
-        pendingCenterRef.current = () => hit.datum();
+        centerOn(() => hit.datum());
         return true;
       }
 
@@ -395,18 +415,21 @@ export default function ArterialGraph() {
         };
         pulse(hit, 3);
       }
-      pendingCenterRef.current = () => {
+      centerOn(() => {
         const d = hit.datum();
         if (!d || typeof d.source !== "object" || typeof d.target !== "object") return null;
         return { x: (d.source.x + d.target.x) / 2, y: (d.source.y + d.target.y) / 2 };
-      };
+      });
       return true;
     };
   }, [dims, highlightRegions, showAnastomoses, showVariants, maxDepth]);
 
   useEffect(() => {
     buildGraph();
-    return () => { if (simRef.current) simRef.current.stop(); };
+    return () => {
+      if (simRef.current) simRef.current.stop();
+      if (centerRafRef.current) cancelAnimationFrame(centerRafRef.current);
+    };
   }, [buildGraph]);
 
   // Re-apply focus after any rebuild (depth/toggle/region changes all rebuild).
@@ -425,6 +448,17 @@ export default function ArterialGraph() {
     if (entry.kind === "relation") {
       if (entry.relation === "variant" && !showVariants) return false;
       if (entry.relation === "anastomosis" && !showAnastomoses) return false;
+    } else {
+      // Mirrors buildGraph's connected-only filter: a node with no drawn edge is
+      // removed from the graph, not just dimmed.
+      const incident = ARTERY_DATA.links.filter((l) =>
+        (l.source === entry.nodeId || l.target === entry.nodeId) &&
+        (NODE_LEVEL.get(l.source) ?? 0) <= maxDepth &&
+        (NODE_LEVEL.get(l.target) ?? 0) <= maxDepth);
+      const anyDrawn = incident.some((l) =>
+        (l.relation !== "variant" || showVariants) &&
+        (l.relation !== "anastomosis" || showAnastomoses));
+      if (entry.level !== 0 && !anyDrawn) return false;
     }
     return entryRegions(entry).some((r) => highlightRegions.has(r));
   };
@@ -436,14 +470,40 @@ export default function ArterialGraph() {
   // reports what it changed, rather than appearing to do nothing.
   const revealEntry = (entry) => {
     const changed = [];
+    const effDepth = Math.max(maxDepth, entry.level);
     if (entry.level > maxDepth) {
       setMaxDepth(entry.level);
       changed.push(`depth ${entry.level}`);
     }
+
+    let wantVariants = showVariants;
+    let wantAnastomoses = showAnastomoses;
+
     if (entry.kind === "relation") {
-      if (entry.relation === "variant" && !showVariants) { setShowVariants(true); changed.push("variants on"); }
-      if (entry.relation === "anastomosis" && !showAnastomoses) { setShowAnastomoses(true); changed.push("anastomoses on"); }
+      if (entry.relation === "variant") wantVariants = true;
+      if (entry.relation === "anastomosis") wantAnastomoses = true;
+    } else {
+      // A concept is not merely dimmed when its relations are hidden — buildGraph
+      // drops any node left with no visible edge, so the node is absent from the
+      // graph entirely. The arc of Riolan is the clearest case: it hangs off two
+      // variant edges and nothing else, so with Variants off there is nothing to
+      // focus and the click appears to do nothing.
+      const incident = ARTERY_DATA.links.filter((l) =>
+        (l.source === entry.nodeId || l.target === entry.nodeId) &&
+        (NODE_LEVEL.get(l.source) ?? 0) <= effDepth &&
+        (NODE_LEVEL.get(l.target) ?? 0) <= effDepth);
+      const anyDrawn = incident.some((l) =>
+        (l.relation !== "variant" || wantVariants) &&
+        (l.relation !== "anastomosis" || wantAnastomoses));
+      if (!anyDrawn && incident.length > 0) {
+        if (incident.some((l) => l.relation === "variant")) wantVariants = true;
+        if (incident.some((l) => l.relation === "anastomosis")) wantAnastomoses = true;
+      }
     }
+
+    if (wantVariants && !showVariants) { setShowVariants(true); changed.push("variants on"); }
+    if (wantAnastomoses && !showAnastomoses) { setShowAnastomoses(true); changed.push("anastomoses on"); }
+
     const regionsNeeded = entryRegions(entry);
     if (!regionsNeeded.some((r) => highlightRegions.has(r))) {
       const add = regionsNeeded[0];
