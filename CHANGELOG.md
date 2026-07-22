@@ -17,8 +17,13 @@ version of the ontology can be referenced permanently.
 - `scripts/next-veraid.mjs` (`npm run next-id`) — reports the next free identifier
   in each namespace and flags retired numbers.
 - `manifest.json` now records both identifier namespaces and the allocation policy.
+- **Viewer shows relation identifiers.** The relation detail panel displays the
+  edge's `VERAREL` identifier, and every row in a concept's Connections list shows
+  the identifier of the relation it represents.
 
 ### Changed
+- Viewer: concept and relation identifiers now render through a single shared
+  `IdChip` component, so the two namespaces are presented identically.
 - `validate.mjs` enforces the relation namespace: every edge has a `veraid`, it
   matches `VERAREL####`, it is unique, and the concept and relation namespaces
   cannot leak into each other.

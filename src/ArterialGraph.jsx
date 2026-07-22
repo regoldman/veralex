@@ -18,6 +18,25 @@ const ARTERY_DATA = { nodes, links: edges };
 const REGION_COLORS = regions.colors;
 const REGION_LABELS = regions.labels;
 
+const MONO = "'JetBrains Mono', monospace";
+
+// ═══════════════════════════════════════
+//  IDENTIFIER CHIP
+// ═══════════════════════════════════════
+// VeraLex has two citable namespaces — VERAID for concepts, VERAREL for
+// relations. Both are rendered through this one component so the concept and
+// relation panels cannot drift apart visually. `meta` carries the provenance
+// note; `children` is for anything namespace-specific (e.g. the FMA line).
+function IdChip({ id, meta, children }) {
+  return (
+    <div style={{ fontSize: 10, color: "#94a3b8", fontFamily: MONO, marginBottom: 8, padding: "3px 7px", background: "#1a1830", borderRadius: 4 }}>
+      <span style={{ color: "#f97316", fontWeight: 600 }}>{id}</span>
+      {meta && <span style={{ color: "#64748b" }}> ({meta})</span>}
+      {children}
+    </div>
+  );
+}
+
 // ═══════════════════════════════════════
 //  COMPONENT
 // ═══════════════════════════════════════
@@ -221,7 +240,7 @@ export default function ArterialGraph() {
       .attr("fill", (d) => d.relation === "variant" ? "#fbbf24" : "#6ee7b7")
       .attr("font-size", 9)
       .attr("font-weight", (d) => d.relation === "variant" ? 600 : 400)
-      .attr("font-family", "'JetBrains Mono', monospace")
+      .attr("font-family", MONO)
       .attr("text-anchor", "middle").attr("opacity", 0.85).attr("dy", 3);
 
     // Nodes
@@ -298,7 +317,7 @@ export default function ArterialGraph() {
         const otherId = l.source === nodeId ? l.target : l.source;
         const other = ARTERY_DATA.nodes.find((n) => n.id === otherId);
         const dir = l.source === nodeId ? "→" : "←";
-        return { name: other?.name, otherId: other?.id, dir, relation: l.relation, label: l.label, variantName: l.variantName, prevalenceRange: l.prevalenceRange, classifications: l.classifications, refs: l.refs, desc: l.desc };
+        return { name: other?.name, otherId: other?.id, veraid: l.veraid, dir, relation: l.relation, label: l.label, variantName: l.variantName, prevalenceRange: l.prevalenceRange, classifications: l.classifications, refs: l.refs, desc: l.desc };
       });
   };
 
@@ -331,7 +350,7 @@ export default function ArterialGraph() {
             <span style={{ fontSize: 10, color: "#94a3b8", whiteSpace: "nowrap" }}>Depth</span>
             <input type="range" min={0} max={6} value={maxDepth} onChange={(e) => setMaxDepth(Number(e.target.value))}
               style={{ width: 80, accentColor: "#f97316", cursor: "pointer" }} />
-            <span style={{ fontSize: 10, color: "#f97316", fontFamily: "'JetBrains Mono', monospace", minWidth: 12, textAlign: "center" }}>{maxDepth}</span>
+            <span style={{ fontSize: 10, color: "#f97316", fontFamily: MONO, minWidth: 12, textAlign: "center" }}>{maxDepth}</span>
           </div>
           <label style={{ display: "flex", alignItems: "center", gap: 5, fontSize: 11, color: "#6ee7b7", cursor: "pointer" }}>
             <input type="checkbox" checked={showAnastomoses} onChange={(e) => setShowAnastomoses(e.target.checked)} style={{ accentColor: "#6ee7b7" }} /> Anastomoses
@@ -397,7 +416,7 @@ export default function ArterialGraph() {
             </p>
             {Object.entries(REFERENCES).map(([key, ref]) => (
               <div key={key} style={{ marginBottom: 10, padding: "8px 10px", background: "#1a1830", borderRadius: 6, fontSize: 10, lineHeight: 1.5 }}>
-                <div style={{ color: "#fbbf24", fontWeight: 600, fontFamily: "'JetBrains Mono', monospace", marginBottom: 3 }}>[{key}]</div>
+                <div style={{ color: "#fbbf24", fontWeight: 600, fontFamily: MONO, marginBottom: 3 }}>[{key}]</div>
                 <div style={{ color: "#cbd5e1" }}>{ref.full}</div>
                 {(ref.doi || ref.url || ref.isbn) && <div style={{ marginTop: 2 }}><a href={ref.doi ? `https://doi.org/${ref.doi}` : ref.url ? ref.url : `https://search.worldcat.org/isbn/${ref.isbn}`} target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", fontSize: 10, textDecoration: "underline", textDecorationColor: "#334155" }}>{ref.doi ? `DOI: ${ref.doi}` : ref.isbn ? `ISBN: ${ref.isbn}` : "Source ↗"}</a></div>}
               </div>
@@ -418,10 +437,10 @@ export default function ArterialGraph() {
               <button onClick={() => setSelected(null)} style={{ background: "none", border: "none", color: "#64748b", fontSize: 18, cursor: "pointer", lineHeight: 1 }}>×</button>
             </div>
 
-            <div style={{ fontSize: 10, color: "#94a3b8", fontFamily: "'JetBrains Mono', monospace", marginBottom: 8, padding: "3px 7px", background: "#1a1830", borderRadius: 4 }}>
-              <span style={{ color: "#f97316", fontWeight: 600 }}>{VERAID_MAP[selected.id] || selected.id}</span>
-              {selected.id.startsWith("RID") && <span style={{ color: "#64748b" }}> ({selected.id} · RadLex)</span>}
-              {!selected.id.startsWith("RID") && <span style={{ color: "#64748b" }}> (VeraLex extended)</span>}
+            <IdChip
+              id={VERAID_MAP[selected.id] || selected.id}
+              meta={selected.id.startsWith("RID") ? `${selected.id} · RadLex` : "VeraLex extended"}
+            >
               {selected.fmaName && (
                 <div style={{ marginTop: 3, color: "#7dd3fc" }}>
                   {selected.fmaid ? (
@@ -434,7 +453,7 @@ export default function ArterialGraph() {
                   <span style={{ color: "#64748b" }}> · {selected.fmaName}</span>
                 </div>
               )}
-            </div>
+            </IdChip>
 
             <p style={{ fontSize: 12, color: "#cbd5e1", lineHeight: 1.5, margin: "0 0 10px" }}>{selected.desc}</p>
 
@@ -491,8 +510,11 @@ export default function ArterialGraph() {
                   <div key={i} style={{ padding: "5px 8px", borderRadius: 4, background: "#1a1830", borderLeft: `3px solid ${accent}`, fontSize: 11 }}>
                     <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
                       <span style={{ color: "#e2e8f0", flex: 1, fontWeight: isEnriched ? 600 : 500 }}>{c.name}</span>
-                      <span style={{ fontSize: 9, color: "#64748b", fontFamily: "'JetBrains Mono', monospace" }}>{VERAID_MAP[c.otherId] || ""}</span>
+                      <span style={{ fontSize: 9, color: "#64748b", fontFamily: MONO }}>{VERAID_MAP[c.otherId] || ""}</span>
                     </div>
+                    {c.veraid && (
+                      <div style={{ fontSize: 9, color: "#94a3b8", fontFamily: MONO, marginTop: 1 }}>{c.veraid}</div>
+                    )}
                     {c.prevalenceRange && (
                       <div style={{ fontSize: 10, color: "#fde68a", marginTop: 2 }}>
                         Prevalence: <span style={{ color: "#fbbf24", fontWeight: 700 }}>{c.prevalenceRange}</span>
@@ -565,8 +587,13 @@ export default function ArterialGraph() {
                 <button onClick={() => setSelectedEdge(null)} style={{ background: "none", border: "none", color: "#64748b", fontSize: 18, cursor: "pointer", lineHeight: 1 }}>×</button>
               </div>
 
+              <IdChip
+                id={selectedEdge.veraid || "—"}
+                meta={`${selectedEdge.relation} · VeraLex relation`}
+              />
+
               {selectedEdge.prevalenceRange && (
-                <div style={{ display: "inline-block", padding: "4px 10px", borderRadius: 6, background: "#fbbf2418", marginBottom: 10, fontSize: 18, fontWeight: 700, color: "#fbbf24", fontFamily: "'JetBrains Mono', monospace" }}>
+                <div style={{ display: "inline-block", padding: "4px 10px", borderRadius: 6, background: "#fbbf2418", marginBottom: 10, fontSize: 18, fontWeight: 700, color: "#fbbf24", fontFamily: MONO }}>
                   {selectedEdge.prevalenceRange}
                 </div>
               )}
@@ -609,7 +636,7 @@ export default function ArterialGraph() {
                     const quote = selectedEdge.sourceQuotes?.find((q) => q.ref === refKey);
                     return (
                       <div key={j} style={{ marginBottom: 8, padding: "6px 10px", background: "#1a1830", borderRadius: 6, fontSize: 10, lineHeight: 1.5 }}>
-                        <div style={{ color: accentColor, fontWeight: 600, fontFamily: "'JetBrains Mono', monospace", marginBottom: 2 }}>[{refKey}]</div>
+                        <div style={{ color: accentColor, fontWeight: 600, fontFamily: MONO, marginBottom: 2 }}>[{refKey}]</div>
                         <div style={{ color: "#cbd5e1" }}>{ref.full}</div>
                         {(ref.doi || ref.url || ref.isbn) && <div style={{ marginTop: 2 }}><a href={ref.doi ? `https://doi.org/${ref.doi}` : ref.url ? ref.url : `https://search.worldcat.org/isbn/${ref.isbn}`} target="_blank" rel="noopener noreferrer" style={{ color: "#64748b", fontSize: 10, textDecoration: "underline", textDecorationColor: "#334155" }}>{ref.doi ? `DOI: ${ref.doi}` : ref.isbn ? `ISBN: ${ref.isbn}` : "Source ↗"}</a></div>}
                         {quote && (
