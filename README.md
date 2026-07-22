@@ -45,6 +45,20 @@ Three relation types are modeled:
   the SMA), with prevalence ranges, classification schemes, and citations
 - `anastomosis` — named collateral pathways (e.g. arc of Riolan, corona mortis)
 
+## Searching the graph
+
+The viewer has a search box (`⌘K` / `Ctrl-K`) covering both namespaces at once:
+concept names, descriptions, VERAIDs, RadLex RIDs and FMA cross-references;
+relation VERARELs, labels, prevalence ranges, classification schemes (Michel,
+Hiatt, Uflacker), and the names of both endpoints. Common initialisms such as
+`SMA`, `CHA`, and `IMA` are derived from the vessel names, so they resolve even
+though the names are written out in full.
+
+Search always spans the **whole** ontology, not just what is currently drawn.
+When a result is hidden by the depth slider, the region filter, or the
+variant/anastomosis toggles, it is flagged in the result list and selecting it
+relaxes exactly the controls in the way, reporting what it changed.
+
 Variant edges attach to the *existing* target node, so toggling variants on adds
 an alternative parent without duplicating the downstream sub-tree.
 
@@ -97,10 +111,12 @@ ontology/                 canonical, citable ontology data (CC BY 4.0)
 scripts/
   generate-extensions.mjs generate EXTENSIONS.md + CSVs from the data
   validate.mjs            check ontology invariants (run before committing)
+  test-search.mjs         search ranking regression tests
   next-veraid.mjs         report the next free VERAID / VERAREL
   bump-version.mjs        bump the version across manifest/citation/package
 src/
   ArterialGraph.jsx       the interactive viewer (imports from /ontology)
+  search.js               search index + ranking over concepts and relations
   main.jsx                app entry point
 CONTRIBUTING.md           how to extend and version VeraLex
 CHANGELOG.md              per-version history
@@ -115,6 +131,7 @@ Requires Node 18+.
 npm install
 npm run dev                 # start the dev server
 npm run validate            # check ontology invariants
+npm run test:search         # search ranking regression tests
 npm run generate:extensions # rebuild EXTENSIONS.md + CSVs from the data
 npm run next-id             # next free VERAID / VERAREL identifier
 npm run build               # production build into dist/

@@ -17,6 +17,15 @@ version of the ontology can be referenced permanently.
 - `scripts/next-veraid.mjs` (`npm run next-id`) — reports the next free identifier
   in each namespace and flags retired numbers.
 - `manifest.json` now records both identifier namespaces and the allocation policy.
+- **Search.** The viewer has a search box (`⌘K` / `Ctrl-K`) over both concepts
+  and relations, matching names, descriptions, identifiers (VERAID, VERAREL,
+  RadLex RID, FMA), relation labels, prevalence ranges, classification schemes,
+  endpoint names, and derived initialisms such as `SMA`. Results are grouped by
+  namespace and keyboard-navigable. Search covers the whole ontology: a result
+  hidden by the depth, region, or relation-type filters is flagged as such, and
+  selecting it relaxes the responsible control and reports what it changed.
+- `scripts/test-search.mjs` (`npm run test:search`) — ranking regression tests,
+  wired into CI ahead of the build.
 - **Viewer shows relation identifiers.** The relation detail panel displays the
   edge's `VERAREL` identifier, and every row in a concept's Connections list shows
   the identifier of the relation it represents.

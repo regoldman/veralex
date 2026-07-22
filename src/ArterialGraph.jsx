@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import * as d3 from "d3";
 
 // Data imports — the ontology lives in /ontology as standalone, citable JSON.
@@ -10,6 +10,7 @@ import nodes from "../ontology/nodes.json";
 import edges from "../ontology/edges.json";
 import regions from "../ontology/regions.json";
 import manifest from "../ontology/manifest.json";
+import { buildIndex, search } from "./search.js";
 
 const REFERENCES = references;
 const VERAID_MAP = veraidMap;
@@ -19,6 +20,19 @@ const REGION_COLORS = regions.colors;
 const REGION_LABELS = regions.labels;
 
 const MONO = "'JetBrains Mono', monospace";
+
+// Built once — the ontology is static for the lifetime of the page.
+const SEARCH_INDEX = buildIndex({
+  nodes,
+  edges,
+  veraidMap: VERAID_MAP,
+  regionLabels: REGION_LABELS,
+});
+
+const prefersReducedMotion = () =>
+  typeof window !== "undefined" &&
+  window.matchMedia &&
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // ═══════════════════════════════════════
 //  IDENTIFIER CHIP
@@ -52,6 +66,25 @@ export default function ArterialGraph() {
   const [showRefsPanel, setShowRefsPanel] = useState(false);
   const [maxDepth, setMaxDepth] = useState(6);
   const simRef = useRef(null);
+
+  // ── Search ──────────────────────────────────────────────────────────────
+  // `focusTarget` is deliberately NOT a buildGraph dependency. buildGraph wipes
+  // the SVG and restarts the force simulation; driving it from search would
+  // re-lay-out the whole graph on every keystroke. Focus styling is applied
+  // through a ref into the existing d3 selections instead.
+  const [query, setQuery] = useState("");
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [activeIdx, setActiveIdx] = useState(0);
+  const [focusTarget, setFocusTarget] = useState(null);
+  const [revealNote, setRevealNote] = useState("");
+  const searchInputRef = useRef(null);
+  const applyFocusRef = useRef(null);
+  const pendingCenterRef = useRef(null);
+
+  const results = useMemo(
+    () => (query.trim().length >= 2 ? search(SEARCH_INDEX, query, 12) : []),
+    [query]
+  );
 
   useEffect(() => {
     const ro = new ResizeObserver((entries) => {
@@ -91,7 +124,8 @@ export default function ArterialGraph() {
     svg.append("rect").attr("width", w).attr("height", h).attr("fill", "url(#bgGrad)");
 
     const g = svg.append("g");
-    svg.call(d3.zoom().scaleExtent([0.2, 5]).on("zoom", (event) => g.attr("transform", event.transform)));
+    const zoom = d3.zoom().scaleExtent([0.2, 5]).on("zoom", (event) => g.attr("transform", event.transform));
+    svg.call(zoom);
 
     const maxLevel = d3.max(nodes, (d) => d.level) || 6;
     const sim = d3.forceSimulation(nodes)
@@ -289,6 +323,19 @@ export default function ArterialGraph() {
       });
 
       nodeG.attr("transform", (d) => `translate(${d.x},${d.y})`);
+
+      // Centering waits for the layout to settle — immediately after a rebuild
+      // the nodes have no meaningful positions to pan to.
+      const pending = pendingCenterRef.current;
+      if (pending && sim.alpha() < 0.06) {
+        pendingCenterRef.current = null;
+        const pt = pending();
+        if (pt && Number.isFinite(pt.x) && Number.isFinite(pt.y)) {
+          const k = 1.4;
+          const t = d3.zoomIdentity.translate(w / 2 - pt.x * k, h / 2 - pt.y * k).scale(k);
+          svg.transition().duration(prefersReducedMotion() ? 0 : 650).call(zoom.transform, t);
+        }
+      }
     });
 
     // Always apply highlighting — when no regions are selected, everything is dimmed.
@@ -301,12 +348,160 @@ export default function ArterialGraph() {
       linkLabelBg.attr("opacity", (d) => anySelected && isLinkRelevant(d) ? 0.85 : anySelected ? 0.06 : 0.12);
       linkHit.style("pointer-events", (d) => anySelected ? (isLinkRelevant(d) ? "auto" : "none") : "auto");
     }
+
+    // ── Focus a search result ──────────────────────────────────────────────
+    // Mutates attributes on the selections built above; never rebuilds. Returns
+    // false when the target isn't in the current graph, so the caller can tell
+    // the difference between "focused" and "still filtered out".
+    applyFocusRef.current = (target) => {
+      g.selectAll("circle.focus-ring").remove();
+      link.attr("stroke-width", (d) => d.relation === "variant" ? 1.3 : d.relation === "anastomosis" ? 1.2 : 1.6);
+      if (!target) return true;
+      const reduced = prefersReducedMotion();
+
+      if (target.kind === "concept") {
+        const hit = nodeG.filter((d) => d.id === target.nodeId);
+        if (hit.empty()) return false;
+        hit.raise().attr("opacity", 1);
+        const ring = hit.append("circle")
+          .attr("class", "focus-ring")
+          .attr("r", (d) => getR(d) + 6)
+          .attr("fill", "none")
+          .attr("stroke", "#f97316")
+          .attr("stroke-width", 2)
+          .attr("opacity", 0.95);
+        if (!reduced) {
+          const pulse = (sel, n) => {
+            if (n === 0) return;
+            sel.transition().duration(520).attr("r", (d) => getR(d) + 16).attr("opacity", 0.15)
+               .transition().duration(0).attr("r", (d) => getR(d) + 6).attr("opacity", 0.95)
+               .on("end", function () { pulse(d3.select(this), n - 1); });
+          };
+          pulse(ring, 3);
+        }
+        pendingCenterRef.current = () => hit.datum();
+        return true;
+      }
+
+      const hit = link.filter((d) => d.veraid === target.veraid);
+      if (hit.empty()) return false;
+      hit.raise().attr("opacity", 1).attr("stroke-width", 4);
+      if (!reduced) {
+        const pulse = (sel, n) => {
+          if (n === 0) return;
+          sel.transition().duration(480).attr("stroke-width", 1.5)
+             .transition().duration(480).attr("stroke-width", 4)
+             .on("end", function () { pulse(d3.select(this), n - 1); });
+        };
+        pulse(hit, 3);
+      }
+      pendingCenterRef.current = () => {
+        const d = hit.datum();
+        if (!d || typeof d.source !== "object" || typeof d.target !== "object") return null;
+        return { x: (d.source.x + d.target.x) / 2, y: (d.source.y + d.target.y) / 2 };
+      };
+      return true;
+    };
   }, [dims, highlightRegions, showAnastomoses, showVariants, maxDepth]);
 
   useEffect(() => {
     buildGraph();
     return () => { if (simRef.current) simRef.current.stop(); };
   }, [buildGraph]);
+
+  // Re-apply focus after any rebuild (depth/toggle/region changes all rebuild).
+  useEffect(() => {
+    if (applyFocusRef.current) applyFocusRef.current(focusTarget);
+  }, [buildGraph, focusTarget]);
+
+  // ── Is this result currently on screen? ─────────────────────────────────
+  const entryRegions = (entry) =>
+    entry.kind === "concept"
+      ? [entry.region, ...(entry.node.alsoRegions || [])]
+      : entry.regions;
+
+  const isEntryVisible = (entry) => {
+    if (entry.level > maxDepth) return false;
+    if (entry.kind === "relation") {
+      if (entry.relation === "variant" && !showVariants) return false;
+      if (entry.relation === "anastomosis" && !showAnastomoses) return false;
+    }
+    return entryRegions(entry).some((r) => highlightRegions.has(r));
+  };
+
+  // ── Reveal whatever is hiding it ────────────────────────────────────────
+  // Search spans the whole ontology, so a result can be filtered out three
+  // ways: below the depth cut, behind a relation toggle, or outside the region
+  // highlight. Selecting a result relaxes exactly the controls in the way and
+  // reports what it changed, rather than appearing to do nothing.
+  const revealEntry = (entry) => {
+    const changed = [];
+    if (entry.level > maxDepth) {
+      setMaxDepth(entry.level);
+      changed.push(`depth ${entry.level}`);
+    }
+    if (entry.kind === "relation") {
+      if (entry.relation === "variant" && !showVariants) { setShowVariants(true); changed.push("variants on"); }
+      if (entry.relation === "anastomosis" && !showAnastomoses) { setShowAnastomoses(true); changed.push("anastomoses on"); }
+    }
+    const regionsNeeded = entryRegions(entry);
+    if (!regionsNeeded.some((r) => highlightRegions.has(r))) {
+      const add = regionsNeeded[0];
+      if (add) {
+        setHighlightRegions((prev) => new Set([...prev, add]));
+        changed.push(REGION_LABELS[add] || add);
+      }
+    }
+    return changed;
+  };
+
+  const selectEntry = (entry) => {
+    if (!entry) return;
+    const changed = revealEntry(entry);
+    setRevealNote(changed.length ? `Revealed — ${changed.join(" · ")}` : "");
+    setShowRefsPanel(false);
+    if (entry.kind === "concept") {
+      setSelectedEdge(null);
+      setSelected(entry.node);
+      setFocusTarget({ kind: "concept", nodeId: entry.nodeId });
+    } else {
+      setSelected(null);
+      setSelectedEdge(entry.edge);
+      setFocusTarget({ kind: "relation", veraid: entry.id });
+    }
+    setSearchOpen(false);
+    searchInputRef.current?.blur();
+  };
+
+  useEffect(() => {
+    if (!revealNote) return;
+    const t = setTimeout(() => setRevealNote(""), 4000);
+    return () => clearTimeout(t);
+  }, [revealNote]);
+
+  // Cmd/Ctrl-K focuses search; Escape closes it.
+  useEffect(() => {
+    const onKey = (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+        searchInputRef.current?.select();
+        setSearchOpen(true);
+      } else if (e.key === "Escape") {
+        setSearchOpen(false);
+        searchInputRef.current?.blur();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const onSearchKeyDown = (e) => {
+    if (!searchOpen || results.length === 0) return;
+    if (e.key === "ArrowDown") { e.preventDefault(); setActiveIdx((i) => (i + 1) % results.length); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setActiveIdx((i) => (i - 1 + results.length) % results.length); }
+    else if (e.key === "Enter") { e.preventDefault(); selectEntry(results[activeIdx]); }
+  };
 
   const getConnections = (nodeId) => {
     return ARTERY_DATA.links
@@ -345,6 +540,83 @@ export default function ArterialGraph() {
           </p>
         </div>
         <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
+          {/* Search */}
+          <div style={{ position: "relative" }}>
+            <input
+              ref={searchInputRef}
+              value={query}
+              placeholder="Search  ⌘K"
+              onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); setSearchOpen(true); }}
+              onFocus={() => setSearchOpen(true)}
+              onBlur={() => setSearchOpen(false)}
+              onKeyDown={onSearchKeyDown}
+              role="combobox"
+              aria-expanded={searchOpen && results.length > 0}
+              aria-label="Search concepts and relations"
+              style={{ width: 190, padding: "4px 8px", borderRadius: 4, border: `1px solid ${searchOpen ? "#f97316" : "#334155"}`, background: "#16142a", color: "#e2e8f0", fontSize: 11, outline: "none", fontFamily: "inherit" }}
+            />
+            {query && (
+              <button
+                onClick={() => { setQuery(""); setSearchOpen(false); setFocusTarget(null); }}
+                aria-label="Clear search"
+                style={{ position: "absolute", right: 4, top: 3, background: "none", border: "none", color: "#64748b", fontSize: 14, cursor: "pointer", lineHeight: 1 }}
+              >×</button>
+            )}
+
+            {searchOpen && query.trim().length >= 2 && (
+              <div style={{ position: "absolute", top: 30, left: 0, width: 330, maxHeight: 380, overflowY: "auto", background: "#13111f", border: "1px solid #2d2b42", borderRadius: 6, boxShadow: "0 12px 32px rgba(0,0,0,0.55)", zIndex: 50, padding: 4 }}>
+                {results.length === 0 && (
+                  <div style={{ padding: "10px 8px", fontSize: 11, color: "#64748b" }}>
+                    No concept or relation matches “{query}”.
+                  </div>
+                )}
+                {["concept", "relation"].map((kind) => {
+                  const group = results.filter((r) => r.kind === kind);
+                  if (group.length === 0) return null;
+                  return (
+                    <div key={kind} style={{ marginBottom: 2 }}>
+                      <div style={{ padding: "4px 8px 2px", fontSize: 9, fontWeight: 700, color: "#475569", textTransform: "uppercase", letterSpacing: "0.06em" }}>
+                        {kind === "concept" ? "Concepts" : "Relations"} · {group.length}
+                      </div>
+                      {group.map((entry) => {
+                        const idx = results.indexOf(entry);
+                        const isActive = idx === activeIdx;
+                        const visible = isEntryVisible(entry);
+                        const accent = entry.kind === "concept"
+                          ? (REGION_COLORS[entry.region] || "#64748b")
+                          : entry.relation === "variant" ? "#fbbf24" : entry.relation === "anastomosis" ? "#6ee7b7" : "#64748b";
+                        return (
+                          <div
+                            key={entry.key}
+                            onMouseEnter={() => setActiveIdx(idx)}
+                            onMouseDown={(e) => { e.preventDefault(); selectEntry(entry); }}
+                            style={{ padding: "5px 8px", borderRadius: 4, cursor: "pointer", background: isActive ? "#1e1b3a" : "transparent", borderLeft: `3px solid ${accent}` }}
+                          >
+                            <div style={{ display: "flex", alignItems: "baseline", gap: 6 }}>
+                              <span style={{ flex: 1, fontSize: 11, color: "#e2e8f0", fontWeight: 500 }}>{entry.label}</span>
+                              <span style={{ fontSize: 9, color: "#94a3b8", fontFamily: MONO }}>{entry.id}</span>
+                            </div>
+                            <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 1 }}>
+                              <span style={{ flex: 1, fontSize: 9, color: "#64748b" }}>{entry.sublabel}</span>
+                              {!visible && (
+                                <span style={{ fontSize: 8, color: "#f97316", border: "1px solid #f9731655", borderRadius: 3, padding: "0 4px", whiteSpace: "nowrap" }}>
+                                  hidden — will reveal
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  );
+                })}
+                <div style={{ padding: "5px 8px 3px", fontSize: 9, color: "#475569", borderTop: "1px solid #1e1b3a", marginTop: 2 }}>
+                  ↑↓ to move · ↵ to open · esc to close
+                </div>
+              </div>
+            )}
+          </div>
+
           {/* Depth slider */}
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
             <span style={{ fontSize: 10, color: "#94a3b8", whiteSpace: "nowrap" }}>Depth</span>
@@ -398,8 +670,13 @@ export default function ArterialGraph() {
 
       {/* Main area */}
       <div style={{ display: "flex", flex: 1, overflow: "hidden" }}>
-        <div ref={containerRef} style={{ flex: 1, overflow: "hidden", minWidth: 0 }}>
+        <div ref={containerRef} style={{ flex: 1, overflow: "hidden", minWidth: 0, position: "relative" }}>
           <svg ref={svgRef} width={dims.w} height={dims.h} />
+          {revealNote && (
+            <div style={{ position: "absolute", left: 14, bottom: 14, padding: "5px 10px", background: "#1a1830", border: "1px solid #f9731644", borderRadius: 5, fontSize: 10, color: "#fbbf24", pointerEvents: "none" }}>
+              {revealNote}
+            </div>
+          )}
         </div>
 
         {/* References Panel */}
