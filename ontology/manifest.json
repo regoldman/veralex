@@ -9,5 +9,16 @@
     "data": "CC-BY-4.0"
   },
   "radlex": "Independent extension of RadLex; not affiliated with or endorsed by RSNA.",
+  "identifiers": {
+    "concepts": {
+      "pattern": "VERAID####",
+      "location": "ontology/veraid-map.json (internal node id -> VERAID)"
+    },
+    "relations": {
+      "pattern": "VERAREL####",
+      "location": "ontology/edges.json (inline \"veraid\" property on each edge)"
+    },
+    "policy": "Two namespaces, both permanent. Identifiers are allocated from the high-water mark and are never reused; retired identifiers stay retired. VERAREL is deliberately not a superstring of VERAID so a pattern matching one cannot partially match the other."
+  },
   "versioningPolicy": "MAJOR.MINOR (vMM.mm). MINOR = additive changes (new concepts, edges, references, description edits). MAJOR = breaking changes to existing VERAIDs or to the hierarchy's meaning. VERAIDs are permanent and are never reused; deprecated concepts are flagged, not deleted."
 }

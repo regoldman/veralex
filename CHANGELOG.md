@@ -9,19 +9,39 @@ version of the ontology can be referenced permanently.
 
 ## [Unreleased]
 
-- _Add entries here as you change the ontology, then bump the version on release._
+### Added
+- **Citable identifiers for relations.** Every edge in `edges.json` now carries an
+  inline `veraid` in a dedicated namespace, `VERAREL0001`–`VERAREL0182`. Relations
+  are now individually citable, and each extension relation is listed by identifier
+  in `EXTENSIONS.md` and `extensions-relations.csv`.
+- `scripts/next-veraid.mjs` (`npm run next-id`) — reports the next free identifier
+  in each namespace and flags retired numbers.
+- `manifest.json` now records both identifier namespaces and the allocation policy.
+
+### Changed
+- `validate.mjs` enforces the relation namespace: every edge has a `veraid`, it
+  matches `VERAREL####`, it is unique, and the concept and relation namespaces
+  cannot leak into each other.
+
+### Fixed
+- Corrected the entity and relation counts in `README.md` and in the v00.01 entry
+  below. The published figures (137 concepts / 185 relations / `VERAID0143`)
+  described the ontology *before* the FMA cross-referencing pass, which removed
+  three nodes, merged two bilateral pairs, and renumbered VERAIDs contiguously.
+  The data as released has always been 134 concepts and 182 relations.
 
 ## [v00.01] — 2026-07-16
 
 Initial public release. Abdomen & pelvis.
 
 ### Added
-- 137 arterial concepts (65 carrying RadLex identifiers, 72 VeraLex extensions)
+- 134 arterial concepts (65 carrying RadLex identifiers, 69 VeraLex extensions)
   across the celiac, mesenteric, renal, adrenal, gonadal, and iliac/pelvic
   territories, down to hepatic Couinaud-segmental and renal-segmental level.
-- 185 relations: `branch_of` hierarchy, `variant` origins with literature-derived
-  prevalence, and named `anastomosis` collateral pathways.
-- Stable VERAIDs (`VERAID0001`–`VERAID0143`) for every concept.
+- 182 relations: `branch_of` hierarchy (133), `variant` origins with
+  literature-derived prevalence (39), and named `anastomosis` collateral
+  pathways (10).
+- Stable VERAIDs (`VERAID0001`–`VERAID0134`) for every concept.
 - Full referencing: every concept and relation cites at least one source — primary
   studies where available, otherwise a general atlas reference (Uflacker's Atlas of
   Vascular Anatomy 3rd ed.; Netter's Atlas of Human Anatomy 2nd ed. for major vessels).

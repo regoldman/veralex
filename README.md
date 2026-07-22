@@ -18,16 +18,25 @@ prevalence data drawn from the peer-reviewed literature.
 
 ## What's in the graph
 
-The current release covers the **abdomen and pelvis**: 137 arterial
-entities and 185 relations spanning the celiac, mesenteric, renal, adrenal,
+The current release covers the **abdomen and pelvis**: 134 arterial
+entities and 182 relations spanning the celiac, mesenteric, renal, adrenal,
 gonadal, and iliac/pelvic territories, down to hepatic Couinaud segmental and
 renal segmental level. Additional body regions are planned for future releases.
 The version is recorded in [`ontology/manifest.json`](./ontology/manifest.json)
 and on the [releases](https://github.com/regoldman/veralex/releases) page.
 
-Each concept carries a stable **VERAID** (`VERAID0001`–`VERAID0143`). Where a
-RadLex concept exists, its `RIDxxxxx` identifier is retained for
-interoperability; concepts VeraLex adds have descriptive internal IDs.
+Both concepts and relations carry stable, citable identifiers in two separate,
+permanent namespaces:
+
+- **`VERAID####`** — concepts (`VERAID0001`–`VERAID0134`), mapped in
+  [`ontology/veraid-map.json`](./ontology/veraid-map.json). Where a RadLex concept
+  exists its `RIDxxxxx` identifier is retained for interoperability; concepts
+  VeraLex adds have descriptive internal IDs.
+- **`VERAREL####`** — relations (`VERAREL0001`–`VERAREL0182`), stored inline on
+  each edge in [`ontology/edges.json`](./ontology/edges.json).
+
+Identifiers are never reused. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the
+allocation policy.
 
 Three relation types are modeled:
 
@@ -44,10 +53,10 @@ an alternative parent without duplicating the downstream sub-tree.
 RadLex provides arterial concepts to roughly the named-branch level and does not
 model variant origins or anastomoses. VeraLex adds:
 
-- **72 concepts** with no RadLex identifier — finer-grained sub-anatomy
+- **69 concepts** with no RadLex identifier — finer-grained sub-anatomy
   (hepatic Couinaud segments; renal segmental anatomy per Graves; splenic,
   pancreatic, GI, adrenal, and pelvic sub-branches).
-- **50 relations** RadLex does not encode — 39 variant origins and 11
+- **49 relations** RadLex does not encode — 39 variant origins and 10
   anastomoses, each with literature-derived prevalence and sources.
 
 The complete, itemized list is in [`ontology/EXTENSIONS.md`](./ontology/EXTENSIONS.md),
@@ -78,16 +87,17 @@ version and tag a release so a specific version stays citable over time.
 ```
 ontology/                 canonical, citable ontology data (CC BY 4.0)
   nodes.json              arterial concepts
-  edges.json              relations (branch_of / variant / anastomosis)
+  edges.json              relations (branch_of / variant / anastomosis) + VERAREL ids
   references.json         literature sources (short + full + doi/isbn)
   veraid-map.json         internal id → VERAID (and RadLex RID where present)
   regions.json            region colors + labels for the viewer
-  manifest.json           version, coverage, licenses (version source of truth)
+  manifest.json           version, coverage, licenses, id namespaces (source of truth)
   EXTENSIONS.md           generated: additions beyond RadLex
   extensions-*.csv        generated: machine-readable extension tables
 scripts/
   generate-extensions.mjs generate EXTENSIONS.md + CSVs from the data
   validate.mjs            check ontology invariants (run before committing)
+  next-veraid.mjs         report the next free VERAID / VERAREL
   bump-version.mjs        bump the version across manifest/citation/package
 src/
   ArterialGraph.jsx       the interactive viewer (imports from /ontology)
@@ -106,6 +116,7 @@ npm install
 npm run dev                 # start the dev server
 npm run validate            # check ontology invariants
 npm run generate:extensions # rebuild EXTENSIONS.md + CSVs from the data
+npm run next-id             # next free VERAID / VERAREL identifier
 npm run build               # production build into dist/
 npm run preview             # preview the production build
 ```

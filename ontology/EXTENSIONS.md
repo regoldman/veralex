@@ -109,58 +109,58 @@ Model of Anatomy cross-reference where the concept is canonical.
 Variant origins and anastomoses (collateral pathways). RadLex encodes neither
 variant arterial origins nor named anastomoses, so all rows below are additions.
 
-| Relation | From | To | Variant / collateral | Prevalence | Sources |
-| --- | --- | --- | --- | --- | --- |
-| anastomosis | Ant. sup. pancreaticoduodenal | Ant. inf. pancreaticoduodenal | Ant. pancreaticoduodenal arcade | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | L. middle rectal a. | L. inferior rectal a. | L. middle–inferior rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | L. tubal branch | L. ovarian a. | L. utero-ovarian anastomosis | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | Left gastric a. | Right gastric a. | R.-L. gastric | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | Post. sup. pancreaticoduodenal | Post. inf. pancreaticoduodenal | Post. pancreaticoduodenal arcade | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | R. middle rectal a. | R. inferior rectal a. | R. middle–inferior rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | R. tubal branch | R. ovarian a. | R. utero-ovarian anastomosis | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | Right gastroepiploic a. | Left gastroepiploic a. | R.-L. gastroepiploic | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | Superior rectal a. | R. middle rectal a. | R. superior–middle rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| anastomosis | Superior rectal a. | L. middle rectal a. | L. superior–middle rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
-| variant | Abdominal aorta | Right hepatic a. | — | 0.2–1.3% | [Imam et al. 2022](https://doi.org/10.5603/FM.a2021.0024) |
-| variant | Abdominal aorta | Left gastric a. | — | 3.5–3.9% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
-| variant | Abdominal aorta | Common hepatic a. | — | 2.4–3.5% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
-| variant | Abdominal aorta | Splenic a. | — | 2–8% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5); [Pandey et al. 2004](https://doi.org/10.1002/ca.10220) |
-| variant | Abdominal aorta | Right renal a. | — | 18–21% | [Triantafyllou et al. 2025a](https://doi.org/10.1002/ca.24255); [Gulas et al. 2018](https://doi.org/10.5114/aoms.2015.55203) |
-| variant | Abdominal aorta | Left renal a. | — | 18–21% | [Triantafyllou et al. 2025a](https://doi.org/10.1002/ca.24255); [Gulas et al. 2018](https://doi.org/10.5114/aoms.2015.55203) |
-| variant | Celiac trunk | Superior mesenteric a. | — | 0.3–0.5% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
-| variant | Celiac trunk | Right inferior phrenic a. | — | 29–36% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679); [Aslaner et al. 2017](https://doi.org/10.3348/kjr.2017.18.2.336) |
-| variant | Celiac trunk | Left inferior phrenic a. | — | 39–46% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679); [Aslaner et al. 2017](https://doi.org/10.3348/kjr.2017.18.2.336) |
-| variant | Common hepatic a. | Splenic a. | — | <1% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5) |
-| variant | Gastroduodenal a. | Right hepatic a. | — | 0.4–1.2% | [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Imam et al. 2022](https://doi.org/10.5603/FM.a2021.0024) |
-| variant | L. inferior epigastric a. | L. obturator a. | — | 17–25% | [Sanna et al. 2018](https://doi.org/10.1016/j.injury.2017.12.007); [Noussios et al. 2020](https://doi.org/10.14740/jocmr4062) |
-| variant | L. inferior gluteal a. | L. uterine a. | — | 3–5% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
-| variant | L. posterior division | L. apical segmental a. | — | ~17% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280) |
-| variant | L. posterior division | L. upper (ant. superior) segmental a. | — | ~10% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280) |
-| variant | L. umbilical a. (patent part) | L. uterine a. | — | 12–14% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
-| variant | Left colic a. | Arc of Riolan | — | ~10% | [Standring 2020](https://shop.elsevier.com/books/grays-anatomy/standring/978-0-7020-7705-0) |
-| variant | Left gastric a. | Left hepatic a. | — | 8–18% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Gebresilassie et al. 2025](https://doi.org/10.1007/s00261-025-05208-z) |
-| variant | Left gastric a. | Common hepatic a. | — | <1% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7) |
-| variant | Left gastric a. | Right inferior phrenic a. | — | 1–2% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679) |
-| variant | Left renal a. | Left inferior phrenic a. | — | 0.8–1.5% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679) |
-| variant | Left renal a. | L. lower segmental a. | — | ~17% | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315) |
-| variant | Left renal a. | L. testicular a. | — | 3.7–5% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
-| variant | Left renal a. | L. ovarian a. | — | 5–6.3% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
-| variant | Middle colic a. | Arc of Riolan | — | ~10% | [Standring 2020](https://shop.elsevier.com/books/grays-anatomy/standring/978-0-7020-7705-0) |
-| variant | Proper hepatic a. | Middle hepatic a. (= Segment IV a.) | — | 1–9% | [Triantafyllou et al. 2025b](https://doi.org/10.1007/s00276-025-03758-x) |
-| variant | R. anterior division | R. lower segmental a. | — | variable | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315); [Urban et al. 2001](https://doi.org/10.1148/radiographics.21.2.g01mr1937) |
-| variant | R. inferior epigastric a. | R. obturator a. | — | 17–25% | [Sanna et al. 2018](https://doi.org/10.1016/j.injury.2017.12.007); [Noussios et al. 2020](https://doi.org/10.14740/jocmr4062) |
-| variant | R. inferior gluteal a. | R. uterine a. | — | 3–5% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
-| variant | R. posterior division | R. apical segmental a. | — | 23–25% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280); [Urban et al. 2001](https://doi.org/10.1148/radiographics.21.2.g01mr1937) |
-| variant | R. posterior division | R. upper (ant. superior) segmental a. | — | ~10% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280) |
-| variant | R. umbilical a. (patent part) | R. uterine a. | — | 12–14% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
-| variant | Right hepatic a. | Middle hepatic a. (= Segment IV a.) | — | 34–44% | [Triantafyllou et al. 2025b](https://doi.org/10.1007/s00276-025-03758-x) |
-| variant | Right renal a. | Right inferior phrenic a. | — | 7–10% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679) |
-| variant | Right renal a. | R. testicular a. | — | 3.7–5% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
-| variant | Right renal a. | R. ovarian a. | — | 5–6.3% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
-| variant | Superior mesenteric a. | Right hepatic a. | — | 10–21% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Samuolyte et al. 2025](https://doi.org/10.3389/fsurg.2025.1593800) |
-| variant | Superior mesenteric a. | Common hepatic a. | — | 1.2–2.5% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Song et al. 2010](https://doi.org/10.1148/radiol.09090389) |
-| variant | Superior mesenteric a. | Splenic a. | — | <1% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5) |
+| VERAREL | Relation | From | To | Variant / collateral | Prevalence | Sources |
+| --- | --- | --- | --- | --- | --- | --- |
+| VERAREL0132 | anastomosis | Ant. sup. pancreaticoduodenal | Ant. inf. pancreaticoduodenal | Ant. pancreaticoduodenal arcade | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0139 | anastomosis | L. middle rectal a. | L. inferior rectal a. | L. middle–inferior rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0141 | anastomosis | L. tubal branch | L. ovarian a. | L. utero-ovarian anastomosis | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0135 | anastomosis | Left gastric a. | Right gastric a. | R.-L. gastric | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0133 | anastomosis | Post. sup. pancreaticoduodenal | Post. inf. pancreaticoduodenal | Post. pancreaticoduodenal arcade | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0138 | anastomosis | R. middle rectal a. | R. inferior rectal a. | R. middle–inferior rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0140 | anastomosis | R. tubal branch | R. ovarian a. | R. utero-ovarian anastomosis | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0134 | anastomosis | Right gastroepiploic a. | Left gastroepiploic a. | R.-L. gastroepiploic | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0136 | anastomosis | Superior rectal a. | R. middle rectal a. | R. superior–middle rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0137 | anastomosis | Superior rectal a. | L. middle rectal a. | L. superior–middle rectal | — | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST) |
+| VERAREL0144 | variant | Abdominal aorta | Right hepatic a. | — | 0.2–1.3% | [Imam et al. 2022](https://doi.org/10.5603/FM.a2021.0024) |
+| VERAREL0150 | variant | Abdominal aorta | Left gastric a. | — | 3.5–3.9% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
+| VERAREL0151 | variant | Abdominal aorta | Common hepatic a. | — | 2.4–3.5% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
+| VERAREL0153 | variant | Abdominal aorta | Splenic a. | — | 2–8% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5); [Pandey et al. 2004](https://doi.org/10.1002/ca.10220) |
+| VERAREL0161 | variant | Abdominal aorta | Right renal a. | — | 18–21% | [Triantafyllou et al. 2025a](https://doi.org/10.1002/ca.24255); [Gulas et al. 2018](https://doi.org/10.5114/aoms.2015.55203) |
+| VERAREL0162 | variant | Abdominal aorta | Left renal a. | — | 18–21% | [Triantafyllou et al. 2025a](https://doi.org/10.1002/ca.24255); [Gulas et al. 2018](https://doi.org/10.5114/aoms.2015.55203) |
+| VERAREL0152 | variant | Celiac trunk | Superior mesenteric a. | — | 0.3–0.5% | [Uflacker's Atlas (3rd ed.)](https://catalog.nlm.nih.gov/discovery/fulldisplay/alma9917607473406676/01NLM_INST:01NLM_INST); [Whitley et al. 2020](https://doi.org/10.1002/ca.23576) |
+| VERAREL0156 | variant | Celiac trunk | Right inferior phrenic a. | — | 29–36% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679); [Aslaner et al. 2017](https://doi.org/10.3348/kjr.2017.18.2.336) |
+| VERAREL0157 | variant | Celiac trunk | Left inferior phrenic a. | — | 39–46% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679); [Aslaner et al. 2017](https://doi.org/10.3348/kjr.2017.18.2.336) |
+| VERAREL0155 | variant | Common hepatic a. | Splenic a. | — | <1% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5) |
+| VERAREL0143 | variant | Gastroduodenal a. | Right hepatic a. | — | 0.4–1.2% | [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Imam et al. 2022](https://doi.org/10.5603/FM.a2021.0024) |
+| VERAREL0174 | variant | L. inferior epigastric a. | L. obturator a. | — | 17–25% | [Sanna et al. 2018](https://doi.org/10.1016/j.injury.2017.12.007); [Noussios et al. 2020](https://doi.org/10.14740/jocmr4062) |
+| VERAREL0178 | variant | L. inferior gluteal a. | L. uterine a. | — | 3–5% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
+| VERAREL0164 | variant | L. posterior division | L. apical segmental a. | — | ~17% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280) |
+| VERAREL0166 | variant | L. posterior division | L. upper (ant. superior) segmental a. | — | ~10% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280) |
+| VERAREL0176 | variant | L. umbilical a. (patent part) | L. uterine a. | — | 12–14% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
+| VERAREL0180 | variant | Left colic a. | Arc of Riolan | — | ~10% | [Standring 2020](https://shop.elsevier.com/books/grays-anatomy/standring/978-0-7020-7705-0) |
+| VERAREL0145 | variant | Left gastric a. | Left hepatic a. | — | 8–18% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Gebresilassie et al. 2025](https://doi.org/10.1007/s00261-025-05208-z) |
+| VERAREL0147 | variant | Left gastric a. | Common hepatic a. | — | <1% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7) |
+| VERAREL0159 | variant | Left gastric a. | Right inferior phrenic a. | — | 1–2% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679) |
+| VERAREL0160 | variant | Left renal a. | Left inferior phrenic a. | — | 0.8–1.5% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679) |
+| VERAREL0168 | variant | Left renal a. | L. lower segmental a. | — | ~17% | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315) |
+| VERAREL0170 | variant | Left renal a. | L. testicular a. | — | 3.7–5% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
+| VERAREL0172 | variant | Left renal a. | L. ovarian a. | — | 5–6.3% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
+| VERAREL0179 | variant | Middle colic a. | Arc of Riolan | — | ~10% | [Standring 2020](https://shop.elsevier.com/books/grays-anatomy/standring/978-0-7020-7705-0) |
+| VERAREL0149 | variant | Proper hepatic a. | Middle hepatic a. (= Segment IV a.) | — | 1–9% | [Triantafyllou et al. 2025b](https://doi.org/10.1007/s00276-025-03758-x) |
+| VERAREL0167 | variant | R. anterior division | R. lower segmental a. | — | variable | [Kafarov et al. 2023](https://doi.org/10.1016/j.heliyon.2023.e15315); [Urban et al. 2001](https://doi.org/10.1148/radiographics.21.2.g01mr1937) |
+| VERAREL0173 | variant | R. inferior epigastric a. | R. obturator a. | — | 17–25% | [Sanna et al. 2018](https://doi.org/10.1016/j.injury.2017.12.007); [Noussios et al. 2020](https://doi.org/10.14740/jocmr4062) |
+| VERAREL0177 | variant | R. inferior gluteal a. | R. uterine a. | — | 3–5% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
+| VERAREL0163 | variant | R. posterior division | R. apical segmental a. | — | 23–25% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280); [Urban et al. 2001](https://doi.org/10.1148/radiographics.21.2.g01mr1937) |
+| VERAREL0165 | variant | R. posterior division | R. upper (ant. superior) segmental a. | — | ~10% | [Mishra et al. 2015](https://doi.org/10.7860/JCDR/2015/12326.6280) |
+| VERAREL0175 | variant | R. umbilical a. (patent part) | R. uterine a. | — | 12–14% | [Ostrowski et al. 2023](https://doi.org/10.1002/ca.23983) |
+| VERAREL0148 | variant | Right hepatic a. | Middle hepatic a. (= Segment IV a.) | — | 34–44% | [Triantafyllou et al. 2025b](https://doi.org/10.1007/s00276-025-03758-x) |
+| VERAREL0158 | variant | Right renal a. | Right inferior phrenic a. | — | 7–10% | [Whitley et al. 2021](https://doi.org/10.1016/j.aanat.2021.151679) |
+| VERAREL0169 | variant | Right renal a. | R. testicular a. | — | 3.7–5% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
+| VERAREL0171 | variant | Right renal a. | R. ovarian a. | — | 5–6.3% | [Terayama et al. 2020](https://doi.org/10.5603/FM.a2020.0063); [Çiçekcibaşi et al. 2002](https://doi.org/10.1016/S0940-9602(02)80126-1) |
+| VERAREL0142 | variant | Superior mesenteric a. | Right hepatic a. | — | 10–21% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Favelier et al. 2015](https://doi.org/10.1016/j.diii.2013.12.001); [Samuolyte et al. 2025](https://doi.org/10.3389/fsurg.2025.1593800) |
+| VERAREL0146 | variant | Superior mesenteric a. | Common hepatic a. | — | 1.2–2.5% | [Michels 1966](https://doi.org/10.1016/0002-9610(66)90201-7); [Song et al. 2010](https://doi.org/10.1148/radiol.09090389) |
+| VERAREL0154 | variant | Superior mesenteric a. | Splenic a. | — | <1% | [Manatakis et al. 2021](https://doi.org/10.1007/s00276-020-02675-5) |
 
 ---
 
-_VeraLex Arterial Ontology v00.01 — generated 2026-07-17 from `ontology/nodes.json` and `ontology/edges.json`._
+_VeraLex Arterial Ontology v00.01 — generated 2026-07-22 from `ontology/nodes.json` and `ontology/edges.json`._

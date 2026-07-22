@@ -13,7 +13,13 @@
  *                 every ref key used by a node/edge resolves; no unused refs (warn).
  *   VERAIDs     - every node id maps to a VERAID; VERAIDs are unique; every
  *                 VERAID maps to an existing node id.
+ *   VERARELs    - every edge carries an inline veraid of the form VERAREL####;
+ *                 they are unique and never collide with the concept namespace.
  *   Regions     - every node.region has a color and a label.
+ *
+ * VeraLex uses two identifier namespaces, both permanent and never reused:
+ *   VERAID####   concepts  (nodes)     - mapped externally in veraid-map.json
+ *   VERAREL####  relations (edges)     - stored inline on the edge object
  */
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -36,6 +42,11 @@ const warn = (m) => warnings.push(m);
 const RELATIONS = new Set(["branch_of", "variant", "anastomosis"]);
 const hasRef = (x) => Array.isArray(x.refs) && x.refs.length > 0;
 
+// Identifier namespaces. VERAREL is deliberately not a superstring of VERAID so
+// that a pattern matching one can never partially match the other.
+const CONCEPT_ID = /^VERAID\d{4}$/;
+const RELATION_ID = /^VERAREL\d{4}$/;
+
 // --- Nodes ---
 const nodeIds = new Set();
 for (const n of nodes) {
@@ -56,12 +67,26 @@ for (const n of nodes) {
 }
 
 // --- Edges ---
+const seenRelationIds = new Set();
 edges.forEach((e, i) => {
-  const tag = `Edge[${i}] ${e.source} -> ${e.target}`;
+  const tag = `Edge[${i}] ${e.veraid || "(no veraid)"} ${e.source} -> ${e.target}`;
   if (!nodeIds.has(e.source)) err(`${tag}: source is not a node`);
   if (!nodeIds.has(e.target)) err(`${tag}: target is not a node`);
   if (!RELATIONS.has(e.relation)) err(`${tag}: invalid relation "${e.relation}"`);
   if (!hasRef(e)) err(`${tag} (${e.relation}) has no reference`);
+
+  // Relation identifier: present, well-formed, unique, correct namespace.
+  if (!e.veraid) {
+    err(`${tag}: missing veraid (expected VERAREL#### — run scripts/next-veraid.mjs)`);
+  } else if (CONCEPT_ID.test(e.veraid)) {
+    err(`${tag}: uses a concept identifier "${e.veraid}"; relations use VERAREL####`);
+  } else if (!RELATION_ID.test(e.veraid)) {
+    err(`${tag}: malformed veraid "${e.veraid}" (expected VERAREL followed by 4 digits)`);
+  } else if (seenRelationIds.has(e.veraid)) {
+    err(`${tag}: duplicate relation identifier ${e.veraid}`);
+  } else {
+    seenRelationIds.add(e.veraid);
+  }
 });
 
 // --- References ---
@@ -84,10 +109,13 @@ for (const [id, vid] of Object.entries(veraid)) {
   if (!nodeIds.has(id)) err(`VERAID map has entry for unknown node id: ${id}`);
   if (seenVeraid.has(vid)) err(`Duplicate VERAID: ${vid}`);
   seenVeraid.add(vid);
+  if (RELATION_ID.test(vid)) err(`Node ${id} uses a relation identifier "${vid}"; concepts use VERAID####`);
+  else if (!CONCEPT_ID.test(vid)) err(`Node ${id} has malformed VERAID "${vid}" (expected VERAID followed by 4 digits)`);
 }
 
 // --- Report ---
 console.log(`Checked ${nodes.length} nodes, ${edges.length} edges, ${Object.keys(references).length} references.`);
+console.log(`Identifiers: ${seenVeraid.size} concept (VERAID), ${seenRelationIds.size} relation (VERAREL).`);
 warnings.forEach((w) => console.log(`  ⚠ ${w}`));
 if (errors.length) {
   errors.forEach((e) => console.log(`  ✗ ${e}`));

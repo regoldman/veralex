@@ -90,6 +90,7 @@ const addedRelations = edges
     const t = byId.get(e.target);
     const refKeys = e.refs || [];
     return {
+      veraid: e.veraid || "—",
       relation: e.relation,
       from: s ? s.name : e.source,
       to: t ? t.name : e.target,
@@ -124,6 +125,7 @@ writeFileSync(
 writeFileSync(
   join(DATA, "extensions-relations.csv"),
   toCsv(addedRelations, [
+    { header: "VERAREL", key: "veraid" },
     { header: "Relation", key: "relation" },
     { header: "From", key: "from" },
     { header: "To", key: "to" },
@@ -216,10 +218,10 @@ ${addedConcepts
 Variant origins and anastomoses (collateral pathways). RadLex encodes neither
 variant arterial origins nor named anastomoses, so all rows below are additions.
 
-${mdRow(["Relation", "From", "To", "Variant / collateral", "Prevalence", "Sources"])}
-${mdRow(["---", "---", "---", "---", "---", "---"])}
+${mdRow(["VERAREL", "Relation", "From", "To", "Variant / collateral", "Prevalence", "Sources"])}
+${mdRow(["---", "---", "---", "---", "---", "---", "---"])}
 ${addedRelations
-  .map((r) => mdRow([esc(r.relation), esc(r.from), esc(r.to), esc(r.name), esc(r.prevalence), mdSources(r.refKeys)]))
+  .map((r) => mdRow([esc(r.veraid), esc(r.relation), esc(r.from), esc(r.to), esc(r.name), esc(r.prevalence), mdSources(r.refKeys)]))
   .join("\n")}
 
 ---

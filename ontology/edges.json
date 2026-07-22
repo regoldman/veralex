@@ -1,5 +1,6 @@
 [
   {
+    "veraid": "VERAREL0001",
     "source": "RID480",
     "target": "RID905",
     "relation": "branch_of",
@@ -8,6 +9,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0002",
     "source": "RID480",
     "target": "RID918",
     "relation": "branch_of",
@@ -16,6 +18,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0003",
     "source": "RID480",
     "target": "RID928",
     "relation": "branch_of",
@@ -24,6 +27,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0004",
     "source": "RID480",
     "target": "RID34500_R",
     "relation": "branch_of",
@@ -32,6 +36,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0005",
     "source": "RID480",
     "target": "RID34500_L",
     "relation": "branch_of",
@@ -40,6 +45,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0006",
     "source": "RID480",
     "target": "RID34502_R",
     "relation": "branch_of",
@@ -48,6 +54,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0007",
     "source": "RID480",
     "target": "RID34502_L",
     "relation": "branch_of",
@@ -56,6 +63,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0008",
     "source": "RID480",
     "target": "RID34508",
     "relation": "branch_of",
@@ -64,6 +72,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0009",
     "source": "RID480",
     "target": "RID34509",
     "relation": "branch_of",
@@ -72,6 +81,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0010",
     "source": "RID480",
     "target": "PEL_OVARIAN_R",
     "relation": "branch_of",
@@ -80,6 +90,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0011",
     "source": "RID480",
     "target": "PEL_OVARIAN_L",
     "relation": "branch_of",
@@ -88,6 +99,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0012",
     "source": "RID480",
     "target": "PEL_TESTICULAR_R",
     "relation": "branch_of",
@@ -96,6 +108,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0013",
     "source": "RID480",
     "target": "PEL_TESTICULAR_L",
     "relation": "branch_of",
@@ -104,6 +117,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0014",
     "source": "RID480",
     "target": "RID34504",
     "relation": "branch_of",
@@ -112,6 +126,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0015",
     "source": "RID480",
     "target": "RID34506",
     "relation": "branch_of",
@@ -120,6 +135,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0016",
     "source": "RID905",
     "target": "RID906",
     "relation": "branch_of",
@@ -128,6 +144,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0017",
     "source": "RID905",
     "target": "RID907",
     "relation": "branch_of",
@@ -136,6 +153,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0018",
     "source": "RID905",
     "target": "RID915",
     "relation": "branch_of",
@@ -144,6 +162,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0019",
     "source": "RID907",
     "target": "RID909",
     "relation": "branch_of",
@@ -152,6 +171,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0020",
     "source": "RID907",
     "target": "RID912",
     "relation": "branch_of",
@@ -160,6 +180,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0021",
     "source": "RID909",
     "target": "RID910",
     "relation": "branch_of",
@@ -168,6 +189,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0022",
     "source": "RID909",
     "target": "RID911",
     "relation": "branch_of",
@@ -176,6 +198,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0023",
     "source": "RID909",
     "target": "RID34558",
     "relation": "branch_of",
@@ -184,6 +207,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0024",
     "source": "RID910",
     "target": "RID34568",
     "relation": "branch_of",
@@ -192,6 +216,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0025",
     "source": "RID910",
     "target": "SEG_RHA_ANT",
     "relation": "branch_of",
@@ -200,6 +225,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0026",
     "source": "RID910",
     "target": "SEG_RHA_POST",
     "relation": "branch_of",
@@ -208,6 +234,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0027",
     "source": "SEG_RHA_ANT",
     "target": "SEG_S5",
     "relation": "branch_of",
@@ -216,6 +243,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0028",
     "source": "SEG_RHA_ANT",
     "target": "SEG_S8",
     "relation": "branch_of",
@@ -224,6 +252,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0029",
     "source": "SEG_RHA_POST",
     "target": "SEG_S6",
     "relation": "branch_of",
@@ -232,6 +261,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0030",
     "source": "SEG_RHA_POST",
     "target": "SEG_S7",
     "relation": "branch_of",
@@ -240,6 +270,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0031",
     "source": "RID911",
     "target": "SEG_LHA_MED",
     "relation": "branch_of",
@@ -248,6 +279,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0032",
     "source": "RID911",
     "target": "SEG_LHA_LAT",
     "relation": "branch_of",
@@ -256,6 +288,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0033",
     "source": "RID911",
     "target": "SEG_S1",
     "relation": "branch_of",
@@ -264,6 +297,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0034",
     "source": "SEG_LHA_LAT",
     "target": "SEG_S2",
     "relation": "branch_of",
@@ -272,6 +306,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0035",
     "source": "SEG_LHA_LAT",
     "target": "SEG_S3",
     "relation": "branch_of",
@@ -280,6 +315,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0036",
     "source": "RID912",
     "target": "RID914",
     "relation": "branch_of",
@@ -288,6 +324,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0037",
     "source": "RID912",
     "target": "RID913",
     "relation": "branch_of",
@@ -296,6 +333,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0038",
     "source": "RID914",
     "target": "PAN_SPDA_ANT",
     "relation": "branch_of",
@@ -304,6 +342,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0039",
     "source": "RID914",
     "target": "PAN_SPDA_POST",
     "relation": "branch_of",
@@ -312,6 +351,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0040",
     "source": "RID915",
     "target": "RID916",
     "relation": "branch_of",
@@ -320,6 +360,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0041",
     "source": "RID915",
     "target": "RID917",
     "relation": "branch_of",
@@ -328,6 +369,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0042",
     "source": "RID915",
     "target": "RID34570",
     "relation": "branch_of",
@@ -336,6 +378,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0043",
     "source": "RID915",
     "target": "SPL_GREAT_PAN",
     "relation": "branch_of",
@@ -344,6 +387,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0044",
     "source": "RID915",
     "target": "SPL_CAUD_PAN",
     "relation": "branch_of",
@@ -352,6 +396,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0045",
     "source": "RID915",
     "target": "SPL_POLAR",
     "relation": "branch_of",
@@ -360,6 +405,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0046",
     "source": "RID34570",
     "target": "PAN_TRANSVERSE",
     "relation": "branch_of",
@@ -368,6 +414,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0047",
     "source": "RID918",
     "target": "RID919",
     "relation": "branch_of",
@@ -376,6 +423,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0048",
     "source": "RID918",
     "target": "RID920",
     "relation": "branch_of",
@@ -384,6 +432,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0049",
     "source": "RID918",
     "target": "RID921",
     "relation": "branch_of",
@@ -392,6 +441,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0050",
     "source": "RID918",
     "target": "RID922",
     "relation": "branch_of",
@@ -400,6 +450,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0051",
     "source": "RID918",
     "target": "RID34580",
     "relation": "branch_of",
@@ -408,6 +459,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0052",
     "source": "RID918",
     "target": "RID34581",
     "relation": "branch_of",
@@ -416,6 +468,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0053",
     "source": "RID919",
     "target": "GI_IPDA_ANT",
     "relation": "branch_of",
@@ -424,6 +477,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0054",
     "source": "RID919",
     "target": "GI_IPDA_POST",
     "relation": "branch_of",
@@ -432,6 +486,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0055",
     "source": "RID922",
     "target": "GI_APPENDICULAR",
     "relation": "branch_of",
@@ -440,6 +495,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0056",
     "source": "RID920",
     "target": "GI_MARGINAL_R",
     "relation": "branch_of",
@@ -448,6 +504,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0057",
     "source": "RID34580",
     "target": "GI_VASA_RECTA_SB",
     "relation": "branch_of",
@@ -456,6 +513,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0058",
     "source": "RID34500_R",
     "target": "ADR_SUP_R",
     "relation": "branch_of",
@@ -464,6 +522,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0059",
     "source": "RID34500_L",
     "target": "ADR_SUP_L",
     "relation": "branch_of",
@@ -472,6 +531,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0060",
     "source": "RID34508",
     "target": "ADR_INF_R",
     "relation": "branch_of",
@@ -480,6 +540,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0061",
     "source": "RID34508",
     "target": "REN_ANT_DIV",
     "relation": "branch_of",
@@ -488,6 +549,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0062",
     "source": "RID34508",
     "target": "REN_POST_DIV",
     "relation": "branch_of",
@@ -496,6 +558,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0063",
     "source": "RID34508",
     "target": "REN_LOWER",
     "relation": "branch_of",
@@ -504,6 +567,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0064",
     "source": "REN_ANT_DIV",
     "target": "REN_APICAL",
     "relation": "branch_of",
@@ -512,6 +576,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0065",
     "source": "REN_ANT_DIV",
     "target": "REN_UPPER",
     "relation": "branch_of",
@@ -520,6 +585,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0066",
     "source": "REN_ANT_DIV",
     "target": "REN_MIDDLE",
     "relation": "branch_of",
@@ -528,6 +594,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0067",
     "source": "REN_POST_DIV",
     "target": "REN_POST_SUP",
     "relation": "branch_of",
@@ -536,6 +603,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0068",
     "source": "REN_POST_DIV",
     "target": "REN_POST_INF",
     "relation": "branch_of",
@@ -544,6 +612,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0069",
     "source": "RID34509",
     "target": "REN_L_ANT_DIV",
     "relation": "branch_of",
@@ -552,6 +621,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0070",
     "source": "RID34509",
     "target": "REN_L_POST_DIV",
     "relation": "branch_of",
@@ -560,6 +630,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0071",
     "source": "RID34509",
     "target": "ADR_INF_L",
     "relation": "branch_of",
@@ -568,6 +639,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0072",
     "source": "REN_L_ANT_DIV",
     "target": "REN_L_APICAL",
     "relation": "branch_of",
@@ -576,6 +648,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0073",
     "source": "REN_L_ANT_DIV",
     "target": "REN_L_UPPER",
     "relation": "branch_of",
@@ -584,6 +657,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0074",
     "source": "REN_L_ANT_DIV",
     "target": "REN_L_MIDDLE",
     "relation": "branch_of",
@@ -592,6 +666,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0075",
     "source": "REN_L_ANT_DIV",
     "target": "REN_L_LOWER",
     "relation": "branch_of",
@@ -600,6 +675,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0076",
     "source": "REN_L_POST_DIV",
     "target": "REN_L_POST_SUP",
     "relation": "branch_of",
@@ -608,6 +684,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0077",
     "source": "REN_L_POST_DIV",
     "target": "REN_L_POST_INF",
     "relation": "branch_of",
@@ -616,6 +693,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0078",
     "source": "RID928",
     "target": "RID929",
     "relation": "branch_of",
@@ -624,6 +702,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0079",
     "source": "RID928",
     "target": "RID930",
     "relation": "branch_of",
@@ -632,6 +711,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0080",
     "source": "RID928",
     "target": "RID931",
     "relation": "branch_of",
@@ -640,6 +720,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0081",
     "source": "RID929",
     "target": "GI_MARGINAL_R",
     "relation": "branch_of",
@@ -648,6 +729,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0082",
     "source": "RID480",
     "target": "RID34520",
     "relation": "branch_of",
@@ -656,6 +738,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0083",
     "source": "RID480",
     "target": "RID34521",
     "relation": "branch_of",
@@ -664,6 +747,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0084",
     "source": "RID34520",
     "target": "RID936",
     "relation": "branch_of",
@@ -672,6 +756,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0085",
     "source": "RID34520",
     "target": "RID935",
     "relation": "branch_of",
@@ -680,6 +765,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0086",
     "source": "RID34521",
     "target": "RID936_L",
     "relation": "branch_of",
@@ -688,6 +774,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0087",
     "source": "RID34521",
     "target": "RID935_L",
     "relation": "branch_of",
@@ -696,6 +783,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0088",
     "source": "RID936",
     "target": "PEL_ANT_DIV",
     "relation": "branch_of",
@@ -704,6 +792,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0089",
     "source": "RID936",
     "target": "PEL_POST_DIV",
     "relation": "branch_of",
@@ -712,6 +801,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0090",
     "source": "PEL_POST_DIV",
     "target": "RID34530",
     "relation": "branch_of",
@@ -720,6 +810,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0091",
     "source": "PEL_POST_DIV",
     "target": "RID34538",
     "relation": "branch_of",
@@ -728,6 +819,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0092",
     "source": "PEL_POST_DIV",
     "target": "RID34539",
     "relation": "branch_of",
@@ -736,6 +828,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0093",
     "source": "PEL_ANT_DIV",
     "target": "RID34531",
     "relation": "branch_of",
@@ -744,6 +837,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0094",
     "source": "PEL_ANT_DIV",
     "target": "RID34532",
     "relation": "branch_of",
@@ -752,6 +846,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0095",
     "source": "PEL_ANT_DIV",
     "target": "RID34533",
     "relation": "branch_of",
@@ -760,6 +855,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0096",
     "source": "PEL_ANT_DIV",
     "target": "RID34534",
     "relation": "branch_of",
@@ -768,6 +864,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0097",
     "source": "PEL_ANT_DIV",
     "target": "PEL_UMBILICAL",
     "relation": "branch_of",
@@ -776,6 +873,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0098",
     "source": "PEL_UMBILICAL",
     "target": "RID34535",
     "relation": "branch_of",
@@ -784,6 +882,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0099",
     "source": "PEL_ANT_DIV",
     "target": "RID34536",
     "relation": "branch_of",
@@ -792,6 +891,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0100",
     "source": "PEL_ANT_DIV",
     "target": "RID34537",
     "relation": "branch_of",
@@ -800,6 +900,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0101",
     "source": "RID34532",
     "target": "PEL_INF_RECTAL",
     "relation": "branch_of",
@@ -808,6 +909,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0102",
     "source": "RID34534",
     "target": "PEL_UT_ASC",
     "relation": "branch_of",
@@ -816,6 +918,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0103",
     "source": "RID34534",
     "target": "PEL_UT_CERVICOVAG",
     "relation": "branch_of",
@@ -824,6 +927,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0104",
     "source": "PEL_UT_ASC",
     "target": "PEL_TUBAL",
     "relation": "branch_of",
@@ -832,6 +936,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0105",
     "source": "RID34536",
     "target": "PEL_PROSTATE",
     "relation": "branch_of",
@@ -840,6 +945,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0106",
     "source": "RID34536",
     "target": "PEL_DEFERENTIAL",
     "relation": "branch_of",
@@ -848,6 +954,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0107",
     "source": "RID34540",
     "target": "PEL_CREMASTERIC",
     "relation": "branch_of",
@@ -856,6 +963,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0108",
     "source": "RID935",
     "target": "RID34540",
     "relation": "branch_of",
@@ -864,6 +972,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0109",
     "source": "RID935",
     "target": "RID34541",
     "relation": "branch_of",
@@ -872,6 +981,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0110",
     "source": "RID936_L",
     "target": "PEL_ANT_DIV_L",
     "relation": "branch_of",
@@ -880,6 +990,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0111",
     "source": "RID936_L",
     "target": "PEL_POST_DIV_L",
     "relation": "branch_of",
@@ -888,6 +999,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0112",
     "source": "PEL_POST_DIV_L",
     "target": "RID34530_L",
     "relation": "branch_of",
@@ -896,6 +1008,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0113",
     "source": "PEL_POST_DIV_L",
     "target": "RID34538_L",
     "relation": "branch_of",
@@ -904,6 +1017,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0114",
     "source": "PEL_POST_DIV_L",
     "target": "RID34539_L",
     "relation": "branch_of",
@@ -912,6 +1026,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0115",
     "source": "PEL_ANT_DIV_L",
     "target": "RID34531_L",
     "relation": "branch_of",
@@ -920,6 +1035,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0116",
     "source": "PEL_ANT_DIV_L",
     "target": "RID34532_L",
     "relation": "branch_of",
@@ -928,6 +1044,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0117",
     "source": "PEL_ANT_DIV_L",
     "target": "RID34533_L",
     "relation": "branch_of",
@@ -936,6 +1053,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0118",
     "source": "PEL_ANT_DIV_L",
     "target": "RID34534_L",
     "relation": "branch_of",
@@ -944,6 +1062,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0119",
     "source": "PEL_ANT_DIV_L",
     "target": "PEL_UMBILICAL_L",
     "relation": "branch_of",
@@ -952,6 +1071,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0120",
     "source": "PEL_UMBILICAL_L",
     "target": "RID34535_L",
     "relation": "branch_of",
@@ -960,6 +1080,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0121",
     "source": "PEL_ANT_DIV_L",
     "target": "RID34536_L",
     "relation": "branch_of",
@@ -968,6 +1089,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0122",
     "source": "PEL_ANT_DIV_L",
     "target": "RID34537_L",
     "relation": "branch_of",
@@ -976,6 +1098,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0123",
     "source": "RID34532_L",
     "target": "PEL_INF_RECTAL_L",
     "relation": "branch_of",
@@ -984,6 +1107,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0124",
     "source": "RID34534_L",
     "target": "PEL_UT_ASC_L",
     "relation": "branch_of",
@@ -992,6 +1116,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0125",
     "source": "RID34534_L",
     "target": "PEL_UT_CERVICOVAG_L",
     "relation": "branch_of",
@@ -1000,6 +1125,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0126",
     "source": "PEL_UT_ASC_L",
     "target": "PEL_TUBAL_L",
     "relation": "branch_of",
@@ -1008,6 +1134,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0127",
     "source": "RID34536_L",
     "target": "PEL_PROSTATE_L",
     "relation": "branch_of",
@@ -1016,6 +1143,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0128",
     "source": "RID34536_L",
     "target": "PEL_DEFERENTIAL_L",
     "relation": "branch_of",
@@ -1024,6 +1152,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0129",
     "source": "RID34540_L",
     "target": "PEL_CREMASTERIC_L",
     "relation": "branch_of",
@@ -1032,6 +1161,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0130",
     "source": "RID935_L",
     "target": "RID34540_L",
     "relation": "branch_of",
@@ -1040,6 +1170,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0131",
     "source": "RID935_L",
     "target": "RID34541_L",
     "relation": "branch_of",
@@ -1048,6 +1179,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0132",
     "source": "PAN_SPDA_ANT",
     "target": "GI_IPDA_ANT",
     "relation": "anastomosis",
@@ -1057,6 +1189,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0133",
     "source": "PAN_SPDA_POST",
     "target": "GI_IPDA_POST",
     "relation": "anastomosis",
@@ -1066,6 +1199,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0134",
     "source": "RID913",
     "target": "RID916",
     "relation": "anastomosis",
@@ -1075,6 +1209,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0135",
     "source": "RID906",
     "target": "RID34558",
     "relation": "anastomosis",
@@ -1084,6 +1219,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0136",
     "source": "RID931",
     "target": "RID34537",
     "relation": "anastomosis",
@@ -1093,6 +1229,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0137",
     "source": "RID931",
     "target": "RID34537_L",
     "relation": "anastomosis",
@@ -1102,6 +1239,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0138",
     "source": "RID34537",
     "target": "PEL_INF_RECTAL",
     "relation": "anastomosis",
@@ -1111,6 +1249,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0139",
     "source": "RID34537_L",
     "target": "PEL_INF_RECTAL_L",
     "relation": "anastomosis",
@@ -1120,6 +1259,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0140",
     "source": "PEL_TUBAL",
     "target": "PEL_OVARIAN_R",
     "relation": "anastomosis",
@@ -1129,6 +1269,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0141",
     "source": "PEL_TUBAL_L",
     "target": "PEL_OVARIAN_L",
     "relation": "anastomosis",
@@ -1138,6 +1279,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0142",
     "source": "RID918",
     "target": "RID910",
     "relation": "variant",
@@ -1191,6 +1333,7 @@
     "desc": "An aberrant RHA from the SMA is found in 10\u201321% of the population. Of these, ~96% arise directly from the SMA trunk. Courses posterior to portal vein and pancreatic head."
   },
   {
+    "veraid": "VERAREL0143",
     "source": "RID912",
     "target": "RID910",
     "relation": "variant",
@@ -1219,6 +1362,7 @@
     "desc": "An aberrant RHA originating from the gastroduodenal a. or pancreaticoduodenal trunk is found in ~4% of aberrant RHAs (0.4\u20131.2% overall)."
   },
   {
+    "veraid": "VERAREL0144",
     "source": "RID480",
     "target": "RID910",
     "relation": "variant",
@@ -1242,6 +1386,7 @@
     "desc": "Direct aortic origin of RHA. Rare; reported in individual case series and living donor evaluations."
   },
   {
+    "veraid": "VERAREL0145",
     "source": "RID906",
     "target": "RID911",
     "relation": "variant",
@@ -1295,6 +1440,7 @@
     "desc": "An aberrant LHA from the LGA is found in 8\u201318% of the population. May be replaced (sole supply) or accessory (dual supply with standard LHA)."
   },
   {
+    "veraid": "VERAREL0146",
     "source": "RID918",
     "target": "RID907",
     "relation": "variant",
@@ -1323,6 +1469,7 @@
     "desc": "Entire CHA arises from SMA. All downstream vessels (proper hepatic, GDA, hepatic segmental) supplied via SMA."
   },
   {
+    "veraid": "VERAREL0147",
     "source": "RID906",
     "target": "RID907",
     "relation": "variant",
@@ -1346,6 +1493,7 @@
     "desc": "Entire CHA arises from the left gastric a. Extremely rare."
   },
   {
+    "veraid": "VERAREL0148",
     "source": "RID910",
     "target": "SEG_LHA_MED",
     "relation": "variant",
@@ -1369,6 +1517,7 @@
     "desc": "MHA arises from RHA or its anterior sectoral branch. Critical during right hepatectomy \u2014 transection may devascularize segment IV."
   },
   {
+    "veraid": "VERAREL0149",
     "source": "RID909",
     "target": "SEG_LHA_MED",
     "relation": "variant",
@@ -1392,6 +1541,7 @@
     "desc": "MHA arises as a direct branch of PHA or CHA, creating a trifurcation at the hepatic hilum."
   },
   {
+    "veraid": "VERAREL0150",
     "source": "RID480",
     "target": "RID906",
     "relation": "variant",
@@ -1420,6 +1570,7 @@
     "desc": "LGA arises directly from the aorta rather than from the celiac trunk."
   },
   {
+    "veraid": "VERAREL0151",
     "source": "RID480",
     "target": "RID907",
     "relation": "variant",
@@ -1448,6 +1599,7 @@
     "desc": "CHA arises directly from the aorta (not from SMA). Celiac gives off only LGA + SA."
   },
   {
+    "veraid": "VERAREL0152",
     "source": "RID905",
     "target": "RID918",
     "relation": "variant",
@@ -1476,6 +1628,7 @@
     "desc": "SMA shares a common trunk with celiac branches rather than arising independently from the aorta."
   },
   {
+    "veraid": "VERAREL0153",
     "source": "RID480",
     "target": "RID915",
     "relation": "variant",
@@ -1504,6 +1657,7 @@
     "desc": "Splenic a. arises directly from the aorta. Prevalence varies by study (2\u20138%); important for pancreatic surgery and splenic artery embolization planning."
   },
   {
+    "veraid": "VERAREL0154",
     "source": "RID918",
     "target": "RID915",
     "relation": "variant",
@@ -1527,6 +1681,7 @@
     "desc": "Splenic a. arises from SMA. Very rare; may coexist with celiac trunk absence or hepatomesenteric trunk configurations."
   },
   {
+    "veraid": "VERAREL0155",
     "source": "RID907",
     "target": "RID915",
     "relation": "variant",
@@ -1550,6 +1705,7 @@
     "desc": "Splenic a. arises from CHA. Rare; part of variant trunk configurations."
   },
   {
+    "veraid": "VERAREL0156",
     "source": "RID905",
     "target": "RID34500_R",
     "relation": "variant",
@@ -1578,6 +1734,7 @@
     "desc": "RIPA from celiac trunk. Very common alternative origin (~36%). Important for HCC chemoembolization \u2014 RIPA is the most common extrahepatic collateral supply to HCC."
   },
   {
+    "veraid": "VERAREL0157",
     "source": "RID905",
     "target": "RID34500_L",
     "relation": "variant",
@@ -1606,6 +1763,7 @@
     "desc": "LIPA from celiac trunk. Nearly as common as aortic origin (~46%). The two origins are essentially equiprevalent."
   },
   {
+    "veraid": "VERAREL0158",
     "source": "RID34508",
     "target": "RID34500_R",
     "relation": "variant",
@@ -1629,6 +1787,7 @@
     "desc": "RIPA from right renal artery. Clinically significant \u2014 must be identified during renal surgery or donor nephrectomy."
   },
   {
+    "veraid": "VERAREL0159",
     "source": "RID906",
     "target": "RID34500_R",
     "relation": "variant",
@@ -1652,6 +1811,7 @@
     "desc": "RIPA from left gastric artery. Uncommon."
   },
   {
+    "veraid": "VERAREL0160",
     "source": "RID34509",
     "target": "RID34500_L",
     "relation": "variant",
@@ -1675,6 +1835,7 @@
     "desc": "LIPA from left renal artery. Uncommon."
   },
   {
+    "veraid": "VERAREL0161",
     "source": "RID480",
     "target": "RID34508",
     "relation": "variant",
@@ -1703,6 +1864,7 @@
     "desc": "Additional renal artery/arteries from aorta to right kidney. Pooled prevalence ~21% (either side)."
   },
   {
+    "veraid": "VERAREL0162",
     "source": "RID480",
     "target": "RID34509",
     "relation": "variant",
@@ -1731,6 +1893,7 @@
     "desc": "Additional renal artery/arteries from aorta to left kidney. Pooled prevalence ~21% (either side)."
   },
   {
+    "veraid": "VERAREL0163",
     "source": "REN_POST_DIV",
     "target": "REN_APICAL",
     "relation": "variant",
@@ -1759,6 +1922,7 @@
     "desc": "Apical segmental a. arises from the R. posterior division. Common variant; important for partial nephrectomy planning \u2014 the apical segment straddles the anterior-posterior watershed."
   },
   {
+    "veraid": "VERAREL0164",
     "source": "REN_L_POST_DIV",
     "target": "REN_L_APICAL",
     "relation": "variant",
@@ -1782,6 +1946,7 @@
     "desc": "Apical segmental a. arises from the L. posterior division. Less common on the left than the right."
   },
   {
+    "veraid": "VERAREL0165",
     "source": "REN_POST_DIV",
     "target": "REN_UPPER",
     "relation": "variant",
@@ -1805,6 +1970,7 @@
     "desc": "Upper segmental a. arises from the R. posterior division (USAT4 pattern). Rare but clinically relevant for posterior approach surgeries."
   },
   {
+    "veraid": "VERAREL0166",
     "source": "REN_L_POST_DIV",
     "target": "REN_L_UPPER",
     "relation": "variant",
@@ -1828,6 +1994,7 @@
     "desc": "Upper segmental a. arises from the L. posterior division (USAT4 pattern). Rare but clinically relevant for posterior approach surgeries."
   },
   {
+    "veraid": "VERAREL0167",
     "source": "REN_ANT_DIV",
     "target": "REN_LOWER",
     "relation": "variant",
@@ -1856,6 +2023,7 @@
     "desc": "R. lower segmental a. arises from the anterior division rather than as an early independent branch of the main renal trunk."
   },
   {
+    "veraid": "VERAREL0168",
     "source": "RID34509",
     "target": "REN_L_LOWER",
     "relation": "variant",
@@ -1879,6 +2047,7 @@
     "desc": "L. lower segmental a. arises as an early independent branch of the main left renal artery trunk, rather than from the anterior division."
   },
   {
+    "veraid": "VERAREL0169",
     "source": "RID34508",
     "target": "PEL_TESTICULAR_R",
     "relation": "variant",
@@ -1907,6 +2076,7 @@
     "desc": "R. testicular a. arises from right renal a. rather than from the aorta."
   },
   {
+    "veraid": "VERAREL0170",
     "source": "RID34509",
     "target": "PEL_TESTICULAR_L",
     "relation": "variant",
@@ -1935,6 +2105,7 @@
     "desc": "L. testicular a. arises from left renal a. rather than from the aorta."
   },
   {
+    "veraid": "VERAREL0171",
     "source": "RID34508",
     "target": "PEL_OVARIAN_R",
     "relation": "variant",
@@ -1963,6 +2134,7 @@
     "desc": "R. ovarian a. arises from right renal a. rather than from the aorta."
   },
   {
+    "veraid": "VERAREL0172",
     "source": "RID34509",
     "target": "PEL_OVARIAN_L",
     "relation": "variant",
@@ -1991,6 +2163,7 @@
     "desc": "L. ovarian a. arises from left renal a. rather than from the aorta."
   },
   {
+    "veraid": "VERAREL0173",
     "source": "RID34540",
     "target": "RID34533",
     "relation": "variant",
@@ -2019,6 +2192,7 @@
     "desc": "R. obturator a. arises from the R. inferior epigastric system. Per-hemipelvis prevalence."
   },
   {
+    "veraid": "VERAREL0174",
     "source": "RID34540_L",
     "target": "RID34533_L",
     "relation": "variant",
@@ -2047,6 +2221,7 @@
     "desc": "L. obturator a. arises from the L. inferior epigastric system. Per-hemipelvis prevalence."
   },
   {
+    "veraid": "VERAREL0175",
     "source": "PEL_UMBILICAL",
     "target": "RID34534",
     "relation": "variant",
@@ -2070,6 +2245,7 @@
     "desc": "R. uterine a. arises from the R. umbilical a. rather than directly from the anterior division of the IIA."
   },
   {
+    "veraid": "VERAREL0176",
     "source": "PEL_UMBILICAL_L",
     "target": "RID34534_L",
     "relation": "variant",
@@ -2093,6 +2269,7 @@
     "desc": "L. uterine a. arises from the L. umbilical a."
   },
   {
+    "veraid": "VERAREL0177",
     "source": "RID34531",
     "target": "RID34534",
     "relation": "variant",
@@ -2116,6 +2293,7 @@
     "desc": "R. uterine a. arises from the R. inferior gluteal a. (~5%)."
   },
   {
+    "veraid": "VERAREL0178",
     "source": "RID34531_L",
     "target": "RID34534_L",
     "relation": "variant",
@@ -2139,6 +2317,7 @@
     "desc": "L. uterine a. arises from the L. inferior gluteal a. (~5%)."
   },
   {
+    "veraid": "VERAREL0179",
     "source": "RID920",
     "target": "GI_ARC_RIOLAN",
     "relation": "variant",
@@ -2162,6 +2341,7 @@
     "desc": "SMA-side origin of the inconstant arc of Riolan / meandering mesenteric a."
   },
   {
+    "veraid": "VERAREL0180",
     "source": "RID929",
     "target": "GI_ARC_RIOLAN",
     "relation": "variant",
@@ -2185,6 +2365,7 @@
     "desc": "IMA-side connection of the arc of Riolan, linking to left colic territory."
   },
   {
+    "veraid": "VERAREL0181",
     "source": "SEG_LHA_MED",
     "target": "SEG_S4A",
     "relation": "branch_of",
@@ -2193,6 +2374,7 @@
     ]
   },
   {
+    "veraid": "VERAREL0182",
     "source": "SEG_LHA_MED",
     "target": "SEG_S4B",
     "relation": "branch_of",

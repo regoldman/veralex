@@ -54,7 +54,13 @@ Add an object to `ontology/nodes.json`:
 Then assign it a **VERAID** in `ontology/veraid-map.json`:
 
 ```json
-"PEL_NEW": "VERAID0144"
+"PEL_NEW": "VERAID0135"
+```
+
+To find the next free number in either namespace without scanning the files:
+
+```bash
+npm run next-id        # or: npm run next-id -- 5   for the next five
 ```
 
 VERAIDs are the citable identifiers. **They are permanent and are never reused.**
@@ -67,14 +73,37 @@ do not delete the id and hand the number to something else.
 Add an object to `ontology/edges.json`:
 
 ```json
-{ "source": "RID906", "target": "PEL_NEW", "relation": "branch_of", "refs": ["uflackerAtlas"] }
+{ "veraid": "VERAREL0183", "source": "RID906", "target": "PEL_NEW",
+  "relation": "branch_of", "refs": ["uflackerAtlas"] }
 ```
 
+- **veraid** — the citable relation identifier, `VERAREL####`. Unlike concepts,
+  relations carry their identifier **inline** (edges have no separate id to key an
+  external map on). Get the next free number with `npm run next-id`.
 - **relation** — one of `branch_of` (parent → branch), `variant` (alternative
   origin; add `variantName`, `prevalenceRange`, and `classifications` where known),
   or `anastomosis` (collateral pathway; add a `label`).
 - **source** / **target** — must be existing node ids.
 - **refs** — at least one reference key. Every edge must be referenced.
+
+## The two identifier namespaces
+
+VeraLex identifiers come in two namespaces. Both are permanent, both are allocated
+from the high-water mark, and neither ever reuses a retired number.
+
+| Namespace | Applies to | Lives in |
+|---|---|---|
+| `VERAID####` | concepts (nodes) | `ontology/veraid-map.json`, keyed by internal node id |
+| `VERAREL####` | relations (edges) | `ontology/edges.json`, inline `veraid` property |
+
+`VERAREL` is deliberately **not** a superstring of `VERAID`, so a pattern matching
+one namespace can never partially match the other — `/^VERAID\d{4}$/` and
+`/^VERAREL\d{4}$/` are mutually exclusive. `npm run validate` enforces the format,
+uniqueness, and that neither namespace leaks into the other.
+
+Note the naming wart: "VERAID" reads as "VeraLex ID," but it denotes **concepts
+only**. The node identifiers are permanent by policy and cannot be renamed, so the
+two-namespace split is the documented convention.
 
 ## References
 
