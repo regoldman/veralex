@@ -9,6 +9,13 @@ version of the ontology can be referenced permanently.
 
 ## [Unreleased]
 
+- _Add entries here as you change the ontology, then bump the version on release._
+
+## [v00.02] — 2026-07-22
+
+Abdomen & pelvis. Adds citable identifiers for relations, the arc of Bühler, and
+search in the viewer. No existing VERAID changed meaning, so this is a MINOR bump.
+
 ### Added
 - **Arc of Bühler** (`VERAID0135`) — the persistent embryonic ventral segmental
   anastomosis between the celiac trunk and SMA, independent of the

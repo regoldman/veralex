@@ -1,6 +1,6 @@
 # VeraLex extensions to the RadLex ontology
 
-_Abdomen & pelvis, v00.01. This file is generated automatically from the ontology data
+_Abdomen & pelvis, v00.02. This file is generated automatically from the ontology data
 by `scripts/generate-extensions.mjs` — do not edit by hand; re-run the generator._
 
 VeraLex (Vascular Evidence-based Reference Anatomy) extends RadLex with additional
@@ -166,4 +166,4 @@ variant arterial origins nor named anastomoses, so all rows below are additions.
 
 ---
 
-_VeraLex Arterial Ontology v00.01 — generated 2026-07-22 from `ontology/nodes.json` and `ontology/edges.json`._
+_VeraLex Arterial Ontology v00.02 — generated 2026-07-22 from `ontology/nodes.json` and `ontology/edges.json`._

@@ -1,7 +1,7 @@
 {
   "name": "veralex-arterial-ontology",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "VeraLex — an evidence-based, RadLex-extending ontology of the abdominal and pelvic arterial tree, with an interactive graph viewer.",
   "type": "module",
   "scripts": {

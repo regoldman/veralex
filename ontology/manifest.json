@@ -1,8 +1,8 @@
 {
   "name": "VeraLex Arterial Ontology",
   "title": "Vascular Evidence-based Reference Anatomy: VeraLex Arterial Ontology — Abdomen & Pelvis",
-  "version": "v00.01",
-  "released": "2026-07-16",
+  "version": "v00.02",
+  "released": "2026-07-22",
   "coverage": "Abdomen & pelvis",
   "license": {
     "code": "Apache-2.0",

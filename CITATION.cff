@@ -8,8 +8,8 @@ abstract: >-
   GI, adrenal, and pelvic sub-branches) and models variant arterial origins and
   anastomoses with literature-derived prevalence data. The repository includes
   the ontology as standalone JSON and an interactive graph viewer.
-version: "v00.01"
-date-released: "2026-07-16"
+version: "v00.02"
+date-released: "2026-07-22"
 license: Apache-2.0
 type: dataset
 authors:
