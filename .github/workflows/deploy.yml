@@ -27,6 +27,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate            # fail the build if the ontology is inconsistent
+      - run: npm run test:graph          # protect graph-integrity rules with synthetic regressions
       - run: npm run test:search         # fail the build if search ranking regresses
       - run: npm run generate:extensions   # keep EXTENSIONS.md/CSVs in sync with the data
       - run: npm run build

@@ -16,6 +16,8 @@
  *   VERARELs    - every edge carries an inline veraid of the form VERAREL####;
  *                 they are unique and never collide with the concept namespace.
  *   Regions     - every node.region has a color and a label.
+ *   Graph       - no self-loops, duplicate relations, isolated nodes, or
+ *                 branch_of cycles; levels are non-negative integers.
  *
  * VeraLex uses two identifier namespaces, both permanent and never reused:
  *   VERAID####   concepts  (nodes)     - mapped externally in veraid-map.json
@@ -24,6 +26,7 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { graphIntegrityErrors } from "./graph-integrity.mjs";
 
 const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "ontology");
 const read = (f) => JSON.parse(readFileSync(join(DATA, f), "utf8"));
@@ -112,6 +115,9 @@ for (const [id, vid] of Object.entries(veraid)) {
   if (RELATION_ID.test(vid)) err(`Node ${id} uses a relation identifier "${vid}"; concepts use VERAID####`);
   else if (!CONCEPT_ID.test(vid)) err(`Node ${id} has malformed VERAID "${vid}" (expected VERAID followed by 4 digits)`);
 }
+
+// --- Graph structure ---
+graphIntegrityErrors(nodes, edges).forEach(err);
 
 // --- Report ---
 console.log(`Checked ${nodes.length} nodes, ${edges.length} edges, ${Object.keys(references).length} references.`);

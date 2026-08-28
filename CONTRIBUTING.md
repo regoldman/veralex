@@ -32,6 +32,11 @@ npm run dev                 # preview the graph locally
 ```
 
 `npm run validate` is the guardrail — it fails if any invariant below is broken.
+In addition to identifiers and provenance, it rejects malformed graph structure:
+self-loops, duplicate relations, isolated concepts, cycles in the `branch_of`
+hierarchy, and non-integer or negative levels. Variant and anastomosis relations
+are intentionally excluded from hierarchy cycle detection because they model
+valid non-tree connections.
 
 ## Adding a concept (node)
 
