@@ -135,6 +135,7 @@ npm run test:search         # search ranking regression tests
 npm run generate:extensions # rebuild EXTENSIONS.md + CSVs from the data
 npm run next-id             # next free VERAID / VERAREL identifier
 npm run build               # production build into dist/
+npm run check               # validation, tests, generated-file check, and build
 npm run preview             # preview the production build
 ```
 

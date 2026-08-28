@@ -11,6 +11,8 @@
     "validate": "node scripts/validate.mjs",
     "test:search": "node scripts/test-search.mjs",
     "generate:extensions": "node scripts/generate-extensions.mjs",
+    "check:generated": "npm run generate:extensions && git diff --exit-code -- ontology/EXTENSIONS.md ontology/extensions-concepts.csv ontology/extensions-relations.csv",
+    "check": "npm run validate && npm run test:search && npm run check:generated && npm run build",
     "next-id": "node scripts/next-veraid.mjs",
     "bump-version": "node scripts/bump-version.mjs"
   },

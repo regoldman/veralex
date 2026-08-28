@@ -31,6 +31,17 @@ npm run generate:extensions # refresh EXTENSIONS.md + CSVs from the data
 npm run dev                 # preview the graph locally
 ```
 
+Before opening a pull request, run the same complete check used by CI:
+
+```bash
+npm run check
+```
+
+This validates the ontology, runs the search regression suite, verifies that
+the generated extension documentation is committed and current, and builds the
+production viewer. Pull requests run this command automatically with read-only
+repository permissions; deployment remains limited to pushes to `main`.
+
 `npm run validate` is the guardrail — it fails if any invariant below is broken.
 
 ## Adding a concept (node)
