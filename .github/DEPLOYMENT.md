@@ -14,9 +14,10 @@ On every push to `main`, the workflow:
 
 1. installs dependencies,
 2. runs `npm run validate` (fails the build if the ontology is inconsistent),
-3. runs `npm run generate:extensions` (refreshes `EXTENSIONS.md` and the CSVs),
-4. builds the site with `npm run build`, and
-5. publishes `dist/` to GitHub Pages.
+3. runs the graph-integrity and search regression tests,
+4. runs `npm run generate:extensions` (refreshes `EXTENSIONS.md` and the CSVs),
+5. builds the site with `npm run build`, and
+6. publishes `dist/` to GitHub Pages.
 
 The live viewer is served at `https://regoldman.github.io/veralex/`.
 

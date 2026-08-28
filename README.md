@@ -131,6 +131,7 @@ Requires Node 18+.
 npm install
 npm run dev                 # start the dev server
 npm run validate            # check ontology invariants
+npm run test:graph          # graph-integrity regression tests
 npm run test:search         # search ranking regression tests
 npm run generate:extensions # rebuild EXTENSIONS.md + CSVs from the data
 npm run next-id             # next free VERAID / VERAREL identifier
