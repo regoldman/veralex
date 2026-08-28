@@ -166,4 +166,4 @@ variant arterial origins nor named anastomoses, so all rows below are additions.
 
 ---
 
-_VeraLex Arterial Ontology v00.02 — generated 2026-07-22 from `ontology/nodes.json` and `ontology/edges.json`._
+_VeraLex Arterial Ontology v00.02 — generated for release 2026-07-22 from `ontology/nodes.json` and `ontology/edges.json`._

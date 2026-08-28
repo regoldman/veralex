@@ -226,7 +226,7 @@ ${addedRelations
 
 ---
 
-_${manifest.name} ${manifest.version} — generated ${new Date().toISOString().slice(0, 10)} from \`ontology/nodes.json\` and \`ontology/edges.json\`._
+_${manifest.name} ${manifest.version} — generated for release ${manifest.released} from \`ontology/nodes.json\` and \`ontology/edges.json\`._
 `;
 
 writeFileSync(join(DATA, "EXTENSIONS.md"), md);
